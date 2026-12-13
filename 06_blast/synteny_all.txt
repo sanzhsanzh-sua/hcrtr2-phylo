@@ -1,0 +1,133 @@
+
+##########################################################################################
+### Scyliorhinus_canicula  (Scyliorhinus_canicula_GCF_902713615.2.gff)
+Гены орексиновых рецепторов в аннотации:
+   hcrtr2         NC_052151.1:173837094-173919941 (+)  hypocretin (orexin) receptor 2
+   hcrt           NC_052164.1:17080930-17096128 (-)  hypocretin (orexin) neuropeptide precursor
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 15/30
+     NC_052146.1: 13 — CCDC28B@83.07, BSDC1@83.96, HDAC1@85.76, FAM167B@86.07, EIF3I@86.23, TMEM234@86.28, DCDC2B@86.54, IQCC@87.59, NKAIN1@94.78, SNRNP40@108.89, PEF1@109.41, COL16A1@162.70, TINAGL1@165.40
+     NC_052158.1: 1 — ZCCHC17@12.13
+     NC_052166.1: 1 — TMEM39B@0.36
+     окно NC_052146.1:82.77–87.89 Мб, белок-кодирующих генов 30:
+       LOC119964597 – LOC119964605 – ccdc28b – LOC119964640 – sync – nhsl3 – LOC119964689 – LOC119964698 – bsdc1 – LOC119964712 – LOC119964721 – marcksl1b – hdac1 – LOC119964754 – fam167b – LOC119964771 – eif3i – tmem234 – LOC119964798 – dcdc2b – LOC119964812 – LOC119964817 – iqcc – zbtb8os – LOC119964840 – LOC119964851 – pnrc2 – srsf10b – LOC119964889 – LOC119964874
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 9/12
+     NC_052151.1: 8 — GCLC@172.34, LRRC1@172.73, MLIP@173.02, GFRAL@173.94, HMGCLL1@174.12, BMP5@174.55, COL21A1@184.57, DST@185.23
+     NC_052146.1: 1 — KLHL31@133.50
+     окно NC_052151.1:172.04–174.85 Мб, белок-кодирующих генов 11:
+       elovl5 – gclc – eloal – LOC119967653 – lrrc1 – mlip – fam83b – hcrtr2 ◀◀ ОРЕКСИН – gfral – hmgcll1 – bmp5
+     HSP орексиновых запросов в окне: 43; лучший bitscore по запросам: OX2R_Xenopus 160, OX2R_Homo 159, OX1R_Latimeria 157, OX2R_Gallus 155
+
+##########################################################################################
+### Stegostoma_tigrinum  (Stegostoma_tigrinum_GCF_030684315.1.gff)
+Гены орексиновых рецепторов в аннотации:
+   hcrtr2         NC_081357.1:99993595-100073368 (-)  hypocretin (orexin) receptor 2
+   hcrt           NC_081384.1:13967331-13971636 (-)  hypocretin (orexin) neuropeptide precursor
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 18/30
+     NC_081377.1: 17 — TINAGL1@1.09, COL16A1@2.75, PEF1@33.84, SNRNP40@34.17, PUM1@39.79, NKAIN1@40.06, IQCC@45.05, DCDC2B@45.49, TMEM234@45.61, EIF3I@45.63, FAM167B@45.77, LCK@45.81, HDAC1@45.95, BSDC1@46.96, CCDC28B@47.50, TXLNA@47.55, TMEM39B@47.86
+     NC_081387.1: 1 — ZCCHC17@21.17
+     окно NC_081377.1:44.75–48.16 Мб, белок-кодирующих генов 31:
+       myom3 – fabp10a – LOC125465107 – LOC125465106 – LOC125465079 – srsf10b – pnrc2 – LOC125464856 – zbtb8os – iqcc – LOC125464901 – LOC125465135 – dcdc2b – tmem234 – eif3i – LOC125465166 – fam167b – lck – hdac1 – marcksl1b – LOC125464968 – bsdc1 – LOC125464903 – LOC125464913 – LOC125465033 – LOC125465102 – LOC125464964 – ccdc28b – txlna – LOC125464944 – tmem39b
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 8/12
+     NC_081357.1: 8 — DST@92.33, BMP5@99.51, HMGCLL1@99.71, GFRAL@99.85, MLIP@100.42, LRRC1@100.62, KLHL31@101.02, GCLC@101.07
+     окно NC_081357.1:99.21–101.37 Мб, белок-кодирующих генов 13:
+       LOC125452219 – bmp5 – hmgcll1 – gfral – hcrtr2 ◀◀ ОРЕКСИН – fam83b – mlip – lrrc1 – LOC125452840 – eloal – klhl31 – gclc – elovl5
+     HSP орексиновых запросов в окне: 43; лучший bitscore по запросам: OX2R_Xenopus 159, OX1R_Latimeria 157, OX2R_Homo 154, OX2R_Gallus 154
+
+##########################################################################################
+### Carcharodon_carcharias  (Carcharodon_carcharias_GCF_017639515.1.gff)
+Гены орексиновых рецепторов в аннотации:
+   нет
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 15/30
+     NC_054485.1: 15 — TMEM39B@0.07, CCDC28B@0.47, BSDC1@1.28, HDAC1@2.73, FAM167B@2.97, EIF3I@3.11, TMEM234@3.13, DCDC2B@3.21, IQCC@3.82, SNRNP40@17.24, PEF1@17.59, ADGRB2@55.43, COL16A1@57.47, TINAGL1@61.37, ZCCHC17@103.91
+     окно NC_054485.1:-0.23–4.12 Мб, белок-кодирующих генов 32:
+       tmem39b – LOC121291470 – LOC121291990 – ccdc28b – LOC121291697 – LOC121291687 – LOC121291688 – LOC121291689 – LOC121291101 – LOC121291691 – bsdc1 – LOC121291692 – marcksl1b – hdac1 – LOC121291833 – fam167b – LOC121291405 – LOC121291891 – eif3i – tmem234 – dcdc2b – LOC121291699 – LOC121291577 – iqcc – zbtb8os – LOC121291946 – pnrc2 – LOC121291122 – LOC121291736 – LOC121291702 – fabp10a – myom3
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 6/12
+     NC_054471.1: 6 — DST@74.82, GCLC@104.04, KLHL31@104.16, LRRC1@104.32, HMGCLL1@105.72, BMP5@106.10
+     окно NC_054471.1:103.74–106.40 Мб, белок-кодирующих генов 15:
+       elovl5 – gclc – eloal – klhl31 – LOC121278159 – lrrc1 – LOC121278296 – LOC121277627 – LOC121277731 – fam83b – hcrtr2 (HSP орекс.: 140 бит) – LOC121278065 – LOC121278220 – hmgcll1 – bmp5
+     HSP орексиновых запросов в окне: 50; лучший bitscore по запросам: OX2R_Danio 140, OX2R_Xenopus 140, OX1R_Ambystoma 133, OX1R_Latimeria 128
+
+##########################################################################################
+### Callorhinchus_milii  (Callorhinchus_milii_GCF_018977255.1.gff)
+Гены орексиновых рецепторов в аннотации:
+   нет
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 17/30
+     NW_024704751.1: 16 — IQCC@10.86, DCDC2B@10.95, TMEM234@10.97, EIF3I@10.98, FAM167B@11.01, LCK@11.02, HDAC1@11.05, BSDC1@11.19, CCDC28B@11.33, TMEM39B@11.37, PEF1@11.51, PUM1@15.04, NKAIN1@15.12, SNRNP40@15.20, ZCCHC17@15.21, COL16A1@18.84
+     NW_024704796.1: 1 — TINAGL1@0.01
+     окно NW_024704751.1:10.56–11.81 Мб, белок-кодирующих генов 58:
+       LOC103180498 – mtmr4 – hpda – LOC103180494 – hsf5 – supt4h1 – mpx – LOC103180491 – LOC103180671 – tbl2 – zbtb8os – iqcc – LOC103185690 – dcdc2b – LOC103185676 – tmem234 – eif3i – LOC103185674 – fam167b – lck – hdac1 – marcksl1b – LOC103185667 – bsdc1 – LOC103185666 – LOC103185665 – LOC103185689 – sync – rbbp4 – ccdc28b – LOC103185661 – LOC103185660 – tmem39b – rnf19b – ak2 – pdia6 – pabpc4 – ppie – LOC103185653 – zgc:91910 – LOC103185650 – pef1 – LOC103185647 – LOC103185688 – mfsd2ab – LOC103185646 – LOC103185645 – trappc3 – col8a2 – yars1 – fndc5a – ldlrap1b – maco1b – rhd – tmem50a – snrpc – mgst3b – syf2
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 7/12
+     NW_024704744.1: 7 — COL21A1@7.21, BMP5@7.40, HMGCLL1@7.55, GFRAL@7.62, LRRC1@8.07, KLHL31@8.24, GCLC@8.29
+     окно NW_024704744.1:6.91–8.59 Мб, белок-кодирующих генов 22:
+       LOC103179015 – zmp:0000000760 – col21a1 – bmp5 – hmgcll1 – gfral – hcrtr2 (HSP орекс.: 130 бит) – fam83b – LOC103179008 – LOC103179028 – lrrc1 – rpl11 – eloal – klhl31 – gclc – elovl5 – LOC103179002 – fbxo9 – cilk1 – gsta.1 – tmem14a – agpat5
+     HSP орексиновых запросов в окне: 51; лучший bitscore по запросам: OX1R_Ambystoma 130, OX2R_Danio 128, OX2R_Xenopus 125, OX1R_Pleurodeles 120
+
+##########################################################################################
+### Gallus_gallus  (Gallus_gallus_GCF_016699485.2.gff)
+Гены орексиновых рецепторов в аннотации:
+   HCRTR2         NC_052534.1:87271774-87305364 (-)  hypocretin receptor 2
+   LOC101749834   NC_052545.1:3167729-3169838 (-)  orexin receptor type 2-like
+   HCRT           NC_052558.1:4855858-4856937 (-)  hypocretin neuropeptide precursor
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 28/30
+     NC_052554.1: 28 — SDC3@0.81, PUM1@0.84, NKAIN1@0.91, SNRNP40@0.94, ZCCHC17@0.95, FABP3@0.97, SERINC2@0.99, TINAGL1@5.32, PEF1@5.33, COL16A1@5.33, ADGRB2@5.35, PTP4A2@5.43, KHDRBS1@5.45, TMEM39B@5.46, MARCKSL1@5.48, HDAC1@5.49, LCK@5.50, FAM167B@5.51, EIF3I@5.51, TMEM234@5.52, DCDC2B@5.52, IQCC@5.53, CCDC28B@5.53, TXLNA@5.53, KPNA6@5.54, FAM229A@5.55, TSSK3@5.56, BSDC1@5.56
+     окно NC_052554.1:5.02–5.86 Мб, белок-кодирующих генов 48:
+       CSMD2 – COL9A2 – SMAP2 – RIMS3 – NFYC – KCNQ4 – TINAGL1 – PEF1 – COL16A1 – ADGRB2 – PTP4A2 – KHDRBS1 – TMEM39B – MARCKSL1 – HDAC1 – LCK – MTMR9LP – FAM167B – EIF3I – TMEM234 – DCDC2B – IQCC – CCDC28B – TXLNA – KPNA6 – FAM229A – TSSK3 – BSDC1 – RP1-27O5.3 – ZBTB8A – ZBTB8AL – ZBTB8OS – RBBP4 – SYNC – KIAA1522 – LOC121107461 – YARS – FNDC5 – HPCA – RNF19B – AZIN2 – AK2 – NDUFS5 – MACF1 – BMP8A – PPIE – PABPC4 – HEYL
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 11/12
+     NC_052534.1: 11 — BEND6@86.50, DST@86.52, COL21A1@86.88, BMP5@87.04, HMGCLL1@87.16, GFRAL@87.24, TINAG@87.55, MLIP@87.60, LRRC1@87.72, KLHL31@87.83, GCLC@87.87
+     окно NC_052534.1:86.20–88.17 Мб, белок-кодирующих генов 33:
+       PRIM2 – RAB23 – BAG2 – ZNF451 – BEND6 – DST – LOC121113198 – COL21A1 – BMP5 – HMGCLL1 – GFRAL – HCRTR2 ◀◀ ОРЕКСИН – FAM83B – TINAG – MLIP – LOC121110159 – LRRC1 – LOC421892 – KLHL31 – GCLC – ELOVL5 – GCM1 – FBXO9 – ICK – LOC121113147 – LOC396380 – GSTA4 – GSTA3 – LOC100859645 – LOC395611 – GSTA2 – TMEM14A – AGPAT5
+     HSP орексиновых запросов в окне: 53; лучший bitscore по запросам: OX2R_Gallus 164, OX2R_Homo 139, OX2R_Xenopus 120, OX1R_Ambystoma 117
+
+##########################################################################################
+### Xenopus_tropicalis  (Xenopus_tropicalis_GCF_000004195.4.gff)
+Гены орексиновых рецепторов в аннотации:
+   hcrtr2         NC_030681.2:96096454-96134039 (-)  hypocretin (orexin) receptor 2
+   LOC101733830   NC_030685.2:31303443-31318109 (-)  orexin receptor type 2-like
+   hcrt           NC_030686.2:6729236-6738687 (+)  hypocretin (orexin) neuropeptide precursor
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 28/30
+     NC_030678.2: 28 — SERINC2@79.05, FABP3@79.12, ZCCHC17@79.14, SNRNP40@79.15, NKAIN1@79.17, PUM1@79.20, ZBTB8B@81.06, SDC3@82.82, BSDC1@86.36, MARCKSL1@86.41, HDAC1@86.42, LCK@86.45, FAM167B@86.48, EIF3I@86.50, TMEM234@86.51, KHDRBS1@86.52, TMEM39B@86.54, KPNA6@86.57, TXLNA@86.59, CCDC28B@86.61, IQCC@86.63, DCDC2B@86.64, PTP4A2@86.66, SPOCD1@86.70, ADGRB2@87.24, COL16A1@87.56, PEF1@87.67, TINAGL1@87.68
+     окно NC_030678.2:86.06–87.98 Мб, белок-кодирующих генов 34:
+       LOC100496975 – meaf6 – snip1 – airim – lsm10 – stk40 – oscp1 – mrps15 – olig4 – bsdc1 – marcksl1 – hdac1 – tor2a – lck – fam167b – XB5960519 – eif3i – tmem234 – khdrbs1 – tmem39b – kpna6 – txlna – ccdc28b – iqcc – dcdc2b – ptp4a2 – spocd1 – adgrb2 – col16a1 – pef1 – tinagl1 – rims3 – nfyc – kcnq4
+     HSP орексиновых запросов в окне: 0
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 10/12
+     NC_030681.2: 10 — DST@95.39, COL21A1@95.74, BMP5@95.89, HMGCLL1@96.03, GFRAL@96.07, SACK1B@96.15, MLIP@96.30, LRRC1@96.50, KLHL31@96.65, GCLC@96.70
+     окно NC_030681.2:95.09–97.00 Мб, белок-кодирующих генов 27:
+       khdrbs2 – prim2 – rab23 – znf451 – bag2 – dst – LOC100497103 – col21a1 – bmp5 – hmgcll1 – gfral – hcrtr2 ◀◀ ОРЕКСИН – sack1b – mlip – LOC101731554 – lrrc1 – LOC100497894 – klhl31 – gclc – elovl5 – gcm1 – fbxo9 – cilk1 – gsta4 – LOC100496158 – tmem14a – agpat5
+     HSP орексиновых запросов в окне: 52; лучший bitscore по запросам: OX2R_Xenopus 159, OX2R_Homo 122, OX1R_Latimeria 119, OX2R_Gallus 119
+
+##########################################################################################
+### Danio_rerio  (Danio_rerio_GCF_052040795.2.gff)
+Гены орексиновых рецепторов в аннотации:
+   hcrt           NC_141023.1:16914299-16918567 (+)  hypocretin (orexin) neuropeptide precursor
+   hcrtr2         NC_141033.1:1936510-1979129 (-)  hypocretin (orexin) receptor 2
+
+  P1 (HCRTR1-тип, chr1p35): якорей найдено 24/30
+     NC_141039.2: 16 — SERINC2@16.60, HDAC1@31.96, EIF3I@31.98, TXLNA@31.99, KPNA6@32.02, ZBTB8B@34.65, PEF1@39.40, COL16A1@40.72, ADGRB2@40.97, TINAGL1@44.23, FABP3@45.55, ZCCHC17@45.57, SNRNP40@45.57, NKAIN1@45.59, PUM1@45.61, SDC3@45.67
+     NC_141033.1: 6 — TMEM39B@35.89, CCDC28B@35.90, IQCC@35.92, DCDC2B@35.92, TMEM234@35.93, BSDC1@48.66
+     NC_141037.1: 2 — LCK@26.68, FAM167B@26.72
+     окно NC_141039.2:43.93–45.97 Мб, белок-кодирующих генов 50:
+       crtc2 – si:ch211-57n23.4 – LOC147832643 (HSP орекс.: 69 бит) – gnrhr1 (HSP орекс.: 69 бит) – gatad2b – tinagl1 – trioa – si:ch211-13c6.2 – nfyc – kcnq4 – jtb – si:ch211-191i18.4 – cart4 – si:ch211-191i18.2 – anp32e – plekho1a – vps45 – crdh – LOC147832649 – pogza – psmb4 – si:dkey-166k12.1 – zgc:110239 – zgc:123103 – si:dkey-267n13.1 – si:dkey-228a15.1 – zgc:103438 – sytl1 – fkbp9 – crtap – susd5 – fbxl2 – clasp2 – ubp1 – pdcd6ip – arpp21 – zftraf1 – dclk3 – fabp3 – zcchc17 – snrnp40 – nkain1 – pum1 – sdc3 – nobox – laptm5 – matn1 – sesn2 – yrk – ahdc1
+     HSP орексиновых запросов в окне: 8; лучший bitscore по запросам: OX1R_Ambystoma 69, OX1R_Pleurodeles 68, OX2R_Xenopus 67, OX2R_Danio 67
+
+  P2 (HCRTR2-тип, chr6p12): якорей найдено 10/12
+     NC_141033.1: 10 — DST@1.35, LRRC1@1.64, COL21A1@1.72, BMP5@1.80, HMGCLL1@1.85, GFRAL@1.91, SACK1B@1.99, MLIP@2.07, KLHL31@2.27, GCLC@2.28
+     окно NC_141033.1:1.05–2.58 Мб, белок-кодирующих генов 31:
+       dnaaf10 – psmb1 – perp – tnfaip3 – olig3 – si:ch73-52p7.1 – ifngr1l – rab23 – bag2 – znf451 – dst – lrrc1 (HSP орекс.: 160 бит) – zmp:0000000760 – col21a1 – bmp5 – hmgcll1 (HSP орекс.: 160 бит) – gfral – hcrtr2 ◀◀ ОРЕКСИН – sack1b – mlip – LOC108192008 – eloal – klhl31 – gclc – elovl5 – fbxo9 – arfgef3 – smim28 – cox20 – lhb – plpp4
+     HSP орексиновых запросов в окне: 51; лучший bitscore по запросам: OX2R_Danio 160, OX2R_Xenopus 120, OX1R_Ambystoma 119, OX2R_Homo 119

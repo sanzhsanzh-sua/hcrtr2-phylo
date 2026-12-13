@@ -1,0 +1,288 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: 03_trim/final.trim.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 200261
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 32 sequences with 420 amino-acid sites
+Number of constant sites: 86 (= 20.4762% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 86 (= 20.4762% of all sites)
+Number of parsimony informative sites: 189
+Number of distinct site patterns: 346
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JTT+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+JTT+R3            -6351.748   12833.496 +    0.791   12857.733 +    0.851   13096.113 +    0.966
+JTT+I+R3          -6352.079   12836.158 +    0.209   12861.211 +    0.149   13102.814 -   0.0339
+JTT+F+R3          -6351.084   12870.168 - 8.61e-09   12912.794 -  9.4e-13   13209.549 - 2.25e-25
+JTT+F+I+R3        -6351.396   12872.791 - 2.32e-09   12916.564 - 1.43e-13   13216.213 - 8.05e-27
+VT+R3             -6445.165   13020.329 - 2.13e-41   13044.566 - 2.29e-41   13282.946 -  2.6e-41
+VT+I+R3           -6446.503   13025.005 - 2.05e-42   13050.059 - 1.47e-42   13291.662 - 3.33e-43
+WAG+R3            -6459.063   13048.126 - 1.96e-47   13072.363 - 2.11e-47   13310.743 - 2.39e-47
+WAG+I+R3          -6459.449   13050.897 -  4.9e-48   13075.951 -  3.5e-48   13317.554 - 7.94e-49
+LG+R3             -6476.770   13083.539 -    4e-55   13107.777 -  4.3e-55   13346.156 - 4.88e-55
+LG+I+R3           -6476.542   13085.084 - 1.85e-55   13110.137 - 1.32e-55   13351.740 - 2.99e-56
+LG+R4             -6476.765   13087.530 - 5.44e-56   13113.416 - 2.56e-56   13358.227 - 1.17e-57
+LG+R2             -6490.394   13106.788 - 3.58e-60   13129.440 -  8.5e-60   13361.324 - 2.48e-58
+LG+I+R4           -6476.529   13089.058 - 2.53e-56   13115.793 - 7.81e-57   13363.795 - 7.22e-59
+LG+I+R2           -6490.048   13108.097 - 1.86e-60   13131.533 - 2.98e-60   13366.673 - 1.71e-59
+LG+G4             -6506.886   13137.771 - 6.69e-67   13159.653 - 2.34e-66   13388.267 -  3.5e-64
+LG+I+G4           -6506.538   13139.076 - 3.49e-67   13161.727 - 8.28e-67   13393.612 - 2.42e-65
+VT+F+R3           -6444.622   13057.243 - 2.05e-49   13099.870 - 2.24e-53   13396.625 - 5.37e-66
+WAG+F+R3          -6447.206   13062.413 - 1.55e-50   13105.040 - 1.69e-54   13401.794 - 4.05e-67
+VT+F+I+R3         -6446.074   13062.148 - 1.77e-50   13105.920 - 1.09e-54   13405.569 - 6.13e-68
+WAG+F+I+R3        -6447.590   13065.181 - 3.88e-51   13108.953 - 2.39e-55   13408.603 - 1.35e-68
+LG+F+R3           -6475.596   13119.192 - 7.25e-63   13161.819 - 7.91e-67   13458.573 -  1.9e-79
+LG+F+I+R3         -6475.444   13120.889 -  3.1e-63   13164.661 - 1.91e-67   13464.310 - 1.08e-80
+LG+I              -6788.816   13701.632 - 2.43e-189   13723.514 - 8.47e-189   13952.128 - 1.27e-186
+LG                -6836.888   13795.777 - 8.74e-210   13816.905 - 4.45e-209   14042.232 - 3.45e-206
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+R3
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.6613,0.1990) (0.2021,1.6435) (0.1366,3.9263)
+
+ Category  Relative_rate  Proportion
+  1         0.1990         0.6613
+  2         1.6435         0.2021
+  3         3.9263         0.1366
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6346.6765 (s.e. 253.0851)
+Unconstrained log-likelihood (without tree): -2406.5348
+Number of free parameters (#branches + #model parameters): 65
+Akaike information criterion (AIC) score: 12823.3531
+Corrected Akaike information criterion (AICc) score: 12847.5904
+Bayesian information criterion (BIC) score: 13085.9696
+
+Total tree length (sum of branch lengths): 12.5304
+Sum of internal branch lengths: 1.3637 (10.8833% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0024) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Rattus_norvegicus_OX1R' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--Rattus_norvegicus_OX1R
+|
+|                                            +--Rattus_norvegicus_OX2R
+|                                         +--| (99.7/100)
+|                                         |  +--Mus_musculus_OX2R
+|                                      +--| (78.2/44)
+|                                      |  |  +--Loxodonta_africana_OX2R
+|                                      |  +**| (0/26)
+|                                      |     +--Felis_catus_OX2R
+|                                   +--| (76.5/42)
+|                                   |  |     +--Homo_sapiens_OX2R
+|                                   |  |  +--| (96.8/99)
+|                                   |  |  |  +--Pan_troglodytes_OX2R
+|                                   |  +**| (77/78)
+|                                   |     +--Equus_caballus_OX2R
+|                                +--| (75.3/54)
+|                                |  |  +--Sus_scrofa_OX2R
+|                                |  +**| (73.4/71)
+|                                |     +--Bos_taurus_OX2R
+|                             +--| (83.2/89)
+|                             |  +**Canis_lupus_familiaris_OX2R
+|                          +--| (96.4/95)
+|                          |  |  +--Ornithorhynchus_anatinus_OX2R
+|                          |  +--| (79.1/85)
+|                          |     +--Monodelphis_domestica_OX2R
+|                       +--| (92.7/89)
+|                       |  |        +--Gallus_gallus_OX2R
+|                       |  |     +--| (98.1/100)
+|                       |  |     |  +--Taeniopygia_guttata_OX2R
+|                       |  |  +--| (72.8/90)
+|                       |  |  |  +--Anolis_carolinensis_OX2R
+|                       |  +--| (87.9/93)
+|                       |     +--Chrysemys_picta_bellii_OX2R
+|                    +--| (20/63)
+|                    |  +--Xenopus_tropicalis_OX2R
+|                 +--| (100/100)
+|                 |  |     +--Danio_rerio_OX2R
+|                 |  |  +--| (100/95)
+|                 |  |  |  |  +--Oryzias_latipes_OX2R
+|                 |  |  |  +--| (97.6/90)
+|                 |  |  |     |  +**Takifugu_rubripes_OX2R
+|                 |  |  |     +--| (59.4/89)
+|                 |  |  |        +----------------------------------------------------Danio_rerio_OXR
+|                 |  +--| (6.4/56)
+|                 |     +--Latimeria_chalumnae_OX2R
+|              +--| (99.2/100)
+|              |  +--Ornithorhynchus_anatinus_OX1R
+|           +--| (71.4/83)
+|           |  +--Sus_scrofa_OX1R
+|        +--| (59.4/74)
+|        |  +--Bos_taurus_OX1R
+|     +--| (87.3/73)
+|     |  +--Homo_sapiens_OX1R
+|  +**| (28.9/65)
+|  |  |  +--Loxodonta_africana_OX1R
+|  |  +**| (0/42)
+|  |     |  +--Canis_lupus_familiaris_OX1R
+|  |     +--| (96.5/94)
+|  |        +--Felis_catus_OX1R
++--| (100/100)
+|  +--Equus_caballus_OX1R
+|
++--Mus_musculus_OX1R
+
+Tree in newick format:
+
+(Rattus_norvegicus_OX1R:0.0130053328,(((((((((((((((Rattus_norvegicus_OX2R:0.0085637945,Mus_musculus_OX2R:0.0057671688)99.7/100:0.0267711075,(Loxodonta_africana_OX2R:0.0095546028,Felis_catus_OX2R:0.0653399671)0/26:0.0000021238)78.2/44:0.0024472456,((Homo_sapiens_OX2R:0.0047830707,Pan_troglodytes_OX2R:0.0047645216)96.8/99:0.0096614493,Equus_caballus_OX2R:0.0024119876)77/78:0.0021968556)76.5/42:0.0024275588,(Sus_scrofa_OX2R:0.0072183726,Bos_taurus_OX2R:0.0123569988)73.4/71:0.0023012742)75.3/54:0.0032994644,Canis_lupus_familiaris_OX2R:0.0016182928)83.2/89:0.0094875256,(Ornithorhynchus_anatinus_OX2R:0.0323611915,Monodelphis_domestica_OX2R:0.0626690262)79.1/85:0.0101641685)96.4/95:0.0357974102,(((Gallus_gallus_OX2R:0.0265291853,Taeniopygia_guttata_OX2R:0.0367281652)98.1/100:0.0373070697,Anolis_carolinensis_OX2R:0.1370781172)72.8/90:0.0156064543,Chrysemys_picta_bellii_OX2R:0.0641029932)87.9/93:0.0195222224)92.7/89:0.0347107883,Xenopus_tropicalis_OX2R:0.1147723708)20/63:0.0203960655,((Danio_rerio_OX2R:0.1264545619,(Oryzias_latipes_OX2R:0.1020152363,(Takifugu_rubripes_OX2R:0.0000022594,Danio_rerio_OXR:9.9727145580)59.4/89:0.1004558832)97.6/90:0.0863023601)100/95:0.2285048800,Latimeria_chalumnae_OX2R:0.1265901365)6.4/56:0.0164835798)100/100:0.5056233378,Ornithorhynchus_anatinus_OX1R:0.0796094678)99.2/100:0.1164529752,Sus_scrofa_OX1R:0.0183639719)71.4/83:0.0096556114,Bos_taurus_OX1R:0.0287089414)59.4/74:0.0052241180,Homo_sapiens_OX1R:0.0243308011)87.3/73:0.0069060298,(Loxodonta_africana_OX1R:0.0190340328,(Canis_lupus_familiaris_OX1R:0.0211058671,Felis_catus_OX1R:0.0141142440)96.5/94:0.0126247451)0/42:0.0000021310)28.9/65:0.0023215398,Equus_caballus_OX1R:0.0211912753)100/100:0.0410719405,Mus_musculus_OX1R:0.0028420513);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6346.689424
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Rattus_norvegicus_OX1R
+|
+|                                               +--Rattus_norvegicus_OX2R
+|                                            +--| (100)
+|                                            |  +--Mus_musculus_OX2R
+|                                         +--| (43)
+|                                         |  +--Loxodonta_africana_OX2R
+|                                      +--| (44)
+|                                      |  +--Felis_catus_OX2R
+|                                   +--| (42)
+|                                   |  |     +--Homo_sapiens_OX2R
+|                                   |  |  +--| (99)
+|                                   |  |  |  +--Pan_troglodytes_OX2R
+|                                   |  +--| (78)
+|                                   |     +--Equus_caballus_OX2R
+|                                +--| (54)
+|                                |  |  +--Sus_scrofa_OX2R
+|                                |  +--| (71)
+|                                |     +--Bos_taurus_OX2R
+|                             +--| (89)
+|                             |  +--Canis_lupus_familiaris_OX2R
+|                          +--| (95)
+|                          |  |  +--Ornithorhynchus_anatinus_OX2R
+|                          |  +--| (85)
+|                          |     +--Monodelphis_domestica_OX2R
+|                       +--| (89)
+|                       |  |        +--Gallus_gallus_OX2R
+|                       |  |     +--| (100)
+|                       |  |     |  +--Taeniopygia_guttata_OX2R
+|                       |  |  +--| (90)
+|                       |  |  |  +--Anolis_carolinensis_OX2R
+|                       |  +--| (93)
+|                       |     +--Chrysemys_picta_bellii_OX2R
+|                    +--| (63)
+|                    |  +--Xenopus_tropicalis_OX2R
+|                 +--| (100)
+|                 |  |     +--Danio_rerio_OX2R
+|                 |  |  +--| (95)
+|                 |  |  |  |  +--Oryzias_latipes_OX2R
+|                 |  |  |  +--| (90)
+|                 |  |  |     |  +--Takifugu_rubripes_OX2R
+|                 |  |  |     +--| (89)
+|                 |  |  |        +-----------------------------------------------------Danio_rerio_OXR
+|                 |  +--| (56)
+|                 |     +--Latimeria_chalumnae_OX2R
+|              +--| (100)
+|              |  +--Ornithorhynchus_anatinus_OX1R
+|           +--| (83)
+|           |  +--Sus_scrofa_OX1R
+|        +--| (74)
+|        |  +--Bos_taurus_OX1R
+|     +--| (73)
+|     |  +--Homo_sapiens_OX1R
+|  +--| (65)
+|  |  |  +--Loxodonta_africana_OX1R
+|  |  +--| (42)
+|  |     |  +--Canis_lupus_familiaris_OX1R
+|  |     +--| (94)
+|  |        +--Felis_catus_OX1R
++--| (100)
+|  +--Equus_caballus_OX1R
+|
++--Mus_musculus_OX1R
+
+
+Consensus tree in newick format: 
+
+(Rattus_norvegicus_OX1R:0.0130077564,((((((((((((((((Rattus_norvegicus_OX2R:0.0085702255,Mus_musculus_OX2R:0.0057716649)100:0.0267923171,Loxodonta_africana_OX2R:0.0095629315)43:0.0000021650,Felis_catus_OX2R:0.0653910612)44:0.0024489633,((Homo_sapiens_OX2R:0.0047868311,Pan_troglodytes_OX2R:0.0047682346)99:0.0096690345,Equus_caballus_OX2R:0.0024140821)78:0.0021984717)42:0.0024297439,(Sus_scrofa_OX2R:0.0072241677,Bos_taurus_OX2R:0.0123669174)71:0.0023023199)54:0.0032984861,Canis_lupus_familiaris_OX2R:0.0016211955)89:0.0094895610,(Ornithorhynchus_anatinus_OX2R:0.0323878044,Monodelphis_domestica_OX2R:0.0627176619)85:0.0101708217)95:0.0358118916,(((Gallus_gallus_OX2R:0.0265462465,Taeniopygia_guttata_OX2R:0.0367512934)100:0.0373333431,Anolis_carolinensis_OX2R:0.1371781519)90:0.0156106437,Chrysemys_picta_bellii_OX2R:0.0641477427)93:0.0195351869)89:0.0347254986,Xenopus_tropicalis_OX2R:0.1148442146)63:0.0203688480,((Danio_rerio_OX2R:0.1265402875,(Oryzias_latipes_OX2R:0.1022423361,(Takifugu_rubripes_OX2R:0.0149098329,Danio_rerio_OXR:9.9912270361)89:0.0849566792)90:0.0863812988)95:0.2286029798,Latimeria_chalumnae_OX2R:0.1266859477)56:0.0164853208)100:0.5058171206,Ornithorhynchus_anatinus_OX1R:0.0796116181)100:0.1165013321,Sus_scrofa_OX1R:0.0183610991)83:0.0096635875,Bos_taurus_OX1R:0.0287176361)74:0.0052254080,Homo_sapiens_OX1R:0.0243362153)73:0.0069080324,(Loxodonta_africana_OX1R:0.0190399662,(Canis_lupus_familiaris_OX1R:0.0211102845,Felis_catus_OX1R:0.0141182256)94:0.0126281203)42:0.0000021682)65:0.0023211111,Equus_caballus_OX1R:0.0211962102)100:0.0410822062,Mus_musculus_OX1R:0.0028426247);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 04_tree/final.treefile -m "JTT+R3{0.661305,0.199047,0.202143,1.64353,0.136552,3.92627}" --length 420
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 03_trim/final.trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 03_trim/final.trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Nov 19 10:05:22 2026
+Total CPU time used: 246.916712 seconds (0h:4m:6s)
+Total wall-clock time used: 62.45802307 seconds (0h:1m:2s)
+

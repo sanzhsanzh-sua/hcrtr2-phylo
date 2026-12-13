@@ -1,0 +1,21 @@
+Homo sapiens
+Pan troglodytes
+Mus musculus
+Rattus norvegicus
+Canis lupus familiaris
+Felis catus
+Bos taurus
+Sus scrofa
+Equus caballus
+Loxodonta africana
+Monodelphis domestica
+Ornithorhynchus anatinus
+Gallus gallus
+Taeniopygia guttata
+Anolis carolinensis
+Chrysemys picta
+Xenopus tropicalis
+Danio rerio
+Oryzias latipes
+Takifugu rubripes
+Latimeria chalumnae

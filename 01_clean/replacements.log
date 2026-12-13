@@ -1,0 +1,9 @@
+XP_003986299.2  Felis_catus_OX2R  (заменил XP_044913603.1 isoform X3, 2026-11-29)
+XP_070105987.1  Equus_caballus_OX1R  (заменил XP_001917460.4 isoform X1, 491 а.к.; X4 = X1 без 66 а.к. N-конца, 2026-11-29)
+XP_002934896.3[17-456]  Xenopus_tropicalis_OX2R  (обрезаны а.к. 1-16 MLSPERSTGSRQMNSS, старт с Met17, 2026-11-29)
+XP_069079392.1[21-444]  Pleurodeles_waltl_OX1R  (обрезаны а.к. 1-20, старт с Met21 MDLPE…, как у Triturus XP_085502974.1; 2026-11-29)
+XP_078538218.1[407-830]  Lissotriton_helveticus_OX1R  (обрезаны а.к. 1-406, старт с Met407 MDLPE…, как у Triturus XP_085502974.1; 2026-11-29)
+XP_086810242.1[188-611]  Lissotriton_vulgaris_OX1R  (обрезаны а.к. 1-187, старт с Met188 MDLPE…, как у Triturus XP_085502974.1; 2026-11-29)
+2026-12-01	Latimeria chalumnae OX1R XP_064408156.1 (500 а.к., MODEL REFSEQ, нет в 00_raw/hcrtr_family.fasta)	обрезан до Met79 «MDGSWSNNISQLL…» (422 а.к.; человек 425); лишние 78 а.к. N-конца — вероятно ошибочный старт → 01_clean/latimeria_ox1r_trimmed.fasta
+# Scyliorhinus_canicula OX1R-псевдоген: трансляция HSP tblastn (OX1R_Homo q125-217, q289-371) из NC_052146.1:109395800-109412580 (GCF_902713615.2); стоп-кодоны → X; сдвиг рамки на 15863-15869 региона; 2026-12-01
+# Остатки OX1R акул (Scyliorhinus, Stegostoma, Carcharodon): неперекрывающиеся HSP tblastn OX1R_Homo по участку у pef1 (06_blast/<вид>_ox1r_pseudo_region.fa), стопы→X → 01_clean/shark_ox1r_pseudo.fasta; 2026-12-01

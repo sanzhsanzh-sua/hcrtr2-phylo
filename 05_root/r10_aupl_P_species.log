@@ -1,0 +1,1001 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 05_root/og.trim.fasta -m JTT+R6 -g 05_root/r10_aupl_P_species.constr -T 16 --seed 1 --runs 5 --prefix 05_root/r10_aupl_P_species --redo --quiet
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Dec 10 14:34:33 2026
+Kernel:  AVX+FMA - 16 threads (32 CPU cores detected)
+
+Reading alignment file 05_root/og.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.00168395 secs using 98.99% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00202608 secs using 1479% CPU
+Alignment has 164 sequences with 503 columns, 472 distinct patterns
+353 parsimony-informative, 89 singleton sites, 61 constant sites
+                                                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.79221e-05 secs using 1027% CPU
+   1  Pristiophorus_japonicus_OX1R_Pristiophoriformes       15.11%    passed     99.72%
+   2  Mustelus_asterias_OX1R_Carcharhiniformes              14.91%    passed    100.00%
+   3  Erpetoichthys_calabaricus_OX1R_Polypteriformes        14.91%    passed     99.12%
+   4  Polyodon_spathula_OX1R_Acipenseriformes               15.31%    passed     90.03%
+   5  Amia_ocellicauda_OX1R_Amiiformes                      12.13%    passed     12.90%
+   6  Lepisosteus_oculatus_OX1R_Semionotiformes             14.91%    failed      4.14%
+   7  Latimeria_chalumnae_OX1R_Coelacanthiformes            16.50%    passed     99.72%
+   8  Pleurodeles_waltl_OX1R_Caudata                        16.30%    passed     87.16%
+   9  Ornithorhynchus_anatinus_OX1R_Monotremata             17.50%    passed     33.31%
+  10  Tupaia_chinensis_OX1R_Scandentia                      17.10%    failed      0.35%
+  11  Echinops_telfairi_OX1R_Afrosoricida                   15.51%    failed      3.60%
+  12  Trichechus_manatus_latirostris_OX1R_Sirenia           15.51%    passed      9.86%
+  13  Loxodonta_africana_OX1R_Proboscidea                   15.51%    passed     19.64%
+  14  Elephantulus_edwardii_OX1R_Macroscelidea              15.90%    passed     19.48%
+  15  Equus_przewalskii_OX1R_Perissodactyla                 15.51%    failed      4.01%
+  16  Mus_musculus_OX1R_Rodentia                            17.30%    passed     20.18%
+  17  Lepus_europaeus_OX1R_Lagomorpha                       17.30%    passed      7.99%
+  18  Homo_sapiens_OX1R_Primates                            15.51%    passed      8.27%
+  19  Galeopterus_variegatus_OX1R_Dermoptera                15.51%    passed     22.27%
+  20  Manis_pentadactyla_OX1R_Pholidota                     16.30%    passed     14.37%
+  21  Orycteropus_afer_afer_OX1R_Tubulidentata              15.51%    passed     14.77%
+  22  Talpa_europaea_OX1R_Eulipotyphla                      15.51%    passed      6.25%
+  23  Bos_taurus_OX1R_Artiodactyla                          15.51%    passed      6.87%
+  24  Cnephaeus_nilssonii_OX1R_Chiroptera                   15.51%    passed      6.92%
+  25  Choloepus_didactylus_OX1R_Pilosa                      14.71%    passed     14.17%
+  26  Dasypus_novemcinctus_OX1R_Cingulata                   14.71%    failed      3.44%
+  27  Canis_lupus_familiaris_OX1R_Carnivora                 15.31%    passed      7.85%
+  28  Callorhinchus_milii_OX2R_Chimaeriformes               13.72%    passed     99.91%
+  29  Heptranchias_perlo_OX2R_Hexanchiformes                13.92%    passed     99.74%
+  30  Pristiophorus_japonicus_OX2R_Pristiophoriformes       14.12%    passed     99.70%
+  31  Somniosus_microcephalus_OX2R_Squaliformes             14.51%    passed     98.86%
+  32  Raja_brachyura_OX2R_Rajiformes                        14.31%    passed     98.62%
+  33  Narcine_bancroftii_OX2R_Torpediniformes               14.12%    passed     82.48%
+  34  Pristis_pectinata_OX2R_Rhinopristiformes              14.71%    passed     94.40%
+  35  Hemitrygon_akajei_OX2R_Myliobatiformes                25.84%    passed     90.61%
+  36  Heterodontus_francisci_OX2R_Heterodontiformes         14.12%    passed     84.04%
+  37  Chiloscyllium_plagiosum_OX2R_Orectolobiformes         14.31%    passed     71.41%
+  38  Cetorhinus_maximus_OX2R_Lamniformes                   15.11%    passed     91.70%
+  39  Scyliorhinus_canicula_OX2R_Carcharhiniformes          15.51%    passed     99.00%
+  40  Acipenser_ruthenus_OX2R_Acipenseriformes              12.52%    passed     97.58%
+  41  Polypterus_senegalus_OX2R_Polypteriformes             12.92%    passed     99.94%
+  42  Amia_ocellicauda_OX2R_Amiiformes                      12.52%    passed     99.99%
+  43  Lepisosteus_oculatus_OX2R_Semionotiformes             12.52%    passed     99.92%
+  44  Paramormyrops_kingsleyae_OX2R_Osteoglossiformes       17.50%    passed     99.83%
+  45  Megalops_cyprinoides_OX2R_Elopiformes                 16.10%    passed     99.86%
+  46  Anguilla_anguilla_OX2R_Anguilliformes                 16.10%    passed    100.00%
+  47  Chanos_chanos_OX2R_Gonorynchiformes                   16.10%    passed     99.32%
+  48  Pygocentrus_nattereri_OX2R_Characiformes              16.70%    passed     99.99%
+  49  Brachyhypopomus_gauderio_OX2R_Gymnotiformes           16.30%    passed     99.67%
+  50  Ictalurus_furcatus_OX2R_Siluriformes                  17.10%    passed     98.79%
+  51  Danio_rerio_OX2R_Cypriniformes                        16.10%    passed     99.23%
+  52  Alosa_alosa_OX2R_Clupeiformes                         17.30%    passed     98.22%
+  53  Argentina_silus_OX2R_Argentiniformes                  16.10%    passed     99.93%
+  54  Esox_lucius_OX2R_Esociformes                          17.10%    passed     99.91%
+  55  Salmo_salar_OX2R_Salmoniformes                        16.10%    passed     99.97%
+  56  Borostomias_antarcticus_OX2R_Stomiiformes             17.10%    passed     99.97%
+  57  Notolepis_coatsorum_OX2R_Aulopiformes                 14.71%    passed     89.72%
+  58  Osmerus_mordax_OX2R_Osmeriformes                      16.10%    passed    100.00%
+  59  Gadus_macrocephalus_OX2R_Gadiformes                   12.72%    passed     93.84%
+  60  Myripristis_murdjan_OX2R_Holocentriformes             16.50%    passed     99.99%
+  61  Centroberyx_affinis_OX2R_Beryciformes                 16.10%    passed     99.60%
+  62  Genypterus_blacodes_OX2R_Ophidiiformes                16.30%    passed     99.76%
+  63  Parambassis_ranga_OX2R_fam_Ambassidae                 16.70%    passed     99.53%
+  64  Periophthalmus_magnuspinnatus_OX2R_Gobiiformes        16.10%    passed     97.77%
+  65  Anabas_testudineus_OX2R_Anabantiformes                16.50%    passed     99.59%
+  66  Mastacembelus_armatus_OX2R_Synbranchiformes           16.70%    passed     99.90%
+  67  Thunnus_thynnus_OX2R_Scombriformes                    16.10%    passed     99.70%
+  68  Enoplosus_armatus_OX2R_Centrarchiformes               16.10%    passed     99.99%
+  69  Labrus_bergylta_OX2R_Labriformes                      18.89%    passed     97.38%
+  70  Larimichthys_crocea_OX2R_fam_Sciaenidae               16.10%    passed     98.89%
+  71  Dicentrarchus_labrax_OX2R_fam_Moronidae               16.30%    passed     99.98%
+  72  Lutjanus_erythropterus_OX2R_Lutjaniformes             16.10%    passed     97.46%
+  73  Chaetodon_trifascialis_OX2R_Chaetodontiformes         16.10%    passed     99.94%
+  74  Brachionichthys_hirsutus_OX2R_Lophiiformes            16.30%    passed     97.98%
+  75  Scatophagus_argus_OX2R_fam_Scatophagidae              16.10%    passed     99.85%
+  76  Takifugu_rubripes_OX2R_Tetraodontiformes              16.70%    passed     99.70%
+  77  Pagrus_major_OX2R_Spariformes                         16.10%    passed     99.95%
+  78  Pempheris_klunzingeri_OX2R_Acropomatiformes           16.10%    passed     99.83%
+  79  Syngnathus_floridae_OX2R_Syngnathiformes              16.30%    passed     97.97%
+  80  Toxotes_jaculatrix_OX2R_fam_Toxotidae                 16.10%    passed     99.82%
+  81  Lates_calcarifer_OX2R_fam_Centropomidae               16.10%    passed     99.79%
+  82  Xiphias_gladius_OX2R_Istiophoriformes                 16.70%    passed     99.94%
+  83  Pleuronectes_platessa_OX2R_Pleuronectiformes          16.10%    passed     99.92%
+  84  Trachurus_trachurus_OX2R_Carangiformes                16.10%    passed     99.92%
+  85  Ammodytes_marinus_OX2R_Uranoscopiformes               16.90%    passed     88.98%
+  86  Thalassophryne_amazonica_OX2R_Batrachoidiformes       16.50%    passed     94.71%
+  87  Sebastes_umbrosus_OX2R_Perciformes                    17.10%    passed     99.98%
+  88  Sphaeramia_orbicularis_OX2R_Kurtiformes               16.10%    passed     99.92%
+  89  Brachyistius_frenatus_OX2R_fam_Embiotocidae           16.70%    passed     98.96%
+  90  Amphiprion_ocellaris_OX2R_fam_Pomacentridae           16.50%    passed     97.16%
+  91  Blennius_ocellaris_OX2R_Blenniiformes                 16.10%    passed     99.89%
+  92  Perissodus_microlepis_OX2R_Cichliformes               16.10%    passed     99.09%
+  93  Chelon_labrosus_OX2R_Mugiliformes                     16.50%    passed     97.86%
+  94  Telmatherina_bonti_OX2R_Atheriniformes                16.50%    passed     96.87%
+  95  Oryzias_latipes_OX2R_Beloniformes                     15.71%    passed     96.44%
+  96  Xiphophorus_couchianus_OX2R_Cyprinodontiformes        16.10%    passed     95.13%
+  97  Latimeria_chalumnae_OX2R_Coelacanthiformes            12.33%    passed     99.77%
+  98  Protopterus_annectens_OX2R_Ceratodontiformes          28.63%    passed     99.04%
+  99  Rhinatrema_bivittatum_OX2R_Gymnophiona                12.72%    passed     90.71%
+ 100  Pleurodeles_waltl_OX2R_Caudata                        12.13%    passed    100.00%
+ 101  Xenopus_tropicalis_OX2R_Anura                         12.52%    passed     85.54%
+ 102  Anolis_carolinensis_OX2R_Squamata                     11.73%    passed     99.38%
+ 103  Alligator_mississippiensis_OX2R_Crocodylia             0.40%    passed     99.96%
+ 104  Chrysemys_picta_bellii_OX2R_Testudines                 0.60%    passed     99.94%
+ 105  Dromaius_novaehollandiae_OX2R_Casuariiformes           0.40%    passed     99.64%
+ 106  Apteryx_mantelli_OX2R_Apterygiformes                   0.60%    passed     99.91%
+ 107  Tinamus_guttatus_OX2R_Tinamiformes                     0.40%    passed     99.77%
+ 108  Struthio_camelus_OX2R_Struthioniformes                 0.40%    passed     99.68%
+ 109  Rhea_pennata_OX2R_Rheiformes                           0.40%    passed     99.90%
+ 110  Gallus_gallus_OX2R_Galliformes                         0.40%    passed     99.83%
+ 111  Anser_anser_OX2R_Anseriformes                          0.40%    passed     99.97%
+ 112  Caprimulgus_europaeus_OX2R_Caprimulgiformes            0.40%    passed     99.62%
+ 113  Larus_argentatus_OX2R_Charadriiformes                  0.40%    passed     99.85%
+ 114  Gavia_stellata_OX2R_Gaviiformes                        0.40%    passed     99.95%
+ 115  Phaethon_aethereus_OX2R_Phaethontiformes               0.40%    passed     99.99%
+ 116  Phalacrocorax_aristotelis_OX2R_Suliformes              0.40%    passed     99.98%
+ 117  Calonectris_borealis_OX2R_Procellariiformes            0.40%    passed     99.97%
+ 118  Haliaeetus_leucocephalus_OX2R_Accipitriformes         17.50%    passed     99.98%
+ 119  Chlamydotis_macqueenii_OX2R_Otidiformes                0.40%    passed     99.14%
+ 120  Dryobates_pubescens_OX2R_Piciformes                    0.40%    passed     99.96%
+ 121  Pezoporus_flaviventris_OX2R_Psittaciformes             0.60%    passed     99.87%
+ 122  Heliangelus_exortis_OX2R_Apodiformes                   0.40%    passed     99.86%
+ 123  Egretta_garzetta_OX2R_Pelecaniformes                   0.40%    passed     99.88%
+ 124  Cuculus_canorus_OX2R_Cuculiformes                      0.40%    passed     99.70%
+ 125  Colius_striatus_OX2R_Coliiformes                       1.19%    passed     99.86%
+ 126  Nyctibius_grandis_OX2R_Nyctibiiformes                  1.79%    passed     99.92%
+ 127  Tauraco_erythrolophus_OX2R_Musophagiformes            11.53%    passed    100.00%
+ 128  Opisthocomus_hoazin_OX2R_Opisthocomiformes             0.40%    passed     99.56%
+ 129  Grus_americana_OX2R_Gruiformes                         0.40%    passed     99.97%
+ 130  Leptosomus_discolor_OX2R_Leptosomiformes               0.40%    passed     99.85%
+ 131  Falco_rusticolus_OX2R_Falconiformes                    0.40%    passed     99.66%
+ 132  Strix_aluco_OX2R_Strigiformes                          0.40%    passed     99.96%
+ 133  Nesoenas_mayeri_OX2R_Columbiformes                     0.40%    passed     99.97%
+ 134  Aptenodytes_patagonicus_OX2R_Sphenisciformes           0.40%    passed     99.95%
+ 135  Mycteria_americana_OX2R_Ciconiiformes                  0.40%    passed     99.94%
+ 136  Taeniopygia_guttata_OX2R_Passeriformes                 0.40%    passed     99.73%
+ 137  Ornithorhynchus_anatinus_OX2R_Monotremata              8.35%    passed     99.95%
+ 138  Macrotis_lagotis_OX2R_Peramelemorphia                  8.35%    passed     99.92%
+ 139  Monodelphis_domestica_OX2R_Didelphimorphia             8.35%    passed     99.71%
+ 140  Dromiciops_gliroides_OX2R_Microbiotheria               8.35%    passed     99.68%
+ 141  Vombatus_ursinus_OX2R_Diprotodontia                   11.73%    passed     99.99%
+ 142  Sminthopsis_crassicaudata_OX2R_Dasyuromorphia          8.35%    passed     99.77%
+ 143  Canis_lupus_baileyi_OX2R_Carnivora                    11.73%    passed    100.00%
+ 144  Bos_taurus_OX2R_Artiodactyla                          11.73%    passed    100.00%
+ 145  Manis_javanica_OX2R_Pholidota                         11.73%    passed    100.00%
+ 146  Dasypus_novemcinctus_OX2R_Cingulata                    8.35%    passed    100.00%
+ 147  Galeopterus_variegatus_OX2R_Dermoptera                 8.35%    passed     99.98%
+ 148  Pteropus_alecto_OX2R_Chiroptera                       11.73%    passed    100.00%
+ 149  Equus_przewalskii_OX2R_Perissodactyla                 11.73%    passed    100.00%
+ 150  Tupaia_chinensis_OX2R_Scandentia                       8.35%    passed     99.96%
+ 151  Oryctolagus_cuniculus_OX2R_Lagomorpha                 11.73%    passed    100.00%
+ 152  Mus_musculus_OX2R_Rodentia                            11.93%    passed    100.00%
+ 153  Homo_sapiens_OX2R_Primates                            11.73%    passed    100.00%
+ 154  Tamandua_tetradactyla_OX2R_Pilosa                     11.73%    passed    100.00%
+ 155  Talpa_europaea_OX2R_Eulipotyphla                       8.35%    passed     99.90%
+ 156  Trichechus_manatus_latirostris_OX2R_Sirenia           11.73%    passed    100.00%
+ 157  Loxodonta_africana_OX2R_Proboscidea                    9.15%    passed     99.99%
+ 158  Elephantulus_edwardii_OX2R_Macroscelidea              11.73%    passed    100.00%
+ 159  Orycteropus_afer_afer_OX2R_Tubulidentata               8.35%    passed     99.98%
+ 160  Tenrec_ecaudatus_OX2R_Afrosoricida                     8.35%    passed     99.99%
+ 161  OG_Branchiostoma_lanceolatum|XP_066273536.1           19.48%    passed     93.37%
+ 162  OG_Branchiostoma_floridae_x_belcheri|XP_078701028.1   14.51%    passed     36.44%
+ 163  OG_Ciona_intestinalis|XP_078495915.1                  19.88%    passed     54.77%
+ 164  OG_Saccoglossus_kowalevskii|NP_001161621.1            20.08%    passed     19.03%
+****  TOTAL                                                 12.02%  5 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading constraint tree 05_root/r10_aupl_P_species.constr...
+
+---> START RUN NUMBER 1 (seed: 1)
+Creating fast initial parsimony tree by random order stepwise addition...
+0.179 seconds, parsimony score: 5243 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28827.121
+2. Current log-likelihood: -28143.205
+3. Current log-likelihood: -28130.257
+4. Current log-likelihood: -28127.117
+5. Current log-likelihood: -28124.736
+6. Current log-likelihood: -28122.788
+7. Current log-likelihood: -28121.132
+8. Current log-likelihood: -28119.703
+9. Current log-likelihood: -28118.458
+10. Current log-likelihood: -28117.361
+11. Current log-likelihood: -28116.496
+12. Current log-likelihood: -28115.693
+13. Current log-likelihood: -28114.952
+14. Current log-likelihood: -28114.267
+15. Current log-likelihood: -28113.628
+16. Current log-likelihood: -28113.029
+17. Current log-likelihood: -28112.544
+18. Current log-likelihood: -28112.141
+19. Current log-likelihood: -28111.836
+20. Current log-likelihood: -28111.573
+21. Current log-likelihood: -28111.389
+22. Current log-likelihood: -28111.259
+Optimal log-likelihood: -28111.166
+Site proportion and rates:  (0.344,0.060) (0.170,0.274) (0.124,0.660) (0.152,1.208) (0.080,2.235) (0.131,3.732)
+Parameters optimization took 22 rounds (13.459 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.387 second
+Computing log-likelihood of 99 initial trees ... 6.170 seconds
+Current best score: -28056.086
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27876.334
+Iteration 10 / LogL: -27879.902 / Time: 0h:0m:45s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 13: -27863.936
+Iteration 20 / LogL: -27926.657 / Time: 0h:1m:6s
+Finish initializing candidate tree set (20)
+Current best tree score: -27863.936 / CPU time: 52.512
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 26: -27843.089
+Iteration 30 / LogL: -27862.387 / Time: 0h:1m:22s (0h:4m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 35: -27837.727
+Iteration 40 / LogL: -27844.041 / Time: 0h:1m:38s (0h:4m:0s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 43: -27836.939
+Iteration 50 / LogL: -27843.792 / Time: 0h:1m:53s (0h:3m:35s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 60: -27836.597
+Iteration 60 / LogL: -27836.597 / Time: 0h:2m:8s (0h:3m:38s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 61: -27835.906
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 70: -27834.781
+Iteration 70 / LogL: -27834.781 / Time: 0h:2m:26s (0h:3m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 72: -27829.431
+Iteration 80 / LogL: -27849.907 / Time: 0h:2m:42s (0h:3m:8s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 89: -27825.625
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 90: -27822.472
+Iteration 90 / LogL: -27822.472 / Time: 0h:3m:0s (0h:3m:22s left)
+Iteration 100 / LogL: -27824.928 / Time: 0h:3m:15s (0h:2m:57s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 102: -27818.651
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 110: -27818.312
+Iteration 110 / LogL: -27818.312 / Time: 0h:3m:30s (0h:3m:12s left)
+Iteration 120 / LogL: -27818.696 / Time: 0h:3m:44s (0h:2m:49s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 126: -27817.785
+Iteration 130 / LogL: -27862.311 / Time: 0h:3m:59s (0h:2m:58s left)
+Iteration 140 / LogL: -27861.590 / Time: 0h:4m:13s (0h:2m:36s left)
+Iteration 150 / LogL: -27818.303 / Time: 0h:4m:27s (0h:2m:16s left)
+Iteration 160 / LogL: -27864.076 / Time: 0h:4m:41s (0h:1m:56s left)
+Iteration 170 / LogL: -27822.350 / Time: 0h:4m:54s (0h:1m:37s left)
+Iteration 180 / LogL: -27830.072 / Time: 0h:5m:8s (0h:1m:19s left)
+Iteration 190 / LogL: -27860.671 / Time: 0h:5m:22s (0h:1m:1s left)
+Iteration 200 / LogL: -27822.238 / Time: 0h:5m:36s (0h:0m:43s left)
+Iteration 210 / LogL: -27818.149 / Time: 0h:5m:49s (0h:0m:26s left)
+Iteration 220 / LogL: -27824.589 / Time: 0h:6m:2s (0h:0m:9s left)
+TREE SEARCH COMPLETED AFTER 227 ITERATIONS / Time: 0h:6m:11s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27817.785
+Optimal log-likelihood: -27817.772
+Site proportion and rates:  (0.319,0.047) (0.178,0.233) (0.144,0.618) (0.163,1.213) (0.096,2.504) (0.100,4.160)
+Parameters optimization took 1 rounds (0.546 sec)
+BEST SCORE FOUND : -27817.772
+Total tree length: 27.598
+
+Total number of iterations: 227
+CPU time used for tree search: 5653.185 sec (1h:34m:13s)
+Wall-clock time used for tree search: 358.156 sec (0h:5m:58s)
+Total CPU time used: 5877.427 sec (1h:37m:57s)
+Total wall-clock time used: 372.372 sec (0h:6m:12s)
+
+---> START RUN NUMBER 2 (seed: 1001)
+Creating fast initial parsimony tree by random order stepwise addition...
+0.184 seconds, parsimony score: 5241 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28780.269
+2. Current log-likelihood: -28104.973
+3. Current log-likelihood: -28090.207
+4. Current log-likelihood: -28087.168
+5. Current log-likelihood: -28084.825
+6. Current log-likelihood: -28082.904
+7. Current log-likelihood: -28081.292
+8. Current log-likelihood: -28079.913
+9. Current log-likelihood: -28078.714
+10. Current log-likelihood: -28077.659
+11. Current log-likelihood: -28076.813
+12. Current log-likelihood: -28076.018
+13. Current log-likelihood: -28075.265
+14. Current log-likelihood: -28074.539
+15. Current log-likelihood: -28073.881
+16. Current log-likelihood: -28073.309
+17. Current log-likelihood: -28072.744
+18. Current log-likelihood: -28072.169
+19. Current log-likelihood: -28071.615
+20. Current log-likelihood: -28071.196
+21. Current log-likelihood: -28070.934
+22. Current log-likelihood: -28070.777
+Optimal log-likelihood: -28070.658
+Site proportion and rates:  (0.352,0.062) (0.172,0.291) (0.133,0.709) (0.147,1.292) (0.081,2.454) (0.115,3.878)
+Parameters optimization took 22 rounds (13.346 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.389 second
+Computing log-likelihood of 99 initial trees ... 6.227 seconds
+Current best score: -28070.658
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27949.020
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -27904.418
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -27862.661
+Iteration 10 / LogL: -27889.117 / Time: 0h:7m:1s
+Iteration 20 / LogL: -27921.604 / Time: 0h:7m:20s
+Finish initializing candidate tree set (20)
+Current best tree score: -27862.661 / CPU time: 54.388
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -27862.057
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 27: -27859.715
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 28: -27855.941
+Iteration 30 / LogL: -27862.399 / Time: 0h:7m:37s (0h:4m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 34: -27854.475
+Iteration 40 / LogL: -27856.610 / Time: 0h:7m:53s (0h:4m:2s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 47: -27841.579
+Iteration 50 / LogL: -27866.587 / Time: 0h:8m:9s (0h:3m:52s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 57: -27839.454
+Iteration 60 / LogL: -27839.870 / Time: 0h:8m:25s (0h:3m:38s left)
+Iteration 70 / LogL: -27846.952 / Time: 0h:8m:40s (0h:3m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 71: -27833.436
+Iteration 80 / LogL: -27845.448 / Time: 0h:8m:55s (0h:3m:7s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 81: -27832.136
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 83: -27829.116
+Iteration 90 / LogL: -27831.516 / Time: 0h:9m:12s (0h:3m:8s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 95: -27827.620
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 96: -27827.263
+Iteration 100 / LogL: -27837.493 / Time: 0h:9m:28s (0h:3m:9s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 107: -27826.942
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 110: -27826.523
+Iteration 110 / LogL: -27826.523 / Time: 0h:9m:44s (0h:3m:14s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 114: -27824.785
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 115: -27824.656
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 116: -27824.306
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 117: -27823.742
+Iteration 120 / LogL: -27825.857 / Time: 0h:10m:1s (0h:3m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 129: -27823.574
+Iteration 130 / LogL: -27823.575 / Time: 0h:10m:16s (0h:3m:7s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 131: -27820.903
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 132: -27820.410
+Iteration 140 / LogL: -27826.566 / Time: 0h:10m:32s (0h:2m:52s left)
+Iteration 150 / LogL: -27837.343 / Time: 0h:10m:47s (0h:2m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 151: -27820.374
+Iteration 160 / LogL: -27859.637 / Time: 0h:11m:1s (0h:2m:45s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 161: -27819.626
+Iteration 170 / LogL: -27826.269 / Time: 0h:11m:15s (0h:2m:43s left)
+Iteration 180 / LogL: -27820.247 / Time: 0h:11m:31s (0h:2m:24s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 190: -27819.503
+Iteration 190 / LogL: -27819.503 / Time: 0h:11m:46s (0h:2m:56s left)
+Iteration 200 / LogL: -27851.329 / Time: 0h:12m:1s (0h:2m:37s left)
+Iteration 210 / LogL: -27828.634 / Time: 0h:12m:17s (0h:2m:19s left)
+Iteration 220 / LogL: -27825.523 / Time: 0h:12m:31s (0h:2m:1s left)
+Iteration 230 / LogL: -27820.452 / Time: 0h:12m:45s (0h:1m:42s left)
+Iteration 240 / LogL: -27833.059 / Time: 0h:12m:58s (0h:1m:24s left)
+BETTER TREE FOUND at iteration 250: -27819.502
+Iteration 250 / LogL: -27819.502 / Time: 0h:13m:12s (0h:2m:48s left)
+Iteration 260 / LogL: -27821.356 / Time: 0h:13m:26s (0h:2m:30s left)
+Iteration 270 / LogL: -27826.433 / Time: 0h:13m:40s (0h:2m:13s left)
+Iteration 280 / LogL: -27845.821 / Time: 0h:13m:53s (0h:1m:55s left)
+Iteration 290 / LogL: -27821.072 / Time: 0h:14m:7s (0h:1m:38s left)
+Iteration 300 / LogL: -27826.984 / Time: 0h:14m:21s (0h:1m:21s left)
+BETTER TREE FOUND at iteration 306: -27819.501
+Iteration 310 / LogL: -27820.515 / Time: 0h:14m:35s (0h:2m:36s left)
+Iteration 320 / LogL: -27827.746 / Time: 0h:14m:49s (0h:2m:19s left)
+Iteration 330 / LogL: -27840.361 / Time: 0h:15m:3s (0h:2m:2s left)
+Iteration 340 / LogL: -27831.193 / Time: 0h:15m:17s (0h:1m:45s left)
+Iteration 350 / LogL: -27820.345 / Time: 0h:15m:30s (0h:1m:29s left)
+Iteration 360 / LogL: -27833.051 / Time: 0h:15m:43s (0h:1m:13s left)
+Iteration 370 / LogL: -27820.311 / Time: 0h:15m:57s (0h:0m:57s left)
+Iteration 380 / LogL: -27820.574 / Time: 0h:16m:11s (0h:0m:41s left)
+Iteration 390 / LogL: -27848.776 / Time: 0h:16m:25s (0h:0m:25s left)
+Iteration 400 / LogL: -27828.882 / Time: 0h:16m:39s (0h:0m:9s left)
+TREE SEARCH COMPLETED AFTER 407 ITERATIONS / Time: 0h:16m:50s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27819.501
+Optimal log-likelihood: -27819.497
+Site proportion and rates:  (0.315,0.046) (0.180,0.229) (0.144,0.612) (0.163,1.206) (0.096,2.502) (0.101,4.137)
+Parameters optimization took 1 rounds (0.249 sec)
+BEST SCORE FOUND : -27819.497
+Total tree length: 27.719
+
+Total number of iterations: 407
+CPU time used for tree search: 9855.269 sec (2h:44m:15s)
+Wall-clock time used for tree search: 624.385 sec (0h:10m:24s)
+Total CPU time used: 15950.828 sec (4h:25m:50s)
+Total wall-clock time used: 1010.581 sec (0h:16m:50s)
+
+---> START RUN NUMBER 3 (seed: 2001)
+Creating fast initial parsimony tree by random order stepwise addition...
+0.183 seconds, parsimony score: 5258 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28895.990
+2. Current log-likelihood: -28207.183
+3. Current log-likelihood: -28193.222
+4. Current log-likelihood: -28190.338
+5. Current log-likelihood: -28188.058
+6. Current log-likelihood: -28186.208
+7. Current log-likelihood: -28184.683
+8. Current log-likelihood: -28183.414
+9. Current log-likelihood: -28182.348
+10. Current log-likelihood: -28181.441
+11. Current log-likelihood: -28180.772
+12. Current log-likelihood: -28180.162
+13. Current log-likelihood: -28179.610
+14. Current log-likelihood: -28179.109
+15. Current log-likelihood: -28178.651
+16. Current log-likelihood: -28178.231
+17. Current log-likelihood: -28177.844
+18. Current log-likelihood: -28177.570
+19. Current log-likelihood: -28177.302
+20. Current log-likelihood: -28177.052
+21. Current log-likelihood: -28176.845
+22. Current log-likelihood: -28176.693
+23. Current log-likelihood: -28176.553
+24. Current log-likelihood: -28176.436
+25. Current log-likelihood: -28176.321
+26. Current log-likelihood: -28176.200
+27. Current log-likelihood: -28176.064
+28. Current log-likelihood: -28175.902
+29. Current log-likelihood: -28175.690
+30. Current log-likelihood: -28175.388
+31. Current log-likelihood: -28174.928
+32. Current log-likelihood: -28174.243
+33. Current log-likelihood: -28173.280
+34. Current log-likelihood: -28172.623
+35. Current log-likelihood: -28172.381
+36. Current log-likelihood: -28172.274
+Optimal log-likelihood: -28172.224
+Site proportion and rates:  (0.346,0.060) (0.184,0.289) (0.150,0.765) (0.131,1.368) (0.074,2.509) (0.116,3.868)
+Parameters optimization took 36 rounds (21.686 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.397 second
+Computing log-likelihood of 99 initial trees ... 6.293 seconds
+Current best score: -28071.550
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27864.418
+Iteration 10 / LogL: -27901.003 / Time: 0h:17m:44s
+Iteration 20 / LogL: -27895.266 / Time: 0h:18m:2s
+Finish initializing candidate tree set (20)
+Current best tree score: -27864.418 / CPU time: 50.215
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 26: -27849.016
+Iteration 30 / LogL: -27866.003 / Time: 0h:18m:19s (0h:4m:52s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -27848.474
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 33: -27845.889
+Iteration 40 / LogL: -27877.450 / Time: 0h:18m:34s (0h:4m:7s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 44: -27839.037
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 47: -27837.866
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 50: -27836.485
+Iteration 50 / LogL: -27836.485 / Time: 0h:18m:51s (0h:4m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 60: -27834.380
+Iteration 60 / LogL: -27834.380 / Time: 0h:19m:6s (0h:3m:49s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 68: -27832.426
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 70: -27829.192
+Iteration 70 / LogL: -27829.192 / Time: 0h:19m:22s (0h:3m:39s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 78: -27829.009
+Iteration 80 / LogL: -27832.732 / Time: 0h:19m:37s (0h:3m:26s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 85: -27828.265
+Iteration 90 / LogL: -27874.539 / Time: 0h:19m:52s (0h:3m:13s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 95: -27826.259
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 96: -27823.804
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 100: -27822.686
+Iteration 100 / LogL: -27822.686 / Time: 0h:20m:8s (0h:3m:19s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 107: -27821.796
+Iteration 110 / LogL: -27861.245 / Time: 0h:20m:23s (0h:3m:9s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 116: -27821.701
+Iteration 120 / LogL: -27822.816 / Time: 0h:20m:38s (0h:3m:3s left)
+Iteration 130 / LogL: -27822.097 / Time: 0h:20m:52s (0h:2m:41s left)
+Iteration 140 / LogL: -27862.489 / Time: 0h:21m:6s (0h:2m:20s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 148: -27821.322
+Iteration 150 / LogL: -27821.400 / Time: 0h:21m:22s (0h:2m:58s left)
+Iteration 160 / LogL: -27823.598 / Time: 0h:21m:36s (0h:2m:38s left)
+Iteration 170 / LogL: -27882.647 / Time: 0h:21m:50s (0h:2m:18s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 177: -27820.969
+Iteration 180 / LogL: -27828.341 / Time: 0h:22m:6s (0h:2m:51s left)
+UPDATE BEST LOG-LIKELIHOOD: -27820.967
+Iteration 190 / LogL: -27852.099 / Time: 0h:22m:20s (0h:2m:31s left)
+Iteration 200 / LogL: -27832.147 / Time: 0h:22m:35s (0h:2m:13s left)
+Iteration 210 / LogL: -27822.661 / Time: 0h:22m:50s (0h:1m:55s left)
+Iteration 220 / LogL: -27823.703 / Time: 0h:23m:5s (0h:1m:37s left)
+Iteration 230 / LogL: -27822.314 / Time: 0h:23m:21s (0h:1m:20s left)
+Iteration 240 / LogL: -27837.327 / Time: 0h:23m:35s (0h:1m:2s left)
+Iteration 250 / LogL: -27821.375 / Time: 0h:23m:50s (0h:0m:45s left)
+Iteration 260 / LogL: -27830.193 / Time: 0h:24m:4s (0h:0m:28s left)
+Iteration 270 / LogL: -27822.038 / Time: 0h:24m:19s (0h:0m:11s left)
+TREE SEARCH COMPLETED AFTER 278 ITERATIONS / Time: 0h:24m:31s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27820.967
+Optimal log-likelihood: -27820.960
+Site proportion and rates:  (0.316,0.046) (0.179,0.228) (0.143,0.609) (0.163,1.204) (0.095,2.457) (0.104,4.118)
+Parameters optimization took 1 rounds (0.335 sec)
+BEST SCORE FOUND : -27820.960
+Total tree length: 27.716
+
+Total number of iterations: 278
+CPU time used for tree search: 6921.169 sec (1h:55m:21s)
+Wall-clock time used for tree search: 438.566 sec (0h:7m:18s)
+Total CPU time used: 23222.775 sec (6h:27m:2s)
+Total wall-clock time used: 1471.400 sec (0h:24m:31s)
+
+---> START RUN NUMBER 4 (seed: 3001)
+Creating fast initial parsimony tree by random order stepwise addition...
+0.185 seconds, parsimony score: 5240 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28795.105
+2. Current log-likelihood: -28122.976
+3. Current log-likelihood: -28107.765
+4. Current log-likelihood: -28105.109
+5. Current log-likelihood: -28102.873
+6. Current log-likelihood: -28101.013
+7. Current log-likelihood: -28099.460
+8. Current log-likelihood: -28098.149
+9. Current log-likelihood: -28097.032
+10. Current log-likelihood: -28096.069
+11. Current log-likelihood: -28095.233
+12. Current log-likelihood: -28094.605
+13. Current log-likelihood: -28094.035
+14. Current log-likelihood: -28093.519
+15. Current log-likelihood: -28093.053
+16. Current log-likelihood: -28092.625
+17. Current log-likelihood: -28092.239
+18. Current log-likelihood: -28091.888
+19. Current log-likelihood: -28091.571
+20. Current log-likelihood: -28091.366
+21. Current log-likelihood: -28091.173
+22. Current log-likelihood: -28091.004
+23. Current log-likelihood: -28090.896
+Optimal log-likelihood: -28090.788
+Site proportion and rates:  (0.332,0.056) (0.158,0.245) (0.095,0.536) (0.146,0.947) (0.119,1.765) (0.151,3.615)
+Parameters optimization took 23 rounds (14.137 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.391 second
+Computing log-likelihood of 99 initial trees ... 6.258 seconds
+Current best score: -28084.168
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27904.788
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -27891.877
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -27875.012
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 6: -27867.666
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 8: -27863.746
+Iteration 10 / LogL: -27873.951 / Time: 0h:25m:21s
+Iteration 20 / LogL: -27886.068 / Time: 0h:25m:40s
+Finish initializing candidate tree set (20)
+Current best tree score: -27863.746 / CPU time: 54.582
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 25: -27861.839
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 26: -27858.256
+Iteration 30 / LogL: -27862.115 / Time: 0h:25m:58s (0h:4m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 33: -27857.821
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -27852.025
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 40: -27850.601
+Iteration 40 / LogL: -27850.601 / Time: 0h:26m:15s (0h:4m:25s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 50: -27847.665
+Iteration 50 / LogL: -27847.665 / Time: 0h:26m:31s (0h:4m:4s left)
+Iteration 60 / LogL: -27883.185 / Time: 0h:26m:46s (0h:3m:25s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 62: -27846.609
+Iteration 70 / LogL: -27869.025 / Time: 0h:27m:3s (0h:3m:21s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 75: -27841.692
+Iteration 80 / LogL: -27846.727 / Time: 0h:27m:18s (0h:3m:20s left)
+Iteration 90 / LogL: -27857.316 / Time: 0h:27m:32s (0h:2m:52s left)
+Iteration 100 / LogL: -27842.035 / Time: 0h:27m:46s (0h:2m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 105: -27841.294
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 107: -27840.884
+Iteration 110 / LogL: -27840.912 / Time: 0h:28m:1s (0h:3m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 112: -27838.681
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 113: -27838.425
+Iteration 120 / LogL: -27872.475 / Time: 0h:28m:16s (0h:2m:56s left)
+Iteration 130 / LogL: -27890.280 / Time: 0h:28m:31s (0h:2m:34s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 134: -27837.661
+Iteration 140 / LogL: -27850.066 / Time: 0h:28m:47s (0h:2m:52s left)
+Iteration 150 / LogL: -27842.289 / Time: 0h:29m:1s (0h:2m:32s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 151: -27836.815
+Iteration 160 / LogL: -27865.818 / Time: 0h:29m:16s (0h:2m:43s left)
+Iteration 170 / LogL: -27841.172 / Time: 0h:29m:32s (0h:2m:24s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 172: -27836.668
+Iteration 180 / LogL: -27838.444 / Time: 0h:29m:47s (0h:2m:42s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 182: -27833.716
+Iteration 190 / LogL: -27852.553 / Time: 0h:30m:3s (0h:2m:41s left)
+Iteration 200 / LogL: -27835.365 / Time: 0h:30m:18s (0h:2m:22s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 209: -27833.166
+Iteration 210 / LogL: -27841.517 / Time: 0h:30m:34s (0h:2m:51s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 218: -27833.046
+Iteration 220 / LogL: -27857.118 / Time: 0h:30m:50s (0h:2m:49s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 230: -27831.633
+Iteration 230 / LogL: -27831.633 / Time: 0h:31m:5s (0h:2m:52s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 234: -27831.599
+Iteration 240 / LogL: -27842.359 / Time: 0h:31m:21s (0h:2m:41s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 245: -27830.407
+Iteration 250 / LogL: -27832.019 / Time: 0h:31m:36s (0h:2m:42s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 258: -27830.222
+Iteration 260 / LogL: -27834.092 / Time: 0h:31m:52s (0h:2m:46s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 262: -27829.140
+Iteration 270 / LogL: -27831.068 / Time: 0h:32m:7s (0h:2m:35s left)
+Iteration 280 / LogL: -27841.220 / Time: 0h:32m:22s (0h:2m:18s left)
+Iteration 290 / LogL: -27832.087 / Time: 0h:32m:37s (0h:2m:1s left)
+Iteration 300 / LogL: -27831.315 / Time: 0h:32m:52s (0h:1m:43s left)
+Iteration 310 / LogL: -27832.752 / Time: 0h:33m:6s (0h:1m:26s left)
+Iteration 320 / LogL: -27832.823 / Time: 0h:33m:21s (0h:1m:9s left)
+Iteration 330 / LogL: -27925.891 / Time: 0h:33m:37s (0h:0m:53s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 334: -27828.072
+Iteration 340 / LogL: -27858.440 / Time: 0h:33m:52s (0h:2m:35s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 350: -27827.762
+Iteration 350 / LogL: -27827.762 / Time: 0h:34m:8s (0h:2m:45s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 357: -27827.263
+Iteration 360 / LogL: -27933.192 / Time: 0h:34m:23s (0h:2m:40s left)
+Iteration 370 / LogL: -27850.516 / Time: 0h:34m:38s (0h:2m:23s left)
+Iteration 380 / LogL: -27834.091 / Time: 0h:34m:53s (0h:2m:6s left)
+Iteration 390 / LogL: -27835.786 / Time: 0h:35m:8s (0h:1m:49s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 400: -27826.773
+Iteration 400 / LogL: -27826.773 / Time: 0h:35m:25s (0h:2m:43s left)
+Iteration 410 / LogL: -27835.999 / Time: 0h:35m:39s (0h:2m:27s left)
+Iteration 420 / LogL: -27881.028 / Time: 0h:35m:54s (0h:2m:10s left)
+Iteration 430 / LogL: -27845.334 / Time: 0h:36m:9s (0h:1m:53s left)
+Iteration 440 / LogL: -27841.743 / Time: 0h:36m:23s (0h:1m:37s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 445: -27826.356
+Iteration 450 / LogL: -27847.388 / Time: 0h:36m:38s (0h:2m:33s left)
+Iteration 460 / LogL: -27827.087 / Time: 0h:36m:53s (0h:2m:17s left)
+Iteration 470 / LogL: -27830.663 / Time: 0h:37m:7s (0h:2m:0s left)
+Iteration 480 / LogL: -27836.857 / Time: 0h:37m:21s (0h:1m:44s left)
+Iteration 490 / LogL: -27826.758 / Time: 0h:37m:35s (0h:1m:28s left)
+Iteration 500 / LogL: -27829.721 / Time: 0h:37m:49s (0h:1m:11s left)
+Iteration 510 / LogL: -27837.370 / Time: 0h:38m:3s (0h:0m:55s left)
+Iteration 520 / LogL: -27857.687 / Time: 0h:38m:18s (0h:0m:39s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 529: -27826.104
+Iteration 530 / LogL: -27855.654 / Time: 0h:38m:33s (0h:2m:37s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 533: -27825.451
+Iteration 540 / LogL: -27835.452 / Time: 0h:38m:47s (0h:2m:27s left)
+Iteration 550 / LogL: -27844.222 / Time: 0h:39m:1s (0h:2m:11s left)
+Iteration 560 / LogL: -27828.514 / Time: 0h:39m:16s (0h:1m:55s left)
+Iteration 570 / LogL: -27837.957 / Time: 0h:39m:31s (0h:1m:39s left)
+Iteration 580 / LogL: -27825.702 / Time: 0h:39m:46s (0h:1m:23s left)
+Iteration 590 / LogL: -27828.168 / Time: 0h:40m:0s (0h:1m:7s left)
+Iteration 600 / LogL: -27835.041 / Time: 0h:40m:15s (0h:0m:51s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 608: -27825.249
+Iteration 610 / LogL: -27826.638 / Time: 0h:40m:30s (0h:2m:34s left)
+Iteration 620 / LogL: -27832.839 / Time: 0h:40m:44s (0h:2m:18s left)
+Iteration 630 / LogL: -27831.749 / Time: 0h:40m:58s (0h:2m:2s left)
+Iteration 640 / LogL: -27827.355 / Time: 0h:41m:12s (0h:1m:46s left)
+Iteration 650 / LogL: -27845.258 / Time: 0h:41m:27s (0h:1m:30s left)
+Iteration 660 / LogL: -27826.566 / Time: 0h:41m:41s (0h:1m:14s left)
+Iteration 670 / LogL: -27835.851 / Time: 0h:41m:56s (0h:0m:59s left)
+Iteration 680 / LogL: -27828.054 / Time: 0h:42m:11s (0h:0m:43s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 683: -27824.885
+Iteration 690 / LogL: -27825.455 / Time: 0h:42m:26s (0h:2m:25s left)
+Iteration 700 / LogL: -27825.070 / Time: 0h:42m:41s (0h:2m:9s left)
+Iteration 710 / LogL: -27826.198 / Time: 0h:42m:56s (0h:1m:53s left)
+Iteration 720 / LogL: -27825.725 / Time: 0h:43m:10s (0h:1m:38s left)
+Iteration 730 / LogL: -27826.981 / Time: 0h:43m:26s (0h:1m:22s left)
+Iteration 740 / LogL: -27826.409 / Time: 0h:43m:41s (0h:1m:6s left)
+Iteration 750 / LogL: -27829.315 / Time: 0h:43m:55s (0h:0m:51s left)
+Iteration 760 / LogL: -27842.814 / Time: 0h:44m:10s (0h:0m:35s left)
+Iteration 770 / LogL: -27854.056 / Time: 0h:44m:24s (0h:0m:20s left)
+Iteration 780 / LogL: -27832.668 / Time: 0h:44m:39s (0h:0m:4s left)
+TREE SEARCH COMPLETED AFTER 784 ITERATIONS / Time: 0h:44m:45s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27824.885
+Optimal log-likelihood: -27824.884
+Site proportion and rates:  (0.315,0.045) (0.184,0.230) (0.148,0.629) (0.158,1.227) (0.096,2.514) (0.099,4.182)
+Parameters optimization took 1 rounds (0.250 sec)
+BEST SCORE FOUND : -27824.884
+Total tree length: 27.788
+
+Total number of iterations: 784
+CPU time used for tree search: 18930.862 sec (5h:15m:30s)
+Wall-clock time used for tree search: 1199.445 sec (0h:19m:59s)
+Total CPU time used: 42384.251 sec (11h:46m:24s)
+Total wall-clock time used: 2685.467 sec (0h:44m:45s)
+
+---> START RUN NUMBER 5 (seed: 4001)
+Creating fast initial parsimony tree by random order stepwise addition...
+0.185 seconds, parsimony score: 5239 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28784.470
+2. Current log-likelihood: -28100.502
+3. Current log-likelihood: -28085.960
+4. Current log-likelihood: -28082.498
+5. Current log-likelihood: -28079.880
+6. Current log-likelihood: -28077.720
+7. Current log-likelihood: -28075.858
+8. Current log-likelihood: -28074.194
+9. Current log-likelihood: -28072.628
+10. Current log-likelihood: -28071.042
+11. Current log-likelihood: -28068.863
+12. Current log-likelihood: -28066.148
+13. Current log-likelihood: -28064.720
+14. Current log-likelihood: -28064.089
+15. Current log-likelihood: -28063.733
+16. Current log-likelihood: -28063.448
+17. Current log-likelihood: -28063.283
+18. Current log-likelihood: -28063.130
+Optimal log-likelihood: -28063.044
+Site proportion and rates:  (0.356,0.065) (0.169,0.290) (0.138,0.717) (0.140,1.286) (0.088,2.451) (0.109,3.990)
+Parameters optimization took 18 rounds (11.190 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.391 second
+Computing log-likelihood of 99 initial trees ... 6.269 seconds
+Current best score: -28063.044
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27937.185
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -27898.751
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -27866.235
+Iteration 10 / LogL: -27904.017 / Time: 0h:45m:32s
+Iteration 20 / LogL: -27912.779 / Time: 0h:45m:52s
+Finish initializing candidate tree set (20)
+Current best tree score: -27866.235 / CPU time: 55.323
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 21: -27858.576
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -27855.283
+Iteration 30 / LogL: -27858.530 / Time: 0h:46m:9s (0h:4m:30s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -27843.538
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -27840.989
+Iteration 40 / LogL: -27878.631 / Time: 0h:46m:25s (0h:4m:5s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 49: -27835.954
+Iteration 50 / LogL: -27851.563 / Time: 0h:46m:39s (0h:3m:50s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 52: -27835.088
+Iteration 60 / LogL: -27835.354 / Time: 0h:46m:54s (0h:3m:20s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 69: -27834.197
+Iteration 70 / LogL: -27837.307 / Time: 0h:47m:8s (0h:3m:25s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 71: -27832.870
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 78: -27832.229
+Iteration 80 / LogL: -27844.631 / Time: 0h:47m:24s (0h:3m:17s left)
+Iteration 90 / LogL: -27893.738 / Time: 0h:47m:38s (0h:2m:50s left)
+Iteration 100 / LogL: -27869.120 / Time: 0h:47m:52s (0h:2m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 108: -27830.486
+Iteration 110 / LogL: -27830.718 / Time: 0h:48m:6s (0h:3m:0s left)
+Iteration 120 / LogL: -27831.715 / Time: 0h:48m:21s (0h:2m:39s left)
+Iteration 130 / LogL: -27835.688 / Time: 0h:48m:35s (0h:2m:19s left)
+Iteration 140 / LogL: -27835.634 / Time: 0h:48m:49s (0h:1m:59s left)
+Iteration 150 / LogL: -27835.949 / Time: 0h:49m:3s (0h:1m:40s left)
+Iteration 160 / LogL: -27834.727 / Time: 0h:49m:16s (0h:1m:21s left)
+Iteration 170 / LogL: -27839.019 / Time: 0h:49m:29s (0h:1m:3s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 172: -27828.683
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 179: -27828.627
+Iteration 180 / LogL: -27840.699 / Time: 0h:49m:46s (0h:2m:46s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 183: -27828.483
+Iteration 190 / LogL: -27860.274 / Time: 0h:50m:0s (0h:2m:34s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 197: -27827.296
+Iteration 200 / LogL: -27864.639 / Time: 0h:50m:15s (0h:2m:40s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 205: -27827.046
+Iteration 210 / LogL: -27829.783 / Time: 0h:50m:30s (0h:2m:36s left)
+Iteration 220 / LogL: -27861.472 / Time: 0h:50m:43s (0h:2m:18s left)
+Iteration 230 / LogL: -27838.856 / Time: 0h:50m:58s (0h:2m:1s left)
+Iteration 240 / LogL: -27835.088 / Time: 0h:51m:13s (0h:1m:45s left)
+UPDATE BEST LOG-LIKELIHOOD: -27827.043
+Iteration 250 / LogL: -27835.777 / Time: 0h:51m:27s (0h:1m:28s left)
+Iteration 260 / LogL: -27837.646 / Time: 0h:51m:42s (0h:1m:12s left)
+Iteration 270 / LogL: -27828.510 / Time: 0h:51m:56s (0h:0m:56s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 271: -27826.953
+Iteration 280 / LogL: -27834.772 / Time: 0h:52m:11s (0h:2m:25s left)
+Iteration 290 / LogL: -27828.174 / Time: 0h:52m:26s (0h:2m:9s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 295: -27825.966
+Iteration 300 / LogL: -27831.535 / Time: 0h:52m:40s (0h:2m:30s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 303: -27823.833
+Iteration 310 / LogL: -27834.407 / Time: 0h:52m:54s (0h:2m:27s left)
+Iteration 320 / LogL: -27845.895 / Time: 0h:53m:8s (0h:2m:10s left)
+Iteration 330 / LogL: -27853.778 / Time: 0h:53m:23s (0h:1m:54s left)
+Iteration 340 / LogL: -27828.913 / Time: 0h:53m:37s (0h:1m:38s left)
+Iteration 350 / LogL: -27825.978 / Time: 0h:53m:51s (0h:1m:22s left)
+Iteration 360 / LogL: -27835.133 / Time: 0h:54m:5s (0h:1m:7s left)
+Iteration 370 / LogL: -27846.624 / Time: 0h:54m:20s (0h:0m:51s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 379: -27822.466
+Iteration 380 / LogL: -27849.258 / Time: 0h:54m:35s (0h:2m:34s left)
+Iteration 390 / LogL: -27831.865 / Time: 0h:54m:51s (0h:2m:18s left)
+Iteration 400 / LogL: -27830.662 / Time: 0h:55m:5s (0h:2m:2s left)
+Iteration 410 / LogL: -27871.849 / Time: 0h:55m:20s (0h:1m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 417: -27822.070
+Iteration 420 / LogL: -27830.453 / Time: 0h:55m:35s (0h:2m:30s left)
+Iteration 430 / LogL: -27824.354 / Time: 0h:55m:48s (0h:2m:14s left)
+Iteration 440 / LogL: -27858.967 / Time: 0h:56m:2s (0h:1m:58s left)
+Iteration 450 / LogL: -27823.822 / Time: 0h:56m:16s (0h:1m:43s left)
+Iteration 460 / LogL: -27898.227 / Time: 0h:56m:30s (0h:1m:27s left)
+Iteration 470 / LogL: -27822.963 / Time: 0h:56m:44s (0h:1m:12s left)
+Iteration 480 / LogL: -27825.616 / Time: 0h:56m:58s (0h:0m:56s left)
+Iteration 490 / LogL: -27856.213 / Time: 0h:57m:11s (0h:0m:41s left)
+Iteration 500 / LogL: -27834.115 / Time: 0h:57m:26s (0h:0m:25s left)
+Iteration 510 / LogL: -27826.943 / Time: 0h:57m:40s (0h:0m:10s left)
+TREE SEARCH COMPLETED AFTER 518 ITERATIONS / Time: 0h:57m:52s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27822.070
+Optimal log-likelihood: -27822.065
+Site proportion and rates:  (0.319,0.047) (0.183,0.238) (0.145,0.639) (0.158,1.231) (0.095,2.511) (0.099,4.166)
+Parameters optimization took 1 rounds (0.567 sec)
+BEST SCORE FOUND : -27822.065
+Total tree length: 27.583
+
+Total number of iterations: 518
+CPU time used for tree search: 12239.305 sec (3h:23m:59s)
+Wall-clock time used for tree search: 775.541 sec (0h:12m:55s)
+Total CPU time used: 54812.564 sec (15h:13m:32s)
+Total wall-clock time used: 3473.002 sec (0h:57m:53s)
+
+---> SUMMARIZE RESULTS FROM 5 RUNS
+
+Run 1 gave best log-likelihood: -27817.772
+Total CPU time for 5 runs: 54813.453 seconds.
+Total wall-clock time for 5 runs: 3473.064 seconds.
+
+
+Analysis results written to: 
+  IQ-TREE report:                05_root/r10_aupl_P_species.iqtree
+  Maximum-likelihood tree:       05_root/r10_aupl_P_species.treefile
+  Trees from independent runs:   05_root/r10_aupl_P_species.runtrees
+  Screen log file:               05_root/r10_aupl_P_species.log
+
+Date and Time: Thu Dec 10 15:32:26 2026

@@ -1,0 +1,400 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 03_trim/roottest.trim.fasta -m NONREV+G4 -B 1000 -T 12 --seed 12345 --root-test -zb 10000 -au --prefix 04_tree/roottest_nonrev --redo --quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  1 12:35:40 2026
+Kernel:  AVX+FMA - 12 threads (32 CPU cores detected)
+
+Reading alignment file 03_trim/roottest.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.000365019 secs using 33.15% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00080204 secs using 649.1% CPU
+Alignment has 48 sequences with 444 columns, 313 distinct patterns
+241 parsimony-informative, 36 singleton sites, 167 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.50204e-05 secs using 1092% CPU
+   1  Rattus_norvegicus_OX1R           6.31%    passed     50.99%
+   2  Rattus_norvegicus_OX2R           0.90%    passed    100.00%
+   3  Mus_musculus_OX2R                0.90%    passed    100.00%
+   4  Canis_lupus_familiaris_OX2R      0.68%    passed    100.00%
+   5  Gallus_gallus_OX2R               0.45%    passed     99.81%
+   6  Sus_scrofa_OX1R                  4.28%    passed     21.77%
+   7  Bos_taurus_OX1R                  4.28%    passed     28.34%
+   8  Danio_rerio_OX2R                 4.95%    passed     97.04%
+   9  Sus_scrofa_OX2R                  0.68%    passed    100.00%
+  10  Homo_sapiens_OX1R                4.28%    passed     31.16%
+  11  Homo_sapiens_OX2R                0.68%    passed    100.00%
+  12  Mus_musculus_OX1R                6.31%    passed     56.44%
+  13  Bos_taurus_OX2R                  0.68%    passed    100.00%
+  14  Loxodonta_africana_OX1R          4.28%    passed     48.91%
+  15  Canis_lupus_familiaris_OX1R      3.83%    passed     23.56%
+  16  Felis_catus_OX1R                 3.83%    passed     18.98%
+  17  Oryzias_latipes_OX2R             4.50%    passed     81.91%
+  18  Loxodonta_africana_OX2R          0.68%    passed     99.96%
+  19  Takifugu_rubripes_OX2R           5.63%    passed     97.36%
+  20  Pan_troglodytes_OX2R             0.68%    passed     99.99%
+  21  Ornithorhynchus_anatinus_OX2R    0.68%    passed     99.99%
+  22  Ornithorhynchus_anatinus_OX1R    6.53%    passed     67.13%
+  23  Xenopus_tropicalis_OX2R          1.13%    passed     76.47%
+  24  Felis_catus_OX2R                 0.68%    passed     99.98%
+  25  Monodelphis_domestica_OX2R       0.68%    passed     99.98%
+  26  Anolis_carolinensis_OX2R         0.45%    passed     94.44%
+  27  Latimeria_chalumnae_OX2R         0.68%    passed     99.53%
+  28  Chrysemys_picta_bellii_OX2R      0.45%    passed    100.00%
+  29  Equus_caballus_OX1R              4.28%    passed     19.31%
+  30  Equus_caballus_OX2R              0.68%    passed     99.99%
+  31  Taeniopygia_guttata_OX2R         0.45%    passed    100.00%
+  32  Pleurodeles_waltl_OX1R           5.18%    passed     87.90%
+  33  Ambystoma_mexicanum_OX1R         4.05%    passed     97.97%
+  34  Lissotriton_helveticus_OX1R      5.18%    passed     99.84%
+  35  Triturus_cristatus_OX1R          5.18%    passed     99.94%
+  36  Lissotriton_vulgaris_OX1R        5.18%    passed     99.72%
+  37  Protopterus_annectens_OX2R      19.37%    passed     98.04%
+  38  Latimeria_chalumnae_OX1R         5.18%    passed     99.72%
+  39  Amblyraja_radiata_OX2R           2.25%    passed     99.74%
+  40  Callorhinchus_milii_OX2R         0.23%    passed    100.00%
+  41  Carcharodon_carcharias_OX2R      1.80%    passed     89.77%
+  42  Hemitrygon_akajei_OX2R          15.99%    passed     86.04%
+  43  Heterodontus_francisci_OX2R      2.25%    passed     72.63%
+  44  Leucoraja_erinaceus_OX2R         2.25%    passed     99.98%
+  45  Narcine_bancroftii_OX2R          2.25%    passed     87.20%
+  46  Pristiophorus_japonicus_OX2R     2.25%    passed     99.36%
+  47  Rhincodon_typus_OX2R             2.48%    passed     38.65%
+  48  Scyliorhinus_canicula_OX2R       4.05%    passed     97.94%
+****  TOTAL                            3.35%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.000185013 secs using 1188% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.009 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+WARNING: NONREV model will estimate 379 substitution rates that might be overfitting!
+WARNING: Please only use NONREV with very large data and always test for model fit!
+
+NOTE: 11 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -10238.880
+2. Current log-likelihood: -9673.927
+3. Current log-likelihood: -9591.693
+4. Current log-likelihood: -9565.540
+5. Current log-likelihood: -9524.997
+6. Current log-likelihood: -9506.794
+7. Current log-likelihood: -9503.191
+8. Current log-likelihood: -9501.008
+9. Current log-likelihood: -9496.192
+10. Current log-likelihood: -9486.960
+11. Current log-likelihood: -9485.865
+12. Current log-likelihood: -9485.166
+13. Current log-likelihood: -9484.965
+14. Current log-likelihood: -9484.408
+15. Current log-likelihood: -9483.209
+16. Current log-likelihood: -9482.310
+Optimal log-likelihood: -9482.244
+Gamma shape alpha: 0.440
+Parameters optimization took 16 rounds (46.110 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0360041 secs using 1201% CPU
+Computing ML distances took 0.036066 sec (of wall-clock time) 0.432775 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00027895 secs using 1251% CPU
+Constructing RapidNJ tree: done in 0.00278616 secs using 1303% CPU
+Computing RapidNJ tree took 0.003101 sec (of wall-clock time) 0.040807 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -9531.977
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.646 second
+Computing log-likelihood of 98 initial trees ... 8.089 seconds
+Current best score: -9482.244
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -9466.097
+Iteration 10 / LogL: -9487.570 / Time: 0h:1m:25s
+BETTER TREE FOUND at iteration 11: -9466.097
+UPDATE BEST LOG-LIKELIHOOD: -9466.097
+Iteration 20 / LogL: -9487.496 / Time: 0h:1m:42s
+Finish initializing candidate tree set (6)
+Current best tree score: -9466.097 / CPU time: 56.345
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -9466.097 / Time: 0h:1m:59s (0h:5m:32s left)
+Iteration 40 / LogL: -9509.774 / Time: 0h:2m:15s (0h:4m:7s left)
+UPDATE BEST LOG-LIKELIHOOD: -9466.096
+Iteration 50 / LogL: -9470.119 / Time: 0h:2m:32s (0h:3m:10s left)
+Log-likelihood cutoff on original alignment: -9504.561
+Iteration 60 / LogL: -9466.097 / Time: 0h:2m:51s (0h:2m:27s left)
+Iteration 70 / LogL: -9466.451 / Time: 0h:3m:8s (0h:1m:52s left)
+Iteration 80 / LogL: -9466.256 / Time: 0h:3m:26s (0h:1m:21s left)
+Iteration 90 / LogL: -9466.101 / Time: 0h:3m:44s (0h:0m:52s left)
+Iteration 100 / LogL: -9466.097 / Time: 0h:4m:2s (0h:0m:26s left)
+Log-likelihood cutoff on original alignment: -9500.210
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.995
+UPDATE BEST LOG-LIKELIHOOD: -9466.096
+Iteration 110 / LogL: -9466.097 / Time: 0h:4m:19s (0h:3m:34s left)
+TREE SEARCH COMPLETED AFTER 112 ITERATIONS / Time: 0h:4m:23s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -9466.096
+2. Current log-likelihood: -9466.001
+3. Current log-likelihood: -9465.775
+4. Current log-likelihood: -9465.737
+5. Current log-likelihood: -9465.704
+6. Current log-likelihood: -9465.650
+7. Current log-likelihood: -9465.635
+8. Current log-likelihood: -9465.624
+9. Current log-likelihood: -9465.589
+10. Current log-likelihood: -9465.450
+11. Current log-likelihood: -9465.284
+12. Current log-likelihood: -9465.255
+13. Current log-likelihood: -9465.198
+14. Current log-likelihood: -9465.156
+Optimal log-likelihood: -9465.147
+Gamma shape alpha: 0.441
+Parameters optimization took 14 rounds (23.072 sec)
+BEST SCORE FOUND : -9465.147
+Testing root positions...
+UPDATE BEST SCORE: -9465.147
+Rooted trees with log-likelihoods printed to 04_tree/roottest_nonrev.roottest.trees
+Reading trees in 04_tree/roottest_nonrev.roottest.trees ...
+
+93 trees detected
+Note: 19.200 MB of RAM required!
+Creating 10000 bootstrap replicates...
+done
+Tree 1 / LogL: -9465.147
+Tree 2 / LogL: -9465.147
+Tree 3 / LogL: -9465.147
+Tree 4 / LogL: -9465.512
+Tree 5 / LogL: -9465.512
+Tree 6 / LogL: -9465.513
+Tree 7 / LogL: -9465.826
+Tree 8 / LogL: -9465.862
+Tree 9 / LogL: -9466.441
+Tree 10 / LogL: -9466.597
+Tree 11 / LogL: -9466.597
+Tree 12 / LogL: -9468.316
+Tree 13 / LogL: -9468.467
+Tree 14 / LogL: -9468.467
+Tree 15 / LogL: -9468.643
+Tree 16 / LogL: -9469.594
+Tree 17 / LogL: -9469.594
+Tree 18 / LogL: -9470.215
+Tree 19 / LogL: -9470.390
+Tree 20 / LogL: -9472.565
+Tree 21 / LogL: -9472.584
+Tree 22 / LogL: -9472.735
+Tree 23 / LogL: -9472.735
+Tree 24 / LogL: -9473.602
+Tree 25 / LogL: -9474.053
+Tree 26 / LogL: -9474.053
+Tree 27 / LogL: -9474.568
+Tree 28 / LogL: -9474.930
+Tree 29 / LogL: -9474.958
+Tree 30 / LogL: -9475.498
+Tree 31 / LogL: -9475.498
+Tree 32 / LogL: -9475.745
+Tree 33 / LogL: -9475.890
+Tree 34 / LogL: -9475.890
+Tree 35 / LogL: -9476.024
+Tree 36 / LogL: -9476.028
+Tree 37 / LogL: -9476.028
+Tree 38 / LogL: -9476.079
+Tree 39 / LogL: -9476.350
+Tree 40 / LogL: -9476.350
+Tree 41 / LogL: -9476.396
+Tree 42 / LogL: -9476.460
+Tree 43 / LogL: -9476.460
+Tree 44 / LogL: -9476.904
+Tree 45 / LogL: -9477.116
+Tree 46 / LogL: -9477.116
+Tree 47 / LogL: -9477.116
+Tree 48 / LogL: -9477.116
+Tree 49 / LogL: -9477.238
+Tree 50 / LogL: -9477.470
+Tree 51 / LogL: -9477.699
+Tree 52 / LogL: -9477.746
+Tree 53 / LogL: -9477.746
+Tree 54 / LogL: -9477.762
+Tree 55 / LogL: -9477.762
+Tree 56 / LogL: -9478.554
+Tree 57 / LogL: -9478.575
+Tree 58 / LogL: -9479.480
+Tree 59 / LogL: -9479.801
+Tree 60 / LogL: -9479.849
+Tree 61 / LogL: -9480.252
+Tree 62 / LogL: -9480.252
+Tree 63 / LogL: -9480.613
+Tree 64 / LogL: -9480.640
+Tree 65 / LogL: -9480.853
+Tree 66 / LogL: -9481.019
+Tree 67 / LogL: -9481.139
+Tree 68 / LogL: -9481.574
+Tree 69 / LogL: -9481.574
+Tree 70 / LogL: -9483.411
+Tree 71 / LogL: -9483.411
+Tree 72 / LogL: -9484.604
+Tree 73 / LogL: -9484.604
+Tree 74 / LogL: -9485.774
+Tree 75 / LogL: -9485.774
+Tree 76 / LogL: -9485.774
+Tree 77 / LogL: -9486.296
+Tree 78 / LogL: -9487.615
+Tree 79 / LogL: -9487.615
+Tree 80 / LogL: -9487.843
+Tree 81 / LogL: -9487.843
+Tree 82 / LogL: -9487.993
+Tree 83 / LogL: -9488.149
+Tree 84 / LogL: -9488.832
+Tree 85 / LogL: -9488.834
+Tree 86 / LogL: -9488.834
+Tree 87 / LogL: -9489.473
+Tree 88 / LogL: -9491.401
+Tree 89 / LogL: -9491.570
+Tree 90 / LogL: -9493.964
+Tree 91 / LogL: -9494.174
+Tree 92 / LogL: -9496.048
+Tree 93 / LogL: -9496.048
+Performing RELL-BP test...
+Performing KH and SH test...
+Performing ELW test...
+Performing approximately unbiased (AU) test...
+70 MB required for AU test
+Generating 10 x 10000 multiscale bootstrap replicates... 0.271 seconds
+TreeID	AU	RSS	d	c
+1	0.824	6.476	-0.354	0.578
+2	0.826	7.442	-0.374	0.566
+3	0.828	7.838	-0.374	0.571
+4	0.705	5.585	-0.084	0.454
+5	0.703	5.295	-0.085	0.447
+6	0.716	6.916	-0.120	0.451
+7	0.435	12.239	1.211	1.048
+8	0.310	10.060	1.055	0.560
+9	0.211	6.575	1.365	0.564
+10	0.183	1.940	1.295	0.391
+11	0.187	1.545	1.288	0.399
+12	0.231	10.668	1.173	0.436
+13	0.266	4.737	1.415	0.791
+14	0.270	4.462	1.407	0.794
+15	0.118	9.569	1.871	0.685
+16	0.163	3.316	1.610	0.628
+17	0.163	3.299	1.608	0.628
+18	0.082	4.751	1.875	0.482
+19	0.023	2.907	2.610	0.611
+20	0.023	16.092	2.403	0.402
+21	0.018	2.651	2.522	0.430
+22	0.007	1.300	2.891	0.455
+23	0.008	1.130	2.877	0.456
+24	0.042	7.757	2.065	0.339
+25	0.015	5.870	2.609	0.452
+26	0.016	5.870	2.607	0.455
+27	0.014	5.670	2.473	0.278
+28	0.000	1.234	4.586	0.164
+29	0.007	3.447	2.979	0.528
+30	0.000	1.448	10.556	-2.837
+31	0.000	0.514	13.115	-4.117
+32	0.015	5.602	2.490	0.329
+33	0.019	4.987	2.608	0.523
+34	0.020	4.468	2.597	0.534
+35	0.005	2.124	3.265	0.709
+36	0.003	2.754	3.370	0.635
+37	0.004	2.952	3.318	0.687
+38	0.004	0.710	3.616	0.964
+39	0.000	1.916	3.867	0.510
+40	0.000	1.916	3.867	0.509
+41	0.000	2.065	3.858	0.522
+42	0.006	3.914	3.151	0.622
+43	0.007	4.590	3.111	0.666
+44	0.003	7.665	3.031	0.323
+45	0.000	0.600	4.439	0.445
+46	0.000	0.714	4.360	0.488
+47	0.000	1.034	4.569	0.215
+48	0.000	0.632	4.409	0.464
+49	0.000	3.667	5.390	-0.426
+50	0.011	9.674	2.747	0.454
+51	0.004	4.608	2.997	0.376
+52	0.000	1.068	4.006	0.318
+53	0.000	1.064	4.022	0.313
+54	0.000	4.555	3.905	0.563
+55	0.000	4.574	3.902	0.565
+56	0.000	0.161	4.833	0.394
+57	0.000	0.163	4.858	0.375
+58	0.003	6.986	2.956	0.199
+59	0.007	3.700	2.858	0.397
+60	0.006	2.799	3.030	0.499
+61	0.000	6.343	3.785	0.112
+62	0.000	5.975	3.761	0.125
+63	0.005	6.437	2.802	0.246
+64	0.002	5.700	3.082	0.238
+65	0.001	7.606	3.590	0.324
+66	0.000	3.255	4.324	0.114
+67	0.000	0.900	4.116	0.107
+68	0.000	0.000	12.579	-3.681
+69	0.000	0.000	10.726	-2.757
+70	0.001	4.496	3.638	0.449
+71	0.001	3.683	3.641	0.471
+72	0.000	0.900	4.209	0.401
+73	0.000	0.895	4.205	0.403
+74	0.002	7.320	3.294	0.393
+75	0.002	6.679	3.318	0.371
+76	0.002	7.279	3.296	0.392
+77	0.000	2.970	4.051	0.249
+78	0.000	1.006	3.901	0.275
+79	0.000	1.005	3.902	0.274
+80	0.000	1.308	4.911	-0.146
+81	0.000	1.290	4.922	-0.154
+82	0.000	2.876	4.553	0.024
+83	0.000	0.000	9.306	-1.967
+84	0.000	1.512	4.744	-0.023
+85	0.000	1.134	4.588	0.179
+86	0.000	1.169	4.572	0.188
+87	0.000	0.169	10.509	-2.777
+88	0.000	2.016	4.020	0.355
+89	0.000	2.079	3.739	0.413
+90	0.000	0.126	4.834	0.371
+91	0.000	1.993	4.447	0.134
+92	0.000	0.692	4.518	0.342
+93	0.000	0.693	4.518	0.342
+Time for AU test: 0.278 seconds
+Time for evaluating all trees: 4.826 sec.
+Tree test results printed to 04_tree/roottest_nonrev.roottest.csv
+Creating bootstrap support values...
+Split supports printed to NEXUS file 04_tree/roottest_nonrev.splits.nex
+Total tree length: 5.754
+
+Total number of iterations: 112
+CPU time used for tree search: 2465.687 sec (0h:41m:5s)
+Wall-clock time used for tree search: 216.638 sec (0h:3m:36s)
+Total CPU time used: 3685.607 sec (1h:1m:25s)
+Total wall-clock time used: 321.850 sec (0h:5m:21s)
+Computing rootstrap supports...
+Annotated tree (best viewed in FigTree) written to 04_tree/roottest_nonrev.rootstrap.nex
+
+Computing bootstrap consensus tree...
+Reading input file 04_tree/roottest_nonrev.splits.nex...
+48 taxa and 256 splits.
+Consensus tree written to 04_tree/roottest_nonrev.contree
+Reading input trees file 04_tree/roottest_nonrev.contree
+Log-likelihood of consensus tree: -9465.147
+
+Analysis results written to: 
+  IQ-TREE report:                04_tree/roottest_nonrev.iqtree
+  Maximum-likelihood tree:       04_tree/roottest_nonrev.treefile
+  Likelihood distances:          04_tree/roottest_nonrev.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          04_tree/roottest_nonrev.splits.nex
+  Consensus tree:                04_tree/roottest_nonrev.contree
+  ML tree with rootstrap:        04_tree/roottest_nonrev.rootstrap.nex
+  Root testing results:          04_tree/roottest_nonrev.roottest.csv
+  Screen log file:               04_tree/roottest_nonrev.log
+
+Date and Time: Tue Dec  1 12:41:03 2026

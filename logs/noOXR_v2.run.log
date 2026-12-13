@@ -1,0 +1,202 @@
+=== выравнивание (MAFFT L-INS-i) ===
+=== обрезка (trimAl -automated1) ===
+=== дерево (IQ-TREE) ===
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 03_trim/noOXR_v2.trim.fasta -m MFP --mset LG,WAG,JTT,VT -B 1000 --alrt 1000 -T 8 --seed 12345 --prefix 04_tree/noOXR_v2 --redo
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 22:50:15 2026
+Kernel:  AVX+FMA - 8 threads (32 CPU cores detected)
+
+Reading alignment file 03_trim/noOXR_v2.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.00118303 secs using 9.89% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000619888 secs using 437.8% CPU
+Alignment has 31 sequences with 422 columns, 239 distinct patterns
+188 parsimony-informative, 34 singleton sites, 200 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.40667e-05 secs using 92.42% CPU
+   1  Rattus_norvegicus_OX1R           1.90%    passed     82.13%
+   2  Rattus_norvegicus_OX2R           0.24%    passed    100.00%
+   3  Mus_musculus_OX2R                0.24%    passed    100.00%
+   4  Canis_lupus_familiaris_OX2R      0.00%    passed    100.00%
+   5  Gallus_gallus_OX2R               0.00%    passed     97.77%
+   6  Sus_scrofa_OX1R                  0.00%    passed     58.30%
+   7  Bos_taurus_OX1R                  0.00%    passed     64.91%
+   8  Danio_rerio_OX2R                 2.13%    passed     90.13%
+   9  Sus_scrofa_OX2R                  0.00%    passed    100.00%
+  10  Homo_sapiens_OX1R                0.00%    passed     68.04%
+  11  Homo_sapiens_OX2R                0.00%    passed    100.00%
+  12  Mus_musculus_OX1R                1.90%    passed     84.79%
+  13  Bos_taurus_OX2R                  0.00%    passed    100.00%
+  14  Loxodonta_africana_OX1R          0.00%    passed     85.59%
+  15  Canis_lupus_familiaris_OX1R      0.00%    passed     64.58%
+  16  Felis_catus_OX1R                 0.00%    passed     61.81%
+  17  Oryzias_latipes_OX2R             1.66%    passed     66.49%
+  18  Loxodonta_africana_OX2R          0.00%    passed     99.95%
+  19  Takifugu_rubripes_OX2R           2.84%    passed     93.61%
+  20  Pan_troglodytes_OX2R             0.00%    passed     99.99%
+  21  Ornithorhynchus_anatinus_OX2R    0.00%    passed     99.99%
+  22  Ornithorhynchus_anatinus_OX1R    2.61%    passed     73.87%
+  23  Xenopus_tropicalis_OX2R          0.47%    passed     39.92%
+  24  Felis_catus_OX2R                 0.00%    passed     99.87%
+  25  Monodelphis_domestica_OX2R       0.00%    passed     99.98%
+  26  Anolis_carolinensis_OX2R         0.00%    passed     98.42%
+  27  Latimeria_chalumnae_OX2R         0.00%    passed     96.91%
+  28  Chrysemys_picta_bellii_OX2R      0.00%    passed    100.00%
+  29  Equus_caballus_OX1R              0.00%    passed     48.06%
+  30  Equus_caballus_OX2R              0.00%    passed     99.99%
+  31  Taeniopygia_guttata_OX2R         0.00%    passed     99.99%
+****  TOTAL                            0.45%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.00010705 secs using 577.3% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.004 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -5576.323
+Optimal log-likelihood: -5576.319
+Proportion of invariable sites: 0.241
+Gamma shape alpha: 0.575
+Parameters optimization took 1 rounds (0.016 sec)
+Time for fast ML tree search: 0.184 seconds
+
+NOTE: ModelFinder requires 13 MB RAM!
+ModelFinder will test up to 176 protein models (sample size: 422 epsilon: 0.100) ...
+Akaike Information Criterion:           JTT+R3
+Corrected Akaike Information Criterion: JTT+R3
+Bayesian Information Criterion:         JTT+I+G4
+Best-fit model: JTT+I+G4 chosen according to BIC
+
+All model information printed to 04_tree/noOXR_v2.model.gz
+CPU time for ModelFinder: 24.754 seconds (0h:0m:24s)
+Wall-clock time for ModelFinder: 3.139 seconds (0h:0m:3s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 0.641 / Estimate: 0.000, 0.380 / LogL: -5454.924
+Init pinv, alpha: 0.053, 0.641 / Estimate: 0.062, 0.422 / LogL: -5453.462
+Init pinv, alpha: 0.105, 0.641 / Estimate: 0.119, 0.471 / LogL: -5452.327
+Init pinv, alpha: 0.158, 0.641 / Estimate: 0.171, 0.528 / LogL: -5451.578
+Init pinv, alpha: 0.211, 0.641 / Estimate: 0.215, 0.589 / LogL: -5451.222
+Init pinv, alpha: 0.263, 0.641 / Estimate: 0.257, 0.666 / LogL: -5451.194
+Init pinv, alpha: 0.316, 0.641 / Estimate: 0.288, 0.738 / LogL: -5451.435
+Init pinv, alpha: 0.369, 0.641 / Estimate: 0.292, 0.750 / LogL: -5451.497
+Init pinv, alpha: 0.421, 0.641 / Estimate: 0.291, 0.746 / LogL: -5451.477
+Init pinv, alpha: 0.474, 0.641 / Estimate: 0.290, 0.743 / LogL: -5451.462
+Optimal pinv,alpha: 0.257, 0.666 / LogL: -5451.194
+
+Parameters optimization took 0.992 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0550022 secs using 273.1% CPU
+Computing ML distances took 0.055068 sec (of wall-clock time) 0.150706 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 7.10487e-05 secs using 793.8% CPU
+Constructing RapidNJ tree: done in 0.00112891 secs using 305.3% CPU
+Computing RapidNJ tree took 0.001415 sec (of wall-clock time) 0.012624 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -5483.581
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.299 second
+Computing log-likelihood of 98 initial trees ... 0.618 seconds
+Current best score: -5451.194
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -5451.068
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -5450.889
+UPDATE BEST LOG-LIKELIHOOD: -5450.889
+Iteration 10 / LogL: -5450.889 / Time: 0h:0m:6s
+UPDATE BEST LOG-LIKELIHOOD: -5450.889
+Iteration 20 / LogL: -5451.180 / Time: 0h:0m:7s
+Finish initializing candidate tree set (4)
+Current best tree score: -5450.889 / CPU time: 3.339
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -5451.019 / Time: 0h:0m:9s (0h:0m:15s left)
+Iteration 40 / LogL: -5450.890 / Time: 0h:0m:10s (0h:0m:12s left)
+Iteration 50 / LogL: -5451.180 / Time: 0h:0m:12s (0h:0m:9s left)
+Log-likelihood cutoff on original alignment: -5478.823
+Iteration 60 / LogL: -5450.900 / Time: 0h:0m:13s (0h:0m:7s left)
+Iteration 70 / LogL: -5450.965 / Time: 0h:0m:15s (0h:0m:5s left)
+Iteration 80 / LogL: -5450.890 / Time: 0h:0m:16s (0h:0m:3s left)
+Iteration 90 / LogL: -5451.012 / Time: 0h:0m:18s (0h:0m:2s left)
+Iteration 100 / LogL: -5450.890 / Time: 0h:0m:19s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -5479.271
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.997
+UPDATE BEST LOG-LIKELIHOOD: -5450.889
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:0m:20s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -5450.889
+Optimal log-likelihood: -5450.886
+Proportion of invariable sites: 0.253
+Gamma shape alpha: 0.663
+Parameters optimization took 1 rounds (0.018 sec)
+BEST SCORE FOUND : -5450.886
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.061 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 04_tree/noOXR_v2.splits.nex
+Total tree length: 2.717
+
+Total number of iterations: 103
+CPU time used for tree search: 128.168 sec (0h:2m:8s)
+Wall-clock time used for tree search: 16.262 sec (0h:0m:16s)
+Total CPU time used: 162.770 sec (0h:2m:42s)
+Total wall-clock time used: 20.684 sec (0h:0m:20s)
+
+Computing bootstrap consensus tree...
+Reading input file 04_tree/noOXR_v2.splits.nex...
+31 taxa and 204 splits.
+Consensus tree written to 04_tree/noOXR_v2.contree
+Reading input trees file 04_tree/noOXR_v2.contree
+Log-likelihood of consensus tree: -5450.887
+
+Analysis results written to: 
+  IQ-TREE report:                04_tree/noOXR_v2.iqtree
+  Maximum-likelihood tree:       04_tree/noOXR_v2.treefile
+  Likelihood distances:          04_tree/noOXR_v2.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          04_tree/noOXR_v2.splits.nex
+  Consensus tree:                04_tree/noOXR_v2.contree
+  Screen log file:               04_tree/noOXR_v2.log
+
+Date and Time: Sun Nov 29 22:50:36 2026
+     003-0054-0 (thread    6) identical     003-0055-0 (thread    5) identical     003-0056-1 (thread    4) identical     003-0057-0 (thread    3) identical     003-0058-1 (thread    7) identical     003-0058-1 (thread    7) worse      004-0000-1 (thread    7) identical     004-0001-1 (thread    1) identical     004-0002-0 (thread    8) identical     004-0003-0 (thread    2) identical     004-0004-0 (thread    5) identical     004-0005-1 (thread    6) identical     004-0006-0 (thread    4) identical     004-0007-1 (thread    3) identical     004-0008-1 (thread    1) identical     004-0009-1 (thread    2) identical     004-0010-0 (thread    7) identical     004-0010-0 (thread    4) identical     004-0012-0 (thread    8) identical     004-0013-1 (thread    3) identical     004-0014-1 (thread    6) identical     004-0015-0 (thread    5) identical     004-0016-0 (thread    1) identical     004-0017-1 (thread    2) identical     004-0018-0 (thread    7) identical     004-0019-1 (thread    4) identical     004-0020-0 (thread    8) identical     004-0021-1 (thread    3) identical     004-0022-0 (thread    6) identical     004-0023-0 (thread    1) identical     004-0024-1 (thread    2) identical     004-0025-1 (thread    4) identical     004-0026-0 (thread    8) identical     004-0027-1 (thread    5) identical     004-0028-0 (thread    7) identical     004-0029-1 (thread    3) identical     004-0030-1 (thread    1) identical     004-0031-0 (thread    6) identical     004-0032-0 (thread    2) identical     004-0033-0 (thread    8) identical     004-0034-1 (thread    4) identical     004-0035-0 (thread    7) identical     004-0036-1 (thread    5) identical     004-0037-0 (thread    1) identical     004-0038-1 (thread    3) identical     004-0039-1 (thread    8) identical     004-0040-1 (thread    6) identical     004-0041-0 (thread    2) identical     004-0042-1 (thread    7) identical     004-0043-1 (thread    1) identical     004-0043-1 (thread    1) worse      004-0044-1 (thread    8) identical     004-0045-0 (thread    4) identical     004-0046-0 (thread    5) identical     004-0047-1 (thread    2) identical     004-0047-1 (thread    2) worse      004-0048-0 (thread    3) identical     004-0049-1 (thread    1) identical     004-0050-0 (thread    8) identical     004-0051-0 (thread    6) identical     004-0052-1 (thread    4) identical     004-0053-0 (thread    7) identical     004-0054-1 (thread    2) identical     004-0055-1 (thread    1) identical     004-0056-0 (thread    5) identical     004-0057-1 (thread    8) identical     004-0057-1 (thread    8) worse      004-0058-0 (thread    3) identical     
+Converged.
+done
+dvtditr (aa) Version 7.526
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+8 thread(s)
+
+
+Strategy:
+ L-INS-i (Probably most accurate, very slow)
+ Iterative refinement method (<16) with LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,106 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 03_trim/rooted_v2.trim.fasta -m JTT+G4 -z 04_tree/rooted_v2.candidates.nwk -n 0 -zb 10000 -au -T 8 --seed 12345 --prefix 04_tree/rooted_v2_AU --redo
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 22:54:10 2026
+Kernel:  AVX+FMA - 8 threads (32 CPU cores detected)
+
+Reading alignment file 03_trim/rooted_v2.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.000290871 secs using 39.88% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00069499 secs using 797.6% CPU
+Alignment has 35 sequences with 421 columns, 349 distinct patterns
+319 parsimony-informative, 16 singleton sites, 86 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.50204e-05 secs using 818.9% CPU
+   1  Rattus_norvegicus_OX1R           1.90%    passed     84.66%
+   2  Rattus_norvegicus_OX2R           0.24%    passed    100.00%
+   3  Mus_musculus_OX2R                0.24%    passed    100.00%
+   4  Canis_lupus_familiaris_OX2R      0.00%    passed    100.00%
+   5  Gallus_gallus_OX2R               0.00%    passed     97.74%
+   6  Sus_scrofa_OX1R                  0.00%    passed     64.93%
+   7  Bos_taurus_OX1R                  0.00%    passed     69.35%
+   8  Danio_rerio_OX2R                 2.14%    passed     85.69%
+   9  Sus_scrofa_OX2R                  0.00%    passed    100.00%
+  10  Homo_sapiens_OX1R                0.00%    passed     73.77%
+  11  Homo_sapiens_OX2R                0.00%    passed     99.99%
+  12  Mus_musculus_OX1R                1.90%    passed     86.60%
+  13  Bos_taurus_OX2R                  0.00%    passed    100.00%
+  14  Loxodonta_africana_OX1R          0.00%    passed     87.97%
+  15  Canis_lupus_familiaris_OX1R      0.00%    passed     69.62%
+  16  Felis_catus_OX1R                 0.00%    passed     67.61%
+  17  Oryzias_latipes_OX2R             1.66%    passed     59.95%
+  18  Loxodonta_africana_OX2R          0.00%    passed     99.98%
+  19  Takifugu_rubripes_OX2R           2.85%    passed     82.13%
+  20  Pan_troglodytes_OX2R             0.00%    passed     99.97%
+  21  Ornithorhynchus_anatinus_OX2R    0.00%    passed     99.97%
+  22  Ornithorhynchus_anatinus_OX1R    2.61%    passed     76.33%
+  23  Xenopus_tropicalis_OX2R          0.48%    passed     51.73%
+  24  Felis_catus_OX2R                 0.00%    passed     99.87%
+  25  Monodelphis_domestica_OX2R       0.00%    passed     99.92%
+  26  Anolis_carolinensis_OX2R         0.00%    passed     98.79%
+  27  Latimeria_chalumnae_OX2R         0.00%    passed     98.21%
+  28  Chrysemys_picta_bellii_OX2R      0.00%    passed    100.00%
+  29  Equus_caballus_OX1R              0.00%    passed     48.78%
+  30  Equus_caballus_OX2R              0.00%    passed     99.99%
+  31  Taeniopygia_guttata_OX2R         0.00%    passed     99.98%
+  32  Homo_sapiens_NPFFR1              8.79%    passed      6.39%
+  33  Homo_sapiens_NPFFR2              9.98%    failed      0.20%
+  34  Mus_musculus_NPFFR1              8.31%    passed     15.11%
+  35  Mus_musculus_NPFFR2             10.69%    passed     26.34%
+****  TOTAL                            1.48%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.000130892 secs using 612.7% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.008 seconds
+
+NOTE: 8 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7693.822
+2. Current log-likelihood: -7569.568
+3. Current log-likelihood: -7561.580
+4. Current log-likelihood: -7561.110
+5. Current log-likelihood: -7561.027
+6. Current log-likelihood: -7560.994
+Optimal log-likelihood: -7560.979
+Gamma shape alpha: 0.542
+Parameters optimization took 6 rounds (0.208 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -7560.979
+Total tree length: 9.892
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 1.839 sec (0h:0m:1s)
+Total wall-clock time used: 0.232 sec (0h:0m:0s)
+Reading trees in 04_tree/rooted_v2.candidates.nwk ...
+
+2 trees detected
+Note: 13.621 MB of RAM required!
+Creating 10000 bootstrap replicates...
+done
+Tree 1 / LogL: -7557.368
+Tree 2 / LogL: -7558.868
+Performing RELL-BP test...
+Performing KH and SH test...
+Performing ELW test...
+Performing approximately unbiased (AU) test...
+1 MB required for AU test
+Generating 10 x 10000 multiscale bootstrap replicates... 0.123 seconds
+TreeID	AU	RSS	d	c
+1	0.661	18.255	-0.359	0.058
+2	0.339	18.255	0.359	-0.058
+Time for AU test: 0.123 seconds
+Time for evaluating all trees: 0.233 sec.
+
+Analysis results written to: 
+  IQ-TREE report:                04_tree/rooted_v2_AU.iqtree
+  Maximum-likelihood tree:       04_tree/rooted_v2_AU.treefile
+  Evaluated user trees:          04_tree/rooted_v2_AU.trees
+  Screen log file:               04_tree/rooted_v2_AU.log
+
+Date and Time: Sun Nov 29 22:54:10 2026

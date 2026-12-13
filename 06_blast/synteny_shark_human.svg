@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="660" viewBox="0 0 1280 660" font-family="Helvetica, Arial, sans-serif">
+<rect width="1280" height="660" fill="#fff"/>
+<text x="24.0" y="30.0" font-size="18" text-anchor="start" fill="#222" font-weight="bold" >Синтения орексиновых рецепторов: человек и кошачья акула (Scyliorhinus canicula)</text>
+<text x="24.0" y="50.0" font-size="12" text-anchor="start" fill="#555" font-weight="normal" >порядок генов без масштаба; стрелка — направление гена; полосы — ортологи; разрыв // — далёкие участки той же хромосомы</text>
+<text x="24.0" y="92.0" font-size="16" text-anchor="start" fill="#222" font-weight="bold" >A. Окружение OX1R (HCRTR1)</text>
+<text x="24.0" y="111.0" font-size="12" text-anchor="start" fill="#555" font-weight="normal" >У акулы на месте HCRTR1, вплотную к pef1, лежит псевдоген ψOX1R (3 экзона, 2 стоп-кодона, сдвиг рамки); блок с tinagl1–col16a1 перенесён</text>
+<text x="124.0" y="166.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold" >Человек</text>
+<line x1="132" y1="162" x2="874" y2="162" stroke="#888" stroke-width="2"/>
+<polygon points="196.0,152.0 150.0,152.0 140.0,162.0 150.0,172.0 196.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="263.0,152.0 217.0,152.0 207.0,162.0 217.0,172.0 263.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="274.0,152.0 320.0,152.0 330.0,162.0 320.0,172.0 274.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="397.0,152.0 351.0,152.0 341.0,162.0 351.0,172.0 397.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="408.0,152.0 454.0,152.0 464.0,162.0 454.0,172.0 408.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="475.0,152.0 521.0,152.0 531.0,162.0 521.0,172.0 475.0,172.0" fill="#e0a526" stroke="#555" stroke-width="0.8"/>
+<polygon points="542.0,152.0 588.0,152.0 598.0,162.0 588.0,172.0 542.0,172.0" fill="#d1495b" stroke="#555" stroke-width="0.8"/>
+<polygon points="665.0,152.0 619.0,152.0 609.0,162.0 619.0,172.0 665.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="732.0,152.0 686.0,152.0 676.0,162.0 686.0,172.0 732.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="799.0,152.0 753.0,152.0 743.0,162.0 753.0,172.0 799.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="866.0,152.0 820.0,152.0 810.0,162.0 820.0,172.0 866.0,172.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<text x="503.0" y="128.0" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" >chr1p35: 31,18–31,82 Мб</text>
+<text x="124.0" y="286.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold" font-style="italic">S. canicula</text>
+<line x1="132" y1="282" x2="673" y2="282" stroke="#888" stroke-width="2"/>
+<polygon points="140.0,272.0 186.0,272.0 196.0,282.0 186.0,292.0 140.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="207.0,272.0 253.0,272.0 263.0,282.0 253.0,292.0 207.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="330.0,272.0 284.0,272.0 274.0,282.0 284.0,292.0 330.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="341.0,272.0 387.0,272.0 397.0,282.0 387.0,292.0 341.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="408.0,272.0 454.0,272.0 464.0,282.0 454.0,292.0 408.0,292.0" fill="#fff" stroke="#d1495b" stroke-dasharray="4 2.5" stroke-width="2"/>
+<polygon points="531.0,272.0 485.0,272.0 475.0,282.0 485.0,292.0 531.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="598.0,272.0 552.0,272.0 542.0,282.0 552.0,292.0 598.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="665.0,272.0 619.0,272.0 609.0,282.0 619.0,292.0 665.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<text x="402.5" y="326.0" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" >NC_052146.1: 109,0–109,6 Мб</text>
+<line x1="697.5" y1="291" x2="705.5" y2="273" stroke="#555" stroke-width="1.6"/>
+<line x1="705.5" y1="291" x2="713.5" y2="273" stroke="#555" stroke-width="1.6"/>
+<line x1="708" y1="282" x2="1249" y2="282" stroke="#888" stroke-width="2"/>
+<polygon points="772.0,272.0 726.0,272.0 716.0,282.0 726.0,292.0 772.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="839.0,272.0 793.0,272.0 783.0,282.0 793.0,292.0 839.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="906.0,272.0 860.0,272.0 850.0,282.0 860.0,292.0 906.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="917.0,272.0 963.0,272.0 973.0,282.0 963.0,292.0 917.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="1040.0,272.0 994.0,272.0 984.0,282.0 994.0,292.0 1040.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="1051.0,272.0 1097.0,272.0 1107.0,282.0 1097.0,292.0 1051.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="1118.0,272.0 1164.0,272.0 1174.0,282.0 1164.0,292.0 1118.0,292.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="1185.0,272.0 1231.0,272.0 1241.0,282.0 1231.0,292.0 1185.0,292.0" fill="#e0a526" stroke="#555" stroke-width="0.8"/>
+<text x="978.5" y="326.0" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" >NC_052146.1: 162,7–165,6 Мб</text>
+<polygon points="210.0,194.0 260.0,194.0 193.0,250.0 143.0,250.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="478.0,194.0 528.0,194.0 1238.0,250.0 1188.0,250.0" fill="#e0a526" opacity="0.28"/>
+<polygon points="612.0,194.0 662.0,194.0 528.0,250.0 478.0,250.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="679.0,194.0 729.0,194.0 769.0,250.0 719.0,250.0" fill="#9a9a9a" opacity="0.28"/>
+<line x1="570.0" y1="194.0" x2="436.0" y2="250.0" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="168.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">NKAIN1</text>
+<text x="235.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">SNRNP40</text>
+<text x="302.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">ZCCHC17</text>
+<text x="369.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">FABP3</text>
+<text x="436.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">SERINC2</text>
+<text x="503.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">TINAGL1</text>
+<text x="570.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#d1495b" font-weight="bold" font-style="italic">HCRTR1</text>
+<text x="637.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">PEF1</text>
+<text x="704.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">COL16A1</text>
+<text x="771.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">ADGRB2</text>
+<text x="838.0" y="187.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">SPOCD1</text>
+<text x="168.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">snrnp40</text>
+<text x="235.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">mfsd2ab</text>
+<text x="302.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">fbxo39-like</text>
+<text x="369.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">cd276-like</text>
+<text x="436.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#d1495b" font-weight="bold" font-style="italic">ψOX1R</text>
+<text x="503.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">pef1</text>
+<text x="570.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">ywhab-like</text>
+<text x="637.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">znf706</text>
+<text x="744.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">col16a1</text>
+<text x="811.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">trit1</text>
+<text x="878.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">col9a2</text>
+<text x="945.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">smap2-like</text>
+<text x="1012.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">rims3</text>
+<text x="1079.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">nfyc</text>
+<text x="1146.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">kcnq4</text>
+<text x="1213.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">tinagl1</text>
+<text x="24.0" y="372.0" font-size="16" text-anchor="start" fill="#222" font-weight="bold" >B. Окружение OX2R (HCRTR2)</text>
+<text x="24.0" y="391.0" font-size="12" text-anchor="start" fill="#555" font-weight="normal" >Порядок bmp5–hmgcll1–gfral–hcrtr2–fam83b–mlip–lrrc1–gclc–elovl5 сохранён; у акулы это единственный рабочий орексиновый рецептор</text>
+<text x="124.0" y="446.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold" >Человек</text>
+<line x1="132" y1="442" x2="941" y2="442" stroke="#888" stroke-width="2"/>
+<polygon points="196.0,432.0 150.0,432.0 140.0,442.0 150.0,452.0 196.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="263.0,432.0 217.0,432.0 207.0,442.0 217.0,452.0 263.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="330.0,432.0 284.0,432.0 274.0,442.0 284.0,452.0 330.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="341.0,432.0 387.0,432.0 397.0,442.0 387.0,452.0 341.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="408.0,432.0 454.0,432.0 464.0,442.0 454.0,452.0 408.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="475.0,432.0 521.0,432.0 531.0,442.0 521.0,452.0 475.0,452.0" fill="#e0a526" stroke="#555" stroke-width="0.8"/>
+<polygon points="542.0,432.0 588.0,432.0 598.0,442.0 588.0,452.0 542.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="609.0,432.0 655.0,432.0 665.0,442.0 655.0,452.0 609.0,452.0" fill="#2e86ab" stroke="#555" stroke-width="0.8"/>
+<polygon points="676.0,432.0 722.0,432.0 732.0,442.0 722.0,452.0 676.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="799.0,432.0 753.0,432.0 743.0,442.0 753.0,452.0 799.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="866.0,432.0 820.0,432.0 810.0,442.0 820.0,452.0 866.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="933.0,432.0 887.0,432.0 877.0,442.0 887.0,452.0 933.0,452.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<text x="536.5" y="408.0" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" >chr6p12: 53,27–56,39 Мб</text>
+<text x="124.0" y="566.0" font-size="13" text-anchor="end" fill="#222" font-weight="bold" font-style="italic">S. canicula</text>
+<line x1="132" y1="562" x2="874" y2="562" stroke="#888" stroke-width="2"/>
+<polygon points="196.0,552.0 150.0,552.0 140.0,562.0 150.0,572.0 196.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="263.0,552.0 217.0,552.0 207.0,562.0 217.0,572.0 263.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="274.0,552.0 320.0,552.0 330.0,562.0 320.0,572.0 274.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="397.0,552.0 351.0,552.0 341.0,562.0 351.0,572.0 397.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="408.0,552.0 454.0,552.0 464.0,562.0 454.0,572.0 408.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="475.0,552.0 521.0,552.0 531.0,562.0 521.0,572.0 475.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="542.0,552.0 588.0,552.0 598.0,562.0 588.0,572.0 542.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="609.0,552.0 655.0,552.0 665.0,562.0 655.0,572.0 609.0,572.0" fill="#2e86ab" stroke="#555" stroke-width="0.8"/>
+<polygon points="676.0,552.0 722.0,552.0 732.0,562.0 722.0,572.0 676.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="799.0,552.0 753.0,552.0 743.0,562.0 753.0,572.0 799.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<polygon points="866.0,552.0 820.0,552.0 810.0,562.0 820.0,572.0 866.0,572.0" fill="#c9c9c9" stroke="#555" stroke-width="0.8"/>
+<text x="503.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" >NC_052151.1: 172,1–174,7 Мб</text>
+<polygon points="143.0,474.0 193.0,474.0 193.0,530.0 143.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="210.0,474.0 260.0,474.0 260.0,530.0 210.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="344.0,474.0 394.0,474.0 461.0,530.0 411.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="411.0,474.0 461.0,474.0 528.0,530.0 478.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="545.0,474.0 595.0,474.0 595.0,530.0 545.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="612.0,474.0 662.0,474.0 662.0,530.0 612.0,530.0" fill="#2e86ab" opacity="0.28"/>
+<polygon points="679.0,474.0 729.0,474.0 729.0,530.0 679.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="746.0,474.0 796.0,474.0 796.0,530.0 746.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<polygon points="813.0,474.0 863.0,474.0 863.0,530.0 813.0,530.0" fill="#9a9a9a" opacity="0.28"/>
+<text x="168.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">ELOVL5</text>
+<text x="235.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">GCLC</text>
+<text x="302.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">KLHL31</text>
+<text x="369.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">LRRC1</text>
+<text x="436.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">MLIP</text>
+<text x="503.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">TINAG</text>
+<text x="570.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">SACK1B</text>
+<text x="637.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#2e86ab" font-weight="bold" font-style="italic">HCRTR2</text>
+<text x="704.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">GFRAL</text>
+<text x="771.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">HMGCLL1</text>
+<text x="838.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">BMP5</text>
+<text x="905.0" y="467.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">COL21A1</text>
+<text x="168.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">elovl5</text>
+<text x="235.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">gclc</text>
+<text x="302.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">eloal</text>
+<text x="369.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">rpl11-like</text>
+<text x="436.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">lrrc1</text>
+<text x="503.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">mlip</text>
+<text x="570.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">fam83b</text>
+<text x="637.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#2e86ab" font-weight="bold" font-style="italic">hcrtr2</text>
+<text x="704.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">gfral</text>
+<text x="771.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">hmgcll1</text>
+<text x="838.0" y="545.0" font-size="10.5" text-anchor="middle" fill="#222" font-weight="normal" font-style="italic">bmp5</text>
+<rect x="24" y="623" width="26" height="13" fill="#d1495b" stroke="#555"/>
+<text x="56.0" y="634.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" >OX1R (HCRTR1)</text>
+<rect x="149.8" y="623" width="26" height="13" fill="#fff" stroke="#d1495b" stroke-dasharray="4 2.5" stroke-width="2"/>
+<text x="181.8" y="634.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" >ψOX1R — псевдоген</text>
+<rect x="302.0" y="623" width="26" height="13" fill="#2e86ab" stroke="#555"/>
+<text x="334.0" y="634.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" >OX2R (HCRTR2)</text>
+<rect x="427.8" y="623" width="26" height="13" fill="#e0a526" stroke="#555"/>
+<text x="459.8" y="634.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" >TINAG / TINAGL1 — онологи 2R (P1 и P2 — паралогон)</text>
+<rect x="797.8" y="623" width="26" height="13" fill="#c9c9c9" stroke="#555"/>
+<text x="829.8" y="634.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" >прочие гены</text>
+<text x="24.0" y="652.0" font-size="11" text-anchor="start" fill="#666" font-weight="normal" >Те же остатки OX1R у pef1 найдены у Stegostoma tigrinum и Carcharodon carcharias (06_blast/synteny_all.txt, CLAUDE.md).</text>
+</svg>

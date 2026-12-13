@@ -1,0 +1,188 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: place.aln.fasta
+Type of analysis: tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 49 sequences with 444 amino-acid sites
+Number of constant sites: 152 (= 34.2342% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 152 (= 34.2342% of all sites)
+Number of parsimony informative sites: 242
+Number of distinct site patterns: 348
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.4358
+
+ Category  Relative_rate  Proportion
+  1         0.0222         0.2500
+  2         0.2080         0.2500
+  3         0.7673         0.2500
+  4         3.0025         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10040.4601 (s.e. 425.5649)
+Unconstrained log-likelihood (without tree): -2525.3821
+Number of free parameters (#branches + #model parameters): 96
+Akaike information criterion (AIC) score: 20272.9201
+Corrected Akaike information criterion (AICc) score: 20326.5916
+Bayesian information criterion (BIC) score: 20666.1193
+
+Total tree length (sum of branch lengths): 8.0014
+Sum of internal branch lengths: 2.9708 (37.1290% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0023) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Rattus_norvegicus_OX1R' is drawn at root
+
++--Rattus_norvegicus_OX1R
+|
+|                                                                 +--Rattus_norvegicus_OX2R
+|                                                              +--|
+|                                                              |  +--Mus_musculus_OX2R
+|                                                           +**|
+|                                                           |  +--Loxodonta_africana_OX2R
+|                                                        +--|
+|                                                        |  +--Felis_catus_OX2R
+|                                                     +--|
+|                                                     |  |     +--Homo_sapiens_OX2R
+|                                                     |  |  +--|
+|                                                     |  |  |  +--Pan_troglodytes_OX2R
+|                                                     |  +**|
+|                                                     |     +--Equus_caballus_OX2R
+|                                                  +--|
+|                                                  |  |  +--Sus_scrofa_OX2R
+|                                                  |  +--|
+|                                                  |     +--Bos_taurus_OX2R
+|                                               +--|
+|                                               |  +**Canis_lupus_familiaris_OX2R
+|                                            +--|
+|                                            |  |  +--Ornithorhynchus_anatinus_OX2R
+|                                            |  +--|
+|                                            |     +--Monodelphis_domestica_OX2R
+|                                         +--|
+|                                         |  |        +--Gallus_gallus_OX2R
+|                                         |  |     +--|
+|                                         |  |     |  +--Taeniopygia_guttata_OX2R
+|                                         |  |  +--|
+|                                         |  |  |  +--Chrysemys_picta_bellii_OX2R
+|                                         |  +--|
+|                                         |     +---Anolis_carolinensis_OX2R
+|                                      +--|
+|                                      |  +--Xenopus_tropicalis_OX2R
+|                                   +--|
+|                                   |  +--Protopterus_annectens_OX2R
+|                                +--|
+|                                |  |        +---Danio_rerio_OX2R
+|                                |  |  +-----|
+|                                |  |  |     |  +--Oryzias_latipes_OX2R
+|                                |  |  |     +--|
+|                                |  |  |        +--Takifugu_rubripes_OX2R
+|                                |  +--|
+|                                |     +--Latimeria_chalumnae_OX2R
+|                          +-----|
+|                          |     |                  +--Amblyraja_radiata_OX2R
+|                          |     |               +--|
+|                          |     |               |  +--Leucoraja_erinaceus_OX2R
+|                          |     |            +--|
+|                          |     |            |  +----Narcine_bancroftii_OX2R
+|                          |     |         +**|
+|                          |     |         |  |        +--Carcharodon_carcharias_OX2R
+|                          |     |         |  |     +--|
+|                          |     |         |  |     |  +--Scyliorhinus_canicula_OX2R
+|                          |     |         |  |  +--|
+|                          |     |         |  |  |  +--Rhincodon_typus_OX2R
+|                          |     |         |  +--|
+|                          |     |         |     +--Heterodontus_francisci_OX2R
+|                          |     |      +--|
+|                          |     |      |  |  +--Callorhinchus_milii_OX2R
+|                          |     |      |  +--|
+|                          |     |      |     +-----------------------------Scyliorhinus_canicula_OX1Rpseudo|NC_052146.1_109395800-109412580
+|                          |     |   +--|
+|                          |     |   |  +--Pristiophorus_japonicus_OX2R
+|                          |     +---|
+|                          |         +---Hemitrygon_akajei_OX2R
+|                       +--|
+|                       |  +---Latimeria_chalumnae_OX1R
+|                  +----|
+|                  |    |       +--Pleurodeles_waltl_OX1R
+|                  |    |    +--|
+|                  |    |    |  |     +--Lissotriton_helveticus_OX1R
+|                  |    |    |  |  +--|
+|                  |    |    |  |  |  +--Lissotriton_vulgaris_OX1R
+|                  |    |    |  +--|
+|                  |    |    |     +--Triturus_cristatus_OX1R
+|                  |    +----|
+|                  |         +----Ambystoma_mexicanum_OX1R
+|              +---|
+|              |   +--Ornithorhynchus_anatinus_OX1R
+|           +--|
+|           |  +--Canis_lupus_familiaris_OX1R
+|        +--|
+|        |  +--Felis_catus_OX1R
+|     +**|
+|     |  +--Loxodonta_africana_OX1R
+|  +--|
+|  |  |     +--Sus_scrofa_OX1R
+|  |  |  +--|
+|  |  |  |  +--Bos_taurus_OX1R
+|  |  +--|
+|  |     +--Homo_sapiens_OX1R
++--|
+|  +--Equus_caballus_OX1R
+|
++--Mus_musculus_OX1R
+
+Tree in newick format:
+
+(Rattus_norvegicus_OX1R:0.0174717269,((((((((((((((((((((Rattus_norvegicus_OX2R:0.0096885600,Mus_musculus_OX2R:0.0097541666):0.0379536037,Loxodonta_africana_OX2R:0.0148881736):0.0017615479,Felis_catus_OX2R:0.0055692133):0.0027831889,((Homo_sapiens_OX2R:0.0055891088,Pan_troglodytes_OX2R:0.0055658881):0.0112132553,Equus_caballus_OX2R:0.0027849510):0.0000020660):0.0032174876,(Sus_scrofa_OX2R:0.0090011077,Bos_taurus_OX2R:0.0166213804):0.0026381321):0.0079664582,Canis_lupus_familiaris_OX2R:0.0000025217):0.0152317962,(Ornithorhynchus_anatinus_OX2R:0.0387155310,Monodelphis_domestica_OX2R:0.0859437565):0.0133465329):0.0609348495,(((Gallus_gallus_OX2R:0.0381911428,Taeniopygia_guttata_OX2R:0.0644352069):0.0507776762,Chrysemys_picta_bellii_OX2R:0.0842972173):0.0171404132,Anolis_carolinensis_OX2R:0.2326391800):0.0234384012):0.0472248652,Xenopus_tropicalis_OX2R:0.1744350998):0.0507546978,Protopterus_annectens_OX2R:0.1610955385):0.0125309248,((Danio_rerio_OX2R:0.1937404259,(Oryzias_latipes_OX2R:0.1437989685,Takifugu_rubripes_OX2R:0.1303987067):0.0939786242):0.3113233819,Latimeria_chalumnae_OX2R:0.1782350089):0.0252444128):0.0866583646,((((((Amblyraja_radiata_OX2R:0.0166996476,Leucoraja_erinaceus_OX2R:0.0183270325):0.1216234067,Narcine_bancroftii_OX2R:0.2683436332):0.1284722617,(((Carcharodon_carcharias_OX2R:0.0673823013,Scyliorhinus_canicula_OX2R:0.0839296024):0.0339617770,Rhincodon_typus_OX2R:0.1429313663):0.0171120698,Heterodontus_francisci_OX2R:0.0361661748):0.0503238697):0.0011241069,(Callorhinchus_milii_OX2R:0.1353685068,Scyliorhinus_canicula_OX1Rpseudo|NC_052146.1_109395800-109412580:1.4807597743):0.1579175284):0.0032906890,Pristiophorus_japonicus_OX2R:0.0718329457):0.0293296370,Hemitrygon_akajei_OX2R:0.2097605610):0.2007185991):0.3145274920,Latimeria_chalumnae_OX1R:0.2142014737):0.1243375762,((Pleurodeles_waltl_OX1R:0.0424058623,((Lissotriton_helveticus_OX1R:0.0062819178,Lissotriton_vulgaris_OX1R:0.0094296473):0.0113348781,Triturus_cristatus_OX1R:0.0253220864):0.0318806492):0.0484260960,Ambystoma_mexicanum_OX1R:0.2506236729):0.2408969803):0.2622163489,Ornithorhynchus_anatinus_OX1R:0.1240379099):0.2144941110,Canis_lupus_familiaris_OX1R:0.0185398058):0.0112773525,Felis_catus_OX1R:0.0188798580):0.0163479113,Loxodonta_africana_OX1R:0.0245519731):0.0000021201,((Sus_scrofa_OX1R:0.0365360485,Bos_taurus_OX1R:0.0401619912):0.0070982376,Homo_sapiens_OX1R:0.0304374839):0.0100876616):0.0027838282,Equus_caballus_OX1R:0.0310613030):0.0551310427,Mus_musculus_OX1R:0.0037263744);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t H2_sis_chondOX2R.treefile -m "JTT+G4{0.435819}" --length 444
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s place.aln.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s place.aln.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 15:00:41 2026
+Total CPU time used: 306.48 seconds (0h:5m:6s)
+Total wall-clock time used: 25.7514 seconds (0h:0m:25s)
+

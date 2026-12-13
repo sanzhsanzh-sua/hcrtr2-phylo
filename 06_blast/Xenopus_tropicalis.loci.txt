@@ -1,0 +1,40 @@
+### Xenopus_tropicalis: 1172 HSP, 180 участков
+счёт  посл.:начало-конец            лучший запрос    покр.  %ид  | OX1R лучш.        | OX2R лучш.        | Δ(1−2) | ген по GFF
+   614 NC_030681.2:96098192-96133442  OX2R_Xenopus      68% 100.0 | OX1R_Pleurodeles  388 | OX2R_Xenopus   614 |   -226 | hcrtr2 (hypocretin (orexin) receptor 2)
+   174 NC_030683.2:41528249-41602126  OX2R_Danio        83%  35.6 | OX1R_Ambystoma  155 | OX2R_Danio     174 |    -20 | npffr1 (neuropeptide FF receptor 1, gene 1)
+   154 NC_030677.2:80727985-80745886  OX2R_Danio        74%  48.6 | OX1R_Ambystoma  140 | OX2R_Danio     154 |    -13 | npffr2 (neuropeptide FF receptor 2)
+   146 NC_030679.2:21500212-21501204  OX2R_Xenopus      82%  30.1 | OX1R_Ambystoma  129 | OX2R_Xenopus   146 |    -17 | npy2rl (neuropeptide Y receptor Y2 like)
+   145 NC_030677.2:54157437-54158309  OX1R_Ambystoma    75%  32.0 | OX1R_Ambystoma  145 | OX2R_Danio     139 |     +6 | npy2r (neuropeptide Y receptor Y2)
+   142 NC_030677.2:51720256-51808406  OX2R_Xenopus      81%  32.5 | OX1R_Ambystoma  107 | OX2R_Xenopus   142 |    -34 | npy5r (neuropeptide Y receptor Y5); npy1r (neuropeptide Y receptor Y1)
+   134 NC_030683.2:6089602-6090642  OX2R_Danio        79%  29.5 | OX1R_Ambystoma  122 | OX2R_Danio     134 |    -12 | prlhr (prolactin releasing hormone receptor)
+   130 NC_030677.2:32076355-32093664  OX2R_Xenopus      54%  34.1 | OX1R_Ambystoma  117 | OX2R_Xenopus   130 |    -13 | cckar (cholecystokinin A receptor)
+   129 NC_030678.2:179792848-179803380  OX2R_Xenopus      44%  35.0 | OX1R_Homo      114 | OX2R_Xenopus   129 |    -15 | cckbr (CCKBR cholecystokinin B receptor)
+   128 NC_030679.2:125476769-125477878  OX2R_Danio        85%  27.2 | OX1R_Pleurodeles  105 | OX2R_Danio     128 |    -23 | npy4r (neuropeptide Y receptor Y4)
+   127 NC_030686.2:45013920-45016080  OX2R_Homo         72%  34.3 | OX1R_Latimeria  120 | OX2R_Homo      127 |     -7 | galr2 (galanin receptor 2)
+   125 NC_030685.2:14294084-14295983  OX2R_Gallus       65%  33.9 | OX1R_Pleurodeles  117 | OX2R_Gallus    125 |     -7 | XB5962511 (provisional ortholog of galanin receptor)
+   123 NC_030678.2:165384923-165410790  OX2R_Homo         53%  40.5 | OX1R_Latimeria  118 | OX2R_Homo      123 |     -5 | gpr83 (G protein-coupled receptor 83)
+   120 NC_030684.2:41113612-41125135  OX1R_Pleurodeles   67%  43.9 | OX1R_Pleurodeles  120 | OX2R_Xenopus   117 |     +4 | gpr83.2 (G protein-coupled receptor 83 gene 2)
+   120 NC_030683.2:60835027-60836085  OX2R_Danio        89%  26.4 | OX1R_Pleurodeles  107 | OX2R_Danio     120 |    -13 | XB996286 (provisional ortholog of neuropeptide Y r)
+участков, где OX1R-запрос лучше OX2R: 44: NC_030677.2:54157437 (145 vs 139), NC_030684.2:41113612 (120 vs 117), NC_030681.2:70461446 (108 vs 107), NC_030677.2:177164334 (102 vs 96), NC_030683.2:37364107 (100 vs 99), NC_030681.2:70314273 (96 vs 84), NC_030681.2:83440902 (92 vs 89), NC_030678.2:111646883 (88 vs 84), NC_030684.2:70380624 (88 vs 86), NC_030678.2:22569744 (88 vs 86)
+
+Синтения (гены-соседи HCRTR1 человека: ... TINAGL1 – HCRTR1 – PEF1 – COL16A1 ...):
+   FABP3    NC_030678.2:79124477-79132051
+   SERINC2  NC_030678.2:79054808-79105640
+   TINAGL1  NC_030678.2:87681676-87715763
+   PEF1     NC_030678.2:87669146-87678297
+   COL16A1  NC_030678.2:87561144-87658476
+   ADGRB2   NC_030678.2:87237019-87505283
+   SPOCD1   NC_030678.2:86698967-86726064
+   PTP4A2   NC_030678.2:86661831-86687773
+   KHDRBS1  NC_030678.2:86522115-86535272
+   окно NC_030678.2:79004808-87765763 (8761 т.п.н.)
+   гены в окне: hivep3, serinc2, LOC101733718, fabp3, zcchc17, snrnp40, nkain1, pum1, dnajc8, ptafr, eya3, xkr8, smpdl3b, rpa2, themis2, ppp1r8, maneal, utp11, pou3f1, rragc, mycbp, gja9, rhbdl2, akirin1, cnr2, pnrc2, srsf10, XB5907626, myom3, il22ra1, ifnlr1, cyp4f22, cyp4f2, grhl3, stpg1, nipal3, zbtb8b, csf3r, sh3d21, thrap3, map7d1, LOC100485534, LOC100485272, trappc3, col8a2, adprs, tekt2, ago3, ago1, clspn, ago4, c2h1orf216, psmb2, tfap2e, ncdn, KIAA0319L, zmym4, znf706l, sfpq, tmem35b, dlgap3, or16c1, htr1d, hnrnpr, atp5if1, sdc3, laptm5, matn1, ptpru, XB5892359, mecr, tmem244, srsf4, l3mbtl3, tmem200b, epb41, LOC100495928, cited4, stx12, yrdc, mtf1, inpp5b, LOC100496959, sf3a3, LOC100489379, XB5765006, fhl3, epha10, LOC116408596, epha10.2, cdca8, dnali1, gnl2, rspo1, eva1b, grik3, XB5726391, zc3h12a, LOC100496975, meaf6, snip1, airim, lsm10, stk40, oscp1, mrps15, olig4, bsdc1, marcksl1, hdac1, tor2a, lck, fam167b, XB5960519, eif3i, tmem234, khdrbs1, tmem39b, kpna6, txlna, ccdc28b, iqcc, dcdc2b, ptp4a2, spocd1, adgrb2, col16a1, pef1, tinagl1, rims3
+   HSP орексиновых запросов в окне: 8
+      OX2R_Danio NC_030678.2:82581046-82582137 q19-379 25.765% e=9e-20 bits=97.4
+      OX1R_Pleurodeles NC_030678.2:82581043-82582029 q55-375 25.723% e=2e-15 bits=84.3
+      OX2R_Xenopus NC_030678.2:82581046-82582008 q61-376 26.301% e=4e-15 bits=83.2
+      OX1R_Ambystoma NC_030678.2:82581043-82582008 q68-381 23.304% e=5e-14 bits=79.7
+      OX1R_Homo NC_030678.2:82581046-82581984 q63-373 27.083% e=9e-14 bits=79.0
+      OX1R_Latimeria NC_030678.2:82581046-82582008 q132-447 24.277% e=4e-11 bits=71.2
+      OX2R_Homo NC_030678.2:82581082-82582008 q63-363 24.545% e=4e-09 bits=64.3
+      OX2R_Gallus NC_030678.2:82581082-82582041 q54-365 24.561% e=2e-08 bits=62.4

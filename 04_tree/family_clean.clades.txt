@@ -1,0 +1,21 @@
+листьев: 1102  OX1R 262, OX2R 836, NPFFR 4, ? 0
+(OX1R/OX2R проверяются в неукоренённом дереве без NPFFR: ищется разрез, отделяющий ровно этот тип)
+OX1R: монофилетичен, поддержка 100/100, ветка 0.455
+OX2R: монофилетичен, поддержка 100/100, ветка 0.455
+NPFFR: монофилетичен, поддержка 100/100, ветка 6.760
+концевые ветки: медиана 0.006; 15 самых длинных:
+     0.532  Equus_quagga_OX1R|XP_046517908.1
+     0.365  Zonotrichia_albicollis_OX2R|XP_074394317.1
+     0.350  Ambystoma_mexicanum_OX1R|XP_069481348.1
+     0.341  Notolepis_coatsorum_OX2R|XP_084178160.1
+     0.294  Bombina_bombina_OX2R|XP_053567942.1
+     0.276  Narcine_bancroftii_OX2R|XP_069744195.1
+     0.249  Cercocebus_atys_OX1R|XP_011935806.1
+     0.241  Denticeps_clupeoides_OX2R|XP_028843905.1
+     0.223  Esox_lucius_OX2R|XP_010887271.1
+     0.211  Cavia_porcellus_OX2R|XP_063109890.1
+     0.210  Mus_musculus_NPFFR2
+     0.194  Protopterus_annectens_OX2R|XP_043919802.1
+     0.185  Ictidomys_tridecemlineatus_OX1R|XP_040144213.1
+     0.182  Latimeria_chalumnae_OX2R|XP_006007993.3
+     0.179  Homo_sapiens_NPFFR2

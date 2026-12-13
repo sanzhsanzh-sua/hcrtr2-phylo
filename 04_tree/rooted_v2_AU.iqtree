@@ -1,0 +1,182 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: 03_trim/rooted_v2.trim.fasta
+Type of analysis: tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 35 sequences with 421 amino-acid sites
+Number of constant sites: 86 (= 20.4276% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 86 (= 20.4276% of all sites)
+Number of parsimony informative sites: 319
+Number of distinct site patterns: 349
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5422
+
+ Category  Relative_rate  Proportion
+  1         0.0414         0.2500
+  2         0.2786         0.2500
+  3         0.8487         0.2500
+  4         2.8313         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -7560.9790 (s.e. 271.5113)
+Unconstrained log-likelihood (without tree): -2393.5428
+Number of free parameters (#branches + #model parameters): 68
+Akaike information criterion (AIC) score: 15257.9580
+Corrected Akaike information criterion (AICc) score: 15284.6171
+Bayesian information criterion (BIC) score: 15532.8571
+
+Total tree length (sum of branch lengths): 9.8925
+Sum of internal branch lengths: 8.0212 (81.0836% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0024) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Rattus_norvegicus_OX1R' is drawn at root
+
++--Rattus_norvegicus_OX1R
+|
+|                                                   +--Rattus_norvegicus_OX2R
+|                                                +--|
+|                                                |  +--Mus_musculus_OX2R
+|                                             +--|
+|                                             |  |  +--Loxodonta_africana_OX2R
+|                                             |  +**|
+|                                             |     +--Felis_catus_OX2R
+|                                          +--|
+|                                          |  |     +--Homo_sapiens_OX2R
+|                                          |  |  +--|
+|                                          |  |  |  +--Pan_troglodytes_OX2R
+|                                          |  +**|
+|                                          |     +--Equus_caballus_OX2R
+|                                       +--|
+|                                       |  |  +--Sus_scrofa_OX2R
+|                                       |  +--|
+|                                       |     +--Bos_taurus_OX2R
+|                                    +--|
+|                                    |  +**Canis_lupus_familiaris_OX2R
+|                                 +--|
+|                                 |  |  +--Ornithorhynchus_anatinus_OX2R
+|                                 |  +--|
+|                                 |     +--Monodelphis_domestica_OX2R
+|                              +--|
+|                              |  |        +--Gallus_gallus_OX2R
+|                              |  |     +--|
+|                              |  |     |  +--Taeniopygia_guttata_OX2R
+|                              |  |  +--|
+|                              |  |  |  +--Anolis_carolinensis_OX2R
+|                              |  +--|
+|                              |     +--Chrysemys_picta_bellii_OX2R
+|                           +--|
+|                           |  +--Xenopus_tropicalis_OX2R
+|                        +--|
+|                        |  +--Latimeria_chalumnae_OX2R
+|                     +--|
+|                     |  |  +--Danio_rerio_OX2R
+|                     |  +--|
+|                     |     |  +--Oryzias_latipes_OX2R
+|                     |     +--|
+|                     |        +--Takifugu_rubripes_OX2R
+|                 +---|
+|                 |   |                                                   +--Homo_sapiens_NPFFR1
+|                 |   |                                            +------|
+|                 |   |                                            |      +--Mus_musculus_NPFFR1
+|                 |   +--------------------------------------------|
+|                 |                                                |    +--Homo_sapiens_NPFFR2
+|                 |                                                +----|
+|                 |                                                     +--Mus_musculus_NPFFR2
+|              +--|
+|              |  +--Ornithorhynchus_anatinus_OX1R
+|           +--|
+|           |  +--Sus_scrofa_OX1R
+|        +--|
+|        |  +--Bos_taurus_OX1R
+|     +--|
+|     |  +--Homo_sapiens_OX1R
+|  +**|
+|  |  |     +--Canis_lupus_familiaris_OX1R
+|  |  |  +--|
+|  |  |  |  +--Felis_catus_OX1R
+|  |  +**|
+|  |     +--Equus_caballus_OX1R
++--|
+|  +--Loxodonta_africana_OX1R
+|
++--Mus_musculus_OX1R
+
+Tree in newick format:
+
+(Rattus_norvegicus_OX1R:0.0142133741,(((((((((((((((((Rattus_norvegicus_OX2R:0.0091884849,Mus_musculus_OX2R:0.0093522146):0.0347119267,(Loxodonta_africana_OX2R:0.0103637169,Felis_catus_OX2R:0.0053673757):0.0000010000):0.0026924629,((Homo_sapiens_OX2R:0.0052733412,Pan_troglodytes_OX2R:0.0052655493):0.0106436119,Equus_caballus_OX2R:0.0026481004):0.0000020752):0.0029421875,(Sus_scrofa_OX2R:0.0057210364,Bos_taurus_OX2R:0.0157619843):0.0025618962):0.0066424392,Canis_lupus_familiaris_OX2R:0.0009677789):0.0106373515,(Ornithorhynchus_anatinus_OX2R:0.0316074570,Monodelphis_domestica_OX2R:0.0658186933):0.0112807502):0.0432318356,(((Gallus_gallus_OX2R:0.0320292318,Taeniopygia_guttata_OX2R:0.0401697086):0.0357482928,Anolis_carolinensis_OX2R:0.1581926250):0.0145022612,Chrysemys_picta_bellii_OX2R:0.0681628208):0.0206087258):0.0362194480,Xenopus_tropicalis_OX2R:0.1288856412):0.0427199149,Latimeria_chalumnae_OX2R:0.1443187047):0.0512501136,(Danio_rerio_OX2R:0.1469617132,(Oryzias_latipes_OX2R:0.1190214543,Takifugu_rubripes_OX2R:0.1108140637):0.0885909306):0.1912528705):0.0060050115,((Homo_sapiens_NPFFR1:0.0186965348,Mus_musculus_NPFFR1:0.1596298513):0.8191082763,(Homo_sapiens_NPFFR2:0.1466448805,Mus_musculus_NPFFR2:0.1456266302):0.6061522033):5.3130855955):0.4804686879,Ornithorhynchus_anatinus_OX1R:0.1046337831):0.1058771693,Sus_scrofa_OX1R:0.0210195012):0.0097547584,Bos_taurus_OX1R:0.0315114695):0.0056448696,Homo_sapiens_OX1R:0.0268063656):0.0069187724,((Canis_lupus_familiaris_OX1R:0.0225813320,Felis_catus_OX1R:0.0162526828):0.0139169936,Equus_caballus_OX1R:0.0252652332):0.0000021622):0.0022684368,Loxodonta_africana_OX1R:0.0193893031):0.0457144368,Mus_musculus_OX1R:0.0031306090);
+
+
+USER TREES
+----------
+
+See 04_tree/rooted_v2_AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -7557.367994       0   0.612 +  0.655 +      1 +     0.606 +        1 + 
+  2 -7558.868038     1.5   0.388 +  0.345 +  0.345 +     0.394 +    0.339 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 04_tree/rooted_v2_AU.treefile -m "JTT+G4{0.542189}" --length 421
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 03_trim/rooted_v2.trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 03_trim/rooted_v2.trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Nov 29 22:54:10 2026
+Total CPU time used: 1.84 seconds (0h:0m:1s)
+Total wall-clock time used: 0.466 seconds (0h:0m:0s)
+

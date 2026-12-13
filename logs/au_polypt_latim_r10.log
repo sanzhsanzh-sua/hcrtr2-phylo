@@ -1,0 +1,13 @@
+модель JTT+R6 | A ['Erpetoichthys_calabaricus_OX1R_Polypteriformes', 'Polyodon_spathula_OX1R_Acipenseriformes', 'Amia_ocellicauda_OX1R_Amiiformes', 'Lepisosteus_oculatus_OX1R_Semionotiformes'] | L ['Latimeria_chalumnae_OX1R_Coelacanthiformes'] | T 20 | остальные 139
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1  -27819.4799       0   0.365 +  0.588 +      1 +     0.362 +        1 + 
+  2 -27823.68809  4.2082   0.183 +  0.412 +  0.762 +     0.184 +    0.468 + 
+  3 -27824.46302  4.9831   0.215 +  0.425 +  0.709 +     0.216 +    0.483 + 
+  4 -27826.93614  7.4562   0.157 +  0.394 +  0.672 +     0.158 +    0.389 + 
+  5 -27828.91427  9.4344    0.08 +   0.36 +  0.676 +    0.0807 +    0.356 + 
+1 ML
+2 P_species
+3 L_species
+4 L_actino
+5 SPECIES

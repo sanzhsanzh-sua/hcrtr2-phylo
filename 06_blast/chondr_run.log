@@ -1,0 +1,10 @@
+Tue Dec  1 02:46:09 PM +05 2026 Callorhinchus_milii GCF_018977255.1: скачиваю
+Tue Dec  1 02:47:06 PM +05 2026 Callorhinchus_milii: 1762 последовательностей, 958M
+Tue Dec  1 02:47:06 PM +05 2026 Scyliorhinus_canicula GCF_902713615.2: скачиваю
+Tue Dec  1 02:50:47 PM +05 2026 Scyliorhinus_canicula: 646 последовательностей, 4.0G
+=== геномы готовы ===
+Tue Dec  1 02:50:59 PM +05 2026 tblastn Callorhinchus_milii
+Tue Dec  1 02:51:31 PM +05 2026 Callorhinchus_milii: 1136 HSP
+Tue Dec  1 02:52:18 PM +05 2026 tblastn Scyliorhinus_canicula
+Tue Dec  1 02:56:52 PM +05 2026 Scyliorhinus_canicula: 1209 HSP
+=== tblastn готово ===

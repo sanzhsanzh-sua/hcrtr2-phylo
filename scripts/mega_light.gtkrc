@@ -1,0 +1,12 @@
+# Светлая тема для MEGA 12 (GTK2) поверх тёмной системной Yaru-dark: чёрный текст на светлом фоне. 2026-12-02.
+include "/usr/share/themes/Adwaita/gtk-2.0/gtkrc"
+gtk-theme-name = "Adwaita"
+style "mega-light" {
+  fg[NORMAL] = "#000000"  fg[PRELIGHT] = "#000000"  fg[ACTIVE] = "#000000"  fg[SELECTED] = "#ffffff"  fg[INSENSITIVE] = "#8a8a8a"
+  text[NORMAL] = "#000000" text[PRELIGHT] = "#000000" text[ACTIVE] = "#000000" text[SELECTED] = "#ffffff" text[INSENSITIVE] = "#8a8a8a"
+  bg[NORMAL] = "#ededed"  bg[PRELIGHT] = "#f5f5f5"  bg[ACTIVE] = "#dcdcdc"  bg[SELECTED] = "#4a90d9"  bg[INSENSITIVE] = "#ededed"
+  base[NORMAL] = "#ffffff" base[PRELIGHT] = "#ffffff" base[ACTIVE] = "#dcdcdc" base[SELECTED] = "#4a90d9" base[INSENSITIVE] = "#f4f4f4"
+}
+widget_class "*" style : highest "mega-light"
+class "*" style : highest "mega-light"
+widget "*" style : highest "mega-light"

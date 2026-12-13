@@ -1,0 +1,202 @@
+=== набор ===
+file                              format  type     num_seqs  sum_len  min_len  avg_len  max_len
+01_clean/set_with_outgroup.fasta  FASTA   Protein        35   15,432      415    440.9      501
+=== выравнивание (MAFFT L-INS-i) ===
+=== обрезка (trimAl -automated1) ===
+аутгруппа: Homo_sapiens_NPFFR1,Homo_sapiens_NPFFR2,Mus_musculus_NPFFR1,Mus_musculus_NPFFR2
+=== дерево (IQ-TREE) ===
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 03_trim/rooted_v2.trim.fasta -m MFP --mset LG,WAG,JTT,VT -B 1000 --alrt 1000 -T 8 --seed 12345 --prefix 04_tree/rooted_v2 -o Homo_sapiens_NPFFR1,Homo_sapiens_NPFFR2,Mus_musculus_NPFFR1,Mus_musculus_NPFFR2 --redo
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 22:52:31 2026
+Kernel:  AVX+FMA - 8 threads (32 CPU cores detected)
+
+Reading alignment file 03_trim/rooted_v2.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.000223875 secs using 74.6% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000703096 secs using 702.5% CPU
+Alignment has 35 sequences with 421 columns, 349 distinct patterns
+319 parsimony-informative, 16 singleton sites, 86 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.50204e-05 secs using 193.1% CPU
+   1  Rattus_norvegicus_OX1R           1.90%    passed     84.66%
+   2  Rattus_norvegicus_OX2R           0.24%    passed    100.00%
+   3  Mus_musculus_OX2R                0.24%    passed    100.00%
+   4  Canis_lupus_familiaris_OX2R      0.00%    passed    100.00%
+   5  Gallus_gallus_OX2R               0.00%    passed     97.74%
+   6  Sus_scrofa_OX1R                  0.00%    passed     64.93%
+   7  Bos_taurus_OX1R                  0.00%    passed     69.35%
+   8  Danio_rerio_OX2R                 2.14%    passed     85.69%
+   9  Sus_scrofa_OX2R                  0.00%    passed    100.00%
+  10  Homo_sapiens_OX1R                0.00%    passed     73.77%
+  11  Homo_sapiens_OX2R                0.00%    passed     99.99%
+  12  Mus_musculus_OX1R                1.90%    passed     86.60%
+  13  Bos_taurus_OX2R                  0.00%    passed    100.00%
+  14  Loxodonta_africana_OX1R          0.00%    passed     87.97%
+  15  Canis_lupus_familiaris_OX1R      0.00%    passed     69.62%
+  16  Felis_catus_OX1R                 0.00%    passed     67.61%
+  17  Oryzias_latipes_OX2R             1.66%    passed     59.95%
+  18  Loxodonta_africana_OX2R          0.00%    passed     99.98%
+  19  Takifugu_rubripes_OX2R           2.85%    passed     82.13%
+  20  Pan_troglodytes_OX2R             0.00%    passed     99.97%
+  21  Ornithorhynchus_anatinus_OX2R    0.00%    passed     99.97%
+  22  Ornithorhynchus_anatinus_OX1R    2.61%    passed     76.33%
+  23  Xenopus_tropicalis_OX2R          0.48%    passed     51.73%
+  24  Felis_catus_OX2R                 0.00%    passed     99.87%
+  25  Monodelphis_domestica_OX2R       0.00%    passed     99.92%
+  26  Anolis_carolinensis_OX2R         0.00%    passed     98.79%
+  27  Latimeria_chalumnae_OX2R         0.00%    passed     98.21%
+  28  Chrysemys_picta_bellii_OX2R      0.00%    passed    100.00%
+  29  Equus_caballus_OX1R              0.00%    passed     48.78%
+  30  Equus_caballus_OX2R              0.00%    passed     99.99%
+  31  Taeniopygia_guttata_OX2R         0.00%    passed     99.98%
+  32  Homo_sapiens_NPFFR1              8.79%    passed      6.39%
+  33  Homo_sapiens_NPFFR2              9.98%    failed      0.20%
+  34  Mus_musculus_NPFFR1              8.31%    passed     15.11%
+  35  Mus_musculus_NPFFR2             10.69%    passed     26.34%
+****  TOTAL                            1.48%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.000149965 secs using 802.2% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.008 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -7707.619
+Optimal log-likelihood: -7707.471
+Proportion of invariable sites: 0.078
+Gamma shape alpha: 0.613
+Parameters optimization took 1 rounds (0.046 sec)
+Time for fast ML tree search: 0.285 seconds
+
+NOTE: ModelFinder requires 21 MB RAM!
+ModelFinder will test up to 176 protein models (sample size: 421 epsilon: 0.100) ...
+Akaike Information Criterion:           JTT+F+G4
+Corrected Akaike Information Criterion: JTT+G4
+Bayesian Information Criterion:         JTT+G4
+Best-fit model: JTT+G4 chosen according to BIC
+
+All model information printed to 04_tree/rooted_v2.model.gz
+CPU time for ModelFinder: 39.042 seconds (0h:0m:39s)
+Wall-clock time for ModelFinder: 4.931 seconds (0h:0m:4s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 9 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7560.408
+2. Current log-likelihood: -7559.713
+Optimal log-likelihood: -7559.704
+Gamma shape alpha: 0.543
+Parameters optimization took 2 rounds (0.048 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.017504 secs using 794.9% CPU
+Computing ML distances took 0.017562 sec (of wall-clock time) 0.139527 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 7.10487e-05 secs using 1227% CPU
+Constructing RapidNJ tree: done in 0.00127101 secs using 837.6% CPU
+Computing RapidNJ tree took 0.001385 sec (of wall-clock time) 0.012947 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -7602.519
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.441 second
+Computing log-likelihood of 98 initial trees ... 0.894 seconds
+Current best score: -7559.704
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7557.546
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -7557.378
+Iteration 10 / LogL: -7557.382 / Time: 0h:0m:8s
+Iteration 20 / LogL: -7557.550 / Time: 0h:0m:11s
+Finish initializing candidate tree set (2)
+Current best tree score: -7557.378 / CPU time: 6.391
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -7557.376
+Iteration 30 / LogL: -7557.382 / Time: 0h:0m:14s (0h:0m:23s left)
+Iteration 40 / LogL: -7557.829 / Time: 0h:0m:16s (0h:0m:18s left)
+UPDATE BEST LOG-LIKELIHOOD: -7557.376
+UPDATE BEST LOG-LIKELIHOOD: -7557.368
+Iteration 50 / LogL: -7557.380 / Time: 0h:0m:19s (0h:0m:15s left)
+Log-likelihood cutoff on original alignment: -7589.856
+Iteration 60 / LogL: -7557.807 / Time: 0h:0m:22s (0h:0m:12s left)
+Iteration 70 / LogL: -7565.025 / Time: 0h:0m:24s (0h:0m:9s left)
+Iteration 80 / LogL: -7557.391 / Time: 0h:0m:27s (0h:0m:6s left)
+Iteration 90 / LogL: -7557.551 / Time: 0h:0m:29s (0h:0m:3s left)
+Iteration 100 / LogL: -7557.987 / Time: 0h:0m:32s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -7589.108
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:0m:33s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7557.368
+Optimal log-likelihood: -7557.368
+Gamma shape alpha: 0.542
+Parameters optimization took 1 rounds (0.022 sec)
+BEST SCORE FOUND : -7557.368
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.082 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 04_tree/rooted_v2.splits.nex
+Total tree length: 9.824
+
+Total number of iterations: 103
+CPU time used for tree search: 219.986 sec (0h:3m:39s)
+Wall-clock time used for tree search: 27.928 sec (0h:0m:27s)
+Total CPU time used: 262.432 sec (0h:4m:22s)
+Total wall-clock time used: 33.273 sec (0h:0m:33s)
+
+Computing bootstrap consensus tree...
+Reading input file 04_tree/rooted_v2.splits.nex...
+35 taxa and 220 splits.
+Consensus tree written to 04_tree/rooted_v2.contree
+Reading input trees file 04_tree/rooted_v2.contree
+Log-likelihood of consensus tree: -7557.377
+
+Analysis results written to: 
+  IQ-TREE report:                04_tree/rooted_v2.iqtree
+  Maximum-likelihood tree:       04_tree/rooted_v2.treefile
+  Likelihood distances:          04_tree/rooted_v2.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          04_tree/rooted_v2.splits.nex
+  Consensus tree:                04_tree/rooted_v2.contree
+  Screen log file:               04_tree/rooted_v2.log
+
+Date and Time: Sun Nov 29 22:53:04 2026
+-0 (thread    3) identical     003-0013-1 (thread    8) identical     003-0015-0 (thread    2) identical     003-0016-0 (thread    7) identical     003-0017-1 (thread    1) identical     003-0018-0 (thread    4) identical     003-0019-1 (thread    5) identical     003-0020-0 (thread    6) identical     003-0021-1 (thread    3) identical     003-0022-0 (thread    8) identical     003-0023-1 (thread    2) identical     003-0024-0 (thread    7) identical     003-0025-1 (thread    1) identical     003-0026-1 (thread    5) identical     003-0027-0 (thread    4) identical     003-0028-0 (thread    6) identical     003-0029-1 (thread    2) identical     003-0030-0 (thread    7) identical     003-0031-1 (thread    3) identical     003-0032-0 (thread    5) identical     003-0033-0 (thread    8) identical     003-0034-1 (thread    1) identical     003-0035-1 (thread    4) identical     003-0036-0 (thread    7) identical     003-0037-1 (thread    2) identical     003-0038-0 (thread    5) identical     003-0039-1 (thread    3) identical     003-0040-1 (thread    8) identical     003-0040-1 (thread    8) worse      003-0041-1 (thread    4) identical     003-0042-0 (thread    6) identical     003-0043-0 (thread    1) identical     003-0044-0 (thread    5) identical     003-0045-1 (thread    2) identical     003-0046-0 (thread    7) identical     003-0047-1 (thread    4) identical     003-0048-1 (thread    3) identical     003-0049-1 (thread    1) identical     003-0049-1 (thread    1) worse      003-0050-1 (thread    2) identical     003-0051-0 (thread    7) identical     003-0052-1 (thread    4) identical     003-0053-0 (thread    8) identical     003-0053-0 (thread    6) identical     003-0053-1 (thread    1) identical     003-0053-1 (thread    1) worse      003-0054-0 (thread    8) worse      003-0055-0 (thread    6) better     003-0056-1 (thread    7) identical     003-0057-0 (thread    2) identical     003-0057-0 (thread    2) worse      003-0058-1 (thread    1) identical     003-0058-1 (thread    1) worse      003-0059-0 (thread    5) identical     003-0059-0 (thread    5) worse      003-0060-1 (thread    6) identical     003-0061-0 (thread    7) identical     003-0062-0 (thread    3) identical     003-0062-0 (thread    4) identical     003-0062-0 (thread    3) worse      003-0063-0 (thread    4) worse      003-0064-0 (thread    8) identical     003-0064-1 (thread    1) identical     003-0065-0 (thread    8) worse      003-0066-1 (thread    2) identical     004-0000-0 (thread    7) identical     004-0000-1 (thread    1) identical     004-0002-0 (thread    4) identical     004-0003-0 (thread    8) identical     004-0004-1 (thread    2) identical     004-0005-1 (thread    5) identical     004-0006-1 (thread    3) identical     004-0007-0 (thread    6) identical     004-0008-1 (thread    1) identical     004-0009-0 (thread    7) identical     004-0010-1 (thread    8) identical     004-0011-1 (thread    5) identical     004-0012-0 (thread    4) identical     004-0013-0 (thread    3) identical     004-0014-1 (thread    6) identical     004-0015-0 (thread    2) identical     004-0016-0 (thread    1) identical     004-0017-1 (thread    7) identical     004-0018-0 (thread    4) identical     004-0019-1 (thread    5) identical     004-0020-0 (thread    8) identical     004-0021-1 (thread    3) identical     004-0022-0 (thread    6) identical     004-0023-0 (thread    1) identical     004-0024-1 (thread    2) identical     004-0025-1 (thread    7) identical     004-0026-1 (thread    5) identical     004-0027-0 (thread    4) identical     004-0028-0 (thread    8) identical     004-0029-1 (thread    1) identical     004-0030-1 (thread    3) identical     004-0031-0 (thread    5) identical     004-0032-0 (thread    2) identical     004-0033-0 (thread    6) identical     004-0034-1 (thread    7) identical     004-0035-1 (thread    1) identical     004-0036-1 (thread    4) identical     004-0037-1 (thread    5) identical     004-0038-0 (thread    3) identical     004-0039-1 (thread    1) identical     004-0040-1 (thread    6) identical     004-0040-1 (thread    6) worse      004-0041-0 (thread    2) identical     004-0042-0 (thread    8) identical     004-0043-0 (thread    7) identical     004-0044-1 (thread    5) identical     004-0045-1 (thread    1) identical     004-0046-0 (thread    4) identical     004-0047-0 (thread    3) identical     004-0048-1 (thread    2) identical     004-0049-1 (thread    7) identical     004-0049-1 (thread    7) worse      004-0050-0 (thread    4) identical     004-0051-1 (thread    1) identical     004-0052-0 (thread    6) identical     004-0052-0 (thread    6) worse      004-0053-0 (thread    8) identical     004-0054-1 (thread    3) identical     004-0055-0 (thread    5) identical     004-0055-1 (thread    7) identical     004-0055-1 (thread    7) worse      004-0056-0 (thread    5) worse      004-0057-0 (thread    4) identical     004-0057-0 (thread    4) worse      004-0058-1 (thread    1) identical     004-0059-0 (thread    2) identical     004-0059-0 (thread    2) worse      004-0060-1 (thread    8) identical     004-0060-1 (thread    8) worse      004-0061-0 (thread    5) identical     004-0062-1 (thread    4) identical     004-0063-0 (thread    6) identical     004-0063-1 (thread    7) identical     004-0064-1 (thread    1) identical     004-0065-0 (thread    6) worse      004-0066-0 (thread    3) identical     004-0066-0 (thread    3) worse      
+Converged.
+
+Converged2.
+done
+dvtditr (aa) Version 7.526
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+8 thread(s)
+
+
+Strategy:
+ L-INS-i (Probably most accurate, very slow)
+ Iterative refinement method (<16) with LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

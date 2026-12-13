@@ -1,0 +1,10 @@
+Tue Dec  1 02:58:14 PM +05 2026 Stegostoma_tigrinum GCF_030684315.1: скачиваю
+Tue Dec  1 03:01:11 PM +05 2026 Stegostoma_tigrinum: 835 последовательностей, 3.1G
+Tue Dec  1 03:01:11 PM +05 2026 Carcharodon_carcharias GCF_017639515.1: скачиваю
+Tue Dec  1 03:04:51 PM +05 2026 Carcharodon_carcharias: 719 последовательностей, 4.1G
+=== геномы готовы ===
+Tue Dec  1 03:05:27 PM +05 2026 tblastn Stegostoma_tigrinum
+Tue Dec  1 03:06:46 PM +05 2026 Stegostoma_tigrinum: 1173 HSP
+Tue Dec  1 03:07:33 PM +05 2026 tblastn Carcharodon_carcharias
+Tue Dec  1 03:11:10 PM +05 2026 Carcharodon_carcharias: 1278 HSP
+=== tblastn готово ===

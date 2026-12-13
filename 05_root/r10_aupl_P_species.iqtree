@@ -1,0 +1,429 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: 05_root/og.trim.fasta
+Type of analysis: tree reconstruction
+Random seed number: 4001
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 164 sequences with 503 amino-acid sites
+Number of constant sites: 61 (= 12.1272% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 61 (= 12.1272% of all sites)
+Number of parsimony informative sites: 353
+Number of distinct site patterns: 472
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+R6
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 6 categories
+Site proportion and rates:  (0.3190,0.0475) (0.1781,0.2328) (0.1435,0.6180) (0.1631,1.2132) (0.0964,2.5031) (0.0999,4.1589)
+
+ Category  Relative_rate  Proportion
+  1         0.0475         0.3190
+  2         0.2328         0.1781
+  3         0.6180         0.1435
+  4         1.2132         0.1631
+  5         2.5031         0.0964
+  6         4.1589         0.0999
+
+MULTIPLE RUNS
+-------------
+
+Run     logL
+1	-27817.7718
+2	-27819.4972
+3	-27820.9598
+4	-27824.8839
+5	-27822.0648
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27817.7718 (s.e. 0.0000)
+Unconstrained log-likelihood (without tree): -3070.4527
+Number of free parameters (#branches + #model parameters): 335
+Akaike information criterion (AIC) score: 56305.5435
+Corrected Akaike information criterion (AICc) score: 57653.5675
+Bayesian information criterion (BIC) score: 57719.4412
+
+Total tree length (sum of branch lengths): 27.5984
+Sum of internal branch lengths: 6.2785 (22.7494% of tree length)
+
+WARNING: 30 near-zero internal branches (<0.0020) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Pristiophorus_japonicus_OX1R_Pristiophoriformes' is drawn at root
+
++--Pristiophorus_japonicus_OX1R_Pristiophoriformes
+|
++--Mustelus_asterias_OX1R_Carcharhiniformes
+|
+|           +--Erpetoichthys_calabaricus_OX1R_Polypteriformes
+|        +--|
+|        |  |  +--Polyodon_spathula_OX1R_Acipenseriformes
+|        |  +**|
+|        |     |  +--Amia_ocellicauda_OX1R_Amiiformes
+|        |     +--|
+|        |        +--Lepisosteus_oculatus_OX1R_Semionotiformes
+|     +--|
+|     |  |  +--Pleurodeles_waltl_OX1R_Caudata
+|     |  +--|
+|     |     |  +--Ornithorhynchus_anatinus_OX1R_Monotremata
+|     |     +--|
+|     |        |              +--Tupaia_chinensis_OX1R_Scandentia
+|     |        |           +--|
+|     |        |           |  |  +--Echinops_telfairi_OX1R_Afrosoricida
+|     |        |           |  +--|
+|     |        |           |     +--Mus_musculus_OX1R_Rodentia
+|     |        |        +--|
+|     |        |        |  |  +--Trichechus_manatus_latirostris_OX1R_Sirenia
+|     |        |        |  +**|
+|     |        |        |     +--Loxodonta_africana_OX1R_Proboscidea
+|     |        |     +--|
+|     |        |     |  |              +--Equus_przewalskii_OX1R_Perissodactyla
+|     |        |     |  |           +--|
+|     |        |     |  |           |  |  +--Lepus_europaeus_OX1R_Lagomorpha
+|     |        |     |  |           |  +**|
+|     |        |     |  |           |     +--Homo_sapiens_OX1R_Primates
+|     |        |     |  |        +--|
+|     |        |     |  |        |  |  +--Bos_taurus_OX1R_Artiodactyla
+|     |        |     |  |        |  +--|
+|     |        |     |  |        |     +--Cnephaeus_nilssonii_OX1R_Chiroptera
+|     |        |     |  |     +--|
+|     |        |     |  |     |  |  +--Galeopterus_variegatus_OX1R_Dermoptera
+|     |        |     |  |     |  +**|
+|     |        |     |  |     |     +--Manis_pentadactyla_OX1R_Pholidota
+|     |        |     |  |  +--|
+|     |        |     |  |  |  |  +--Orycteropus_afer_afer_OX1R_Tubulidentata
+|     |        |     |  |  |  +--|
+|     |        |     |  |  |     |  +--Choloepus_didactylus_OX1R_Pilosa
+|     |        |     |  |  |     +--|
+|     |        |     |  |  |        +--Dasypus_novemcinctus_OX1R_Cingulata
+|     |        |     |  +--|
+|     |        |     |     +--Talpa_europaea_OX1R_Eulipotyphla
+|     |        |  +--|
+|     |        |  |  +--Canis_lupus_familiaris_OX1R_Carnivora
+|     |        +--|
+|     |           +--Elephantulus_edwardii_OX1R_Macroscelidea
+|  +--|
+|  |  +--Latimeria_chalumnae_OX1R_Coelacanthiformes
++--|
+   |        +--Callorhinchus_milii_OX2R_Chimaeriformes
+   |     +--|
+   |     |  |  +--Heptranchias_perlo_OX2R_Hexanchiformes
+   |     |  +--|
+   |     |     |  +--Pristiophorus_japonicus_OX2R_Pristiophoriformes
+   |     |     +--|
+   |     |        |  +--Somniosus_microcephalus_OX2R_Squaliformes
+   |     |        +--|
+   |     |           |        +--Raja_brachyura_OX2R_Rajiformes
+   |     |           |     +--|
+   |     |           |     |  |  +--Narcine_bancroftii_OX2R_Torpediniformes
+   |     |           |     |  +--|
+   |     |           |     |     +--Pristis_pectinata_OX2R_Rhinopristiformes
+   |     |           |  +--|
+   |     |           |  |  +--Hemitrygon_akajei_OX2R_Myliobatiformes
+   |     |           +**|
+   |     |              |  +--Heterodontus_francisci_OX2R_Heterodontiformes
+   |     |              +--|
+   |     |                 |  +--Chiloscyllium_plagiosum_OX2R_Orectolobiformes
+   |     |                 +--|
+   |     |                    |  +--Cetorhinus_maximus_OX2R_Lamniformes
+   |     |                    +--|
+   |     |                       +--Scyliorhinus_canicula_OX2R_Carcharhiniformes
+   |  +--|
+   |  |  |     +--Acipenser_ruthenus_OX2R_Acipenseriformes
+   |  |  |  +--|
+   |  |  |  |  |  +--Polypterus_senegalus_OX2R_Polypteriformes
+   |  |  |  |  +--|
+   |  |  |  |     |     +--Amia_ocellicauda_OX2R_Amiiformes
+   |  |  |  |     |  +--|
+   |  |  |  |     |  |  |        +--Paramormyrops_kingsleyae_OX2R_Osteoglossiformes
+   |  |  |  |     |  |  |     +--|
+   |  |  |  |     |  |  |     |  +--Anguilla_anguilla_OX2R_Anguilliformes
+   |  |  |  |     |  |  |  +--|
+   |  |  |  |     |  |  |  |  +--Megalops_cyprinoides_OX2R_Elopiformes
+   |  |  |  |     |  |  +--|
+   |  |  |  |     |  |     |        +--Chanos_chanos_OX2R_Gonorynchiformes
+   |  |  |  |     |  |     |     +--|
+   |  |  |  |     |  |     |     |  |     +--Pygocentrus_nattereri_OX2R_Characiformes
+   |  |  |  |     |  |     |     |  |  +--|
+   |  |  |  |     |  |     |     |  |  |  |  +--Brachyhypopomus_gauderio_OX2R_Gymnotiformes
+   |  |  |  |     |  |     |     |  |  |  +--|
+   |  |  |  |     |  |     |     |  |  |     +--Ictalurus_furcatus_OX2R_Siluriformes
+   |  |  |  |     |  |     |     |  +--|
+   |  |  |  |     |  |     |     |     +--Danio_rerio_OX2R_Cypriniformes
+   |  |  |  |     |  |     |  +--|
+   |  |  |  |     |  |     |  |  +--Alosa_alosa_OX2R_Clupeiformes
+   |  |  |  |     |  |     +--|
+   |  |  |  |     |  |        |     +--Argentina_silus_OX2R_Argentiniformes
+   |  |  |  |     |  |        |  +--|
+   |  |  |  |     |  |        |  |  |  +--Esox_lucius_OX2R_Esociformes
+   |  |  |  |     |  |        |  |  +--|
+   |  |  |  |     |  |        |  |     +--Salmo_salar_OX2R_Salmoniformes
+   |  |  |  |     |  |        +--|
+   |  |  |  |     |  |           |        +--Borostomias_antarcticus_OX2R_Stomiiformes
+   |  |  |  |     |  |           |     +--|
+   |  |  |  |     |  |           |     |  +--Notolepis_coatsorum_OX2R_Aulopiformes
+   |  |  |  |     |  |           |  +--|
+   |  |  |  |     |  |           |  |  +--Osmerus_mordax_OX2R_Osmeriformes
+   |  |  |  |     |  |           +--|
+   |  |  |  |     |  |              |  +--Gadus_macrocephalus_OX2R_Gadiformes
+   |  |  |  |     |  |              +--|
+   |  |  |  |     |  |                 |  +--Myripristis_murdjan_OX2R_Holocentriformes
+   |  |  |  |     |  |                 +--|
+   |  |  |  |     |  |                    |  +--Centroberyx_affinis_OX2R_Beryciformes
+   |  |  |  |     |  |                    +--|
+   |  |  |  |     |  |                       |  +--Genypterus_blacodes_OX2R_Ophidiiformes
+   |  |  |  |     |  |                       +--|
+   |  |  |  |     |  |                          |                    +--Parambassis_ranga_OX2R_fam_Ambassidae
+   |  |  |  |     |  |                          |                 +--|
+   |  |  |  |     |  |                          |                 |  +--Chelon_labrosus_OX2R_Mugiliformes
+   |  |  |  |     |  |                          |              +--|
+   |  |  |  |     |  |                          |              |  |              +--Labrus_bergylta_OX2R_Labriformes
+   |  |  |  |     |  |                          |              |  |           +--|
+   |  |  |  |     |  |                          |              |  |           |  +--Brachionichthys_hirsutus_OX2R_Lophiiformes
+   |  |  |  |     |  |                          |              |  |        +--|
+   |  |  |  |     |  |                          |              |  |        |  |  +--Takifugu_rubripes_OX2R_Tetraodontiformes
+   |  |  |  |     |  |                          |              |  |        |  +--|
+   |  |  |  |     |  |                          |              |  |        |     +--Pagrus_major_OX2R_Spariformes
+   |  |  |  |     |  |                          |              |  |     +--|
+   |  |  |  |     |  |                          |              |  |     |  |  +--Chaetodon_trifascialis_OX2R_Chaetodontiformes
+   |  |  |  |     |  |                          |              |  |     |  +--|
+   |  |  |  |     |  |                          |              |  |     |     +--Scatophagus_argus_OX2R_fam_Scatophagidae
+   |  |  |  |     |  |                          |              |  |  +--|
+   |  |  |  |     |  |                          |              |  |  |  +--Lutjanus_erythropterus_OX2R_Lutjaniformes
+   |  |  |  |     |  |                          |              |  +**|
+   |  |  |  |     |  |                          |              |     |  +--Larimichthys_crocea_OX2R_fam_Sciaenidae
+   |  |  |  |     |  |                          |              |     +--|
+   |  |  |  |     |  |                          |              |        +--Dicentrarchus_labrax_OX2R_fam_Moronidae
+   |  |  |  |     |  |                          |           +--|
+   |  |  |  |     |  |                          |           |  +--Enoplosus_armatus_OX2R_Centrarchiformes
+   |  |  |  |     |  |                          |        +--|
+   |  |  |  |     |  |                          |        |  |           +--Periophthalmus_magnuspinnatus_OX2R_Gobiiformes
+   |  |  |  |     |  |                          |        |  |        +--|
+   |  |  |  |     |  |                          |        |  |        |  +--Sphaeramia_orbicularis_OX2R_Kurtiformes
+   |  |  |  |     |  |                          |        |  |     +--|
+   |  |  |  |     |  |                          |        |  |     |  +--Thalassophryne_amazonica_OX2R_Batrachoidiformes
+   |  |  |  |     |  |                          |        |  |  +--|
+   |  |  |  |     |  |                          |        |  |  |  |  +--Syngnathus_floridae_OX2R_Syngnathiformes
+   |  |  |  |     |  |                          |        |  |  |  +--|
+   |  |  |  |     |  |                          |        |  |  |     +--Ammodytes_marinus_OX2R_Uranoscopiformes
+   |  |  |  |     |  |                          |        |  +**|
+   |  |  |  |     |  |                          |        |     +--Pempheris_klunzingeri_OX2R_Acropomatiformes
+   |  |  |  |     |  |                          |     +**|
+   |  |  |  |     |  |                          |     |  |     +--Mastacembelus_armatus_OX2R_Synbranchiformes
+   |  |  |  |     |  |                          |     |  |  +--|
+   |  |  |  |     |  |                          |     |  |  |  |  +--Brachyistius_frenatus_OX2R_fam_Embiotocidae
+   |  |  |  |     |  |                          |     |  |  |  +--|
+   |  |  |  |     |  |                          |     |  |  |     |        +--Amphiprion_ocellaris_OX2R_fam_Pomacentridae
+   |  |  |  |     |  |                          |     |  |  |     |     +--|
+   |  |  |  |     |  |                          |     |  |  |     |     |  |     +--Telmatherina_bonti_OX2R_Atheriniformes
+   |  |  |  |     |  |                          |     |  |  |     |     |  |  +--|
+   |  |  |  |     |  |                          |     |  |  |     |     |  |  |  +--Xiphophorus_couchianus_OX2R_Cyprinodontiformes
+   |  |  |  |     |  |                          |     |  |  |     |     |  +--|
+   |  |  |  |     |  |                          |     |  |  |     |     |     +--Oryzias_latipes_OX2R_Beloniformes
+   |  |  |  |     |  |                          |     |  |  |     |  +--|
+   |  |  |  |     |  |                          |     |  |  |     |  |  +--Blennius_ocellaris_OX2R_Blenniiformes
+   |  |  |  |     |  |                          |     |  |  |     +--|
+   |  |  |  |     |  |                          |     |  |  |        +--Perissodus_microlepis_OX2R_Cichliformes
+   |  |  |  |     |  |                          |     |  +--|
+   |  |  |  |     |  |                          |     |     |        +--Toxotes_jaculatrix_OX2R_fam_Toxotidae
+   |  |  |  |     |  |                          |     |     |     +--|
+   |  |  |  |     |  |                          |     |     |     |  +--Xiphias_gladius_OX2R_Istiophoriformes
+   |  |  |  |     |  |                          |     |     |  +**|
+   |  |  |  |     |  |                          |     |     |  |  +--Lates_calcarifer_OX2R_fam_Centropomidae
+   |  |  |  |     |  |                          |     |     +--|
+   |  |  |  |     |  |                          |     |        |  +--Pleuronectes_platessa_OX2R_Pleuronectiformes
+   |  |  |  |     |  |                          |     |        +--|
+   |  |  |  |     |  |                          |     |           |  +--Trachurus_trachurus_OX2R_Carangiformes
+   |  |  |  |     |  |                          |     |           +--|
+   |  |  |  |     |  |                          |     |              +--Sebastes_umbrosus_OX2R_Perciformes
+   |  |  |  |     |  |                          |  +--|
+   |  |  |  |     |  |                          |  |  +--Thunnus_thynnus_OX2R_Scombriformes
+   |  |  |  |     |  |                          +--|
+   |  |  |  |     |  |                             +--Anabas_testudineus_OX2R_Anabantiformes
+   |  |  |  |     +--|
+   |  |  |  |        +--Lepisosteus_oculatus_OX2R_Semionotiformes
+   |  |  +--|
+   |  |     |     +--Latimeria_chalumnae_OX2R_Coelacanthiformes
+   |  |     |  +--|
+   |  |     |  |  |  +--Rhinatrema_bivittatum_OX2R_Gymnophiona
+   |  |     |  |  +--|
+   |  |     |  |     |     +--Pleurodeles_waltl_OX2R_Caudata
+   |  |     |  |     |  +--|
+   |  |     |  |     |  |  +--Xenopus_tropicalis_OX2R_Anura
+   |  |     |  |     +--|
+   |  |     |  |        |     +--Anolis_carolinensis_OX2R_Squamata
+   |  |     |  |        |  +--|
+   |  |     |  |        |  |  |     +--Alligator_mississippiensis_OX2R_Crocodylia
+   |  |     |  |        |  |  |  +--|
+   |  |     |  |        |  |  |  |  |           +--Dromaius_novaehollandiae_OX2R_Casuariiformes
+   |  |     |  |        |  |  |  |  |        +**|
+   |  |     |  |        |  |  |  |  |        |  +--Rhea_pennata_OX2R_Rheiformes
+   |  |     |  |        |  |  |  |  |     +--|
+   |  |     |  |        |  |  |  |  |     |  |  +--Apteryx_mantelli_OX2R_Apterygiformes
+   |  |     |  |        |  |  |  |  |     |  +--|
+   |  |     |  |        |  |  |  |  |     |     +--Struthio_camelus_OX2R_Struthioniformes
+   |  |     |  |        |  |  |  |  |  +--|
+   |  |     |  |        |  |  |  |  |  |  +--Tinamus_guttatus_OX2R_Tinamiformes
+   |  |     |  |        |  |  |  |  +--|
+   |  |     |  |        |  |  |  |     |     +--Gallus_gallus_OX2R_Galliformes
+   |  |     |  |        |  |  |  |     |  +--|
+   |  |     |  |        |  |  |  |     |  |  +--Anser_anser_OX2R_Anseriformes
+   |  |     |  |        |  |  |  |     +--|
+   |  |     |  |        |  |  |  |        |        +--Caprimulgus_europaeus_OX2R_Caprimulgiformes
+   |  |     |  |        |  |  |  |        |     +--|
+   |  |     |  |        |  |  |  |        |     |  +--Gavia_stellata_OX2R_Gaviiformes
+   |  |     |  |        |  |  |  |        |  +--|
+   |  |     |  |        |  |  |  |        |  |  |  +--Phaethon_aethereus_OX2R_Phaethontiformes
+   |  |     |  |        |  |  |  |        |  |  +--|
+   |  |     |  |        |  |  |  |        |  |     |           +--Phalacrocorax_aristotelis_OX2R_Suliformes
+   |  |     |  |        |  |  |  |        |  |     |        +**|
+   |  |     |  |        |  |  |  |        |  |     |        |  |     +--Heliangelus_exortis_OX2R_Apodiformes
+   |  |     |  |        |  |  |  |        |  |     |        |  |  +--|
+   |  |     |  |        |  |  |  |        |  |     |        |  |  |  +--Taeniopygia_guttata_OX2R_Passeriformes
+   |  |     |  |        |  |  |  |        |  |     |        |  +--|
+   |  |     |  |        |  |  |  |        |  |     |        |     +--Aptenodytes_patagonicus_OX2R_Sphenisciformes
+   |  |     |  |        |  |  |  |        |  |     |     +**|
+   |  |     |  |        |  |  |  |        |  |     |     |  +--Mycteria_americana_OX2R_Ciconiiformes
+   |  |     |  |        |  |  |  |        |  |     |  +**|
+   |  |     |  |        |  |  |  |        |  |     |  |  +--Calonectris_borealis_OX2R_Procellariiformes
+   |  |     |  |        |  |  |  |        |  |     +--|
+   |  |     |  |        |  |  |  |        |  |        |        +--Haliaeetus_leucocephalus_OX2R_Accipitriformes
+   |  |     |  |        |  |  |  |        |  |        |     +**|
+   |  |     |  |        |  |  |  |        |  |        |     |  +--Pezoporus_flaviventris_OX2R_Psittaciformes
+   |  |     |  |        |  |  |  |        |  |        |  +**|
+   |  |     |  |        |  |  |  |        |  |        |  |  |  +--Chlamydotis_macqueenii_OX2R_Otidiformes
+   |  |     |  |        |  |  |  |        |  |        |  |  +**|
+   |  |     |  |        |  |  |  |        |  |        |  |     +--Dryobates_pubescens_OX2R_Piciformes
+   |  |     |  |        |  |  |  |        |  |        +**|
+   |  |     |  |        |  |  |  |        |  |           |        +**Egretta_garzetta_OX2R_Pelecaniformes
+   |  |     |  |        |  |  |  |        |  |           |     +**|
+   |  |     |  |        |  |  |  |        |  |           |     |  |     +--Cuculus_canorus_OX2R_Cuculiformes
+   |  |     |  |        |  |  |  |        |  |           |     |  |  +--|
+   |  |     |  |        |  |  |  |        |  |           |     |  |  |  +--Nesoenas_mayeri_OX2R_Columbiformes
+   |  |     |  |        |  |  |  |        |  |           |     |  +**|
+   |  |     |  |        |  |  |  |        |  |           |     |     +--Strix_aluco_OX2R_Strigiformes
+   |  |     |  |        |  |  |  |        |  |           |  +**|
+   |  |     |  |        |  |  |  |        |  |           |  |  |     +--Colius_striatus_OX2R_Coliiformes
+   |  |     |  |        |  |  |  |        |  |           |  |  |  +--|
+   |  |     |  |        |  |  |  |        |  |           |  |  |  |  +--Nyctibius_grandis_OX2R_Nyctibiiformes
+   |  |     |  |        |  |  |  |        |  |           |  |  +**|
+   |  |     |  |        |  |  |  |        |  |           |  |     |     +--Tauraco_erythrolophus_OX2R_Musophagiformes
+   |  |     |  |        |  |  |  |        |  |           |  |     |  +**|
+   |  |     |  |        |  |  |  |        |  |           |  |     |  |  +--Grus_americana_OX2R_Gruiformes
+   |  |     |  |        |  |  |  |        |  |           |  |     +--|
+   |  |     |  |        |  |  |  |        |  |           |  |        +--Opisthocomus_hoazin_OX2R_Opisthocomiformes
+   |  |     |  |        |  |  |  |        |  |           +**|
+   |  |     |  |        |  |  |  |        |  |              |  +--Leptosomus_discolor_OX2R_Leptosomiformes
+   |  |     |  |        |  |  |  |        |  |              +--|
+   |  |     |  |        |  |  |  |        |  |                 +--Falco_rusticolus_OX2R_Falconiformes
+   |  |     |  |        |  |  |  |        +--|
+   |  |     |  |        |  |  |  |           +--Larus_argentatus_OX2R_Charadriiformes
+   |  |     |  |        |  |  +--|
+   |  |     |  |        |  |     +--Chrysemys_picta_bellii_OX2R_Testudines
+   |  |     |  |        +--|
+   |  |     |  |           |     +--Ornithorhynchus_anatinus_OX2R_Monotremata
+   |  |     |  |           |  +--|
+   |  |     |  |           |  |  |  +--Macrotis_lagotis_OX2R_Peramelemorphia
+   |  |     |  |           |  |  +--|
+   |  |     |  |           |  |     |        +--Monodelphis_domestica_OX2R_Didelphimorphia
+   |  |     |  |           |  |     |     +**|
+   |  |     |  |           |  |     |     |  +--Vombatus_ursinus_OX2R_Diprotodontia
+   |  |     |  |           |  |     |  +**|
+   |  |     |  |           |  |     |  |  +--Dromiciops_gliroides_OX2R_Microbiotheria
+   |  |     |  |           |  |     +--|
+   |  |     |  |           |  |        +--Sminthopsis_crassicaudata_OX2R_Dasyuromorphia
+   |  |     |  |           +--|
+   |  |     |  |              |  +**Canis_lupus_baileyi_OX2R_Carnivora
+   |  |     |  |              +--|
+   |  |     |  |                 |     +--Bos_taurus_OX2R_Artiodactyla
+   |  |     |  |                 |  +--|
+   |  |     |  |                 |  |  |  +--Dasypus_novemcinctus_OX2R_Cingulata
+   |  |     |  |                 |  |  +--|
+   |  |     |  |                 |  |     +--Galeopterus_variegatus_OX2R_Dermoptera
+   |  |     |  |                 +--|
+   |  |     |  |                    |                 +--Manis_javanica_OX2R_Pholidota
+   |  |     |  |                    |              +**|
+   |  |     |  |                    |              |  |  +--Homo_sapiens_OX2R_Primates
+   |  |     |  |                    |              |  +--|
+   |  |     |  |                    |              |     +--Tamandua_tetradactyla_OX2R_Pilosa
+   |  |     |  |                    |           +**|
+   |  |     |  |                    |           |  +--Equus_przewalskii_OX2R_Perissodactyla
+   |  |     |  |                    |        +--|
+   |  |     |  |                    |        |  |  +--Pteropus_alecto_OX2R_Chiroptera
+   |  |     |  |                    |        |  +--|
+   |  |     |  |                    |        |     +--Talpa_europaea_OX2R_Eulipotyphla
+   |  |     |  |                    |     +**|
+   |  |     |  |                    |     |  |     +--Trichechus_manatus_latirostris_OX2R_Sirenia
+   |  |     |  |                    |     |  |  +**|
+   |  |     |  |                    |     |  |  |  +--Loxodonta_africana_OX2R_Proboscidea
+   |  |     |  |                    |     |  +--|
+   |  |     |  |                    |     |     |  +--Elephantulus_edwardii_OX2R_Macroscelidea
+   |  |     |  |                    |     |     +--|
+   |  |     |  |                    |     |        |  +--Orycteropus_afer_afer_OX2R_Tubulidentata
+   |  |     |  |                    |     |        +--|
+   |  |     |  |                    |     |           +--Tenrec_ecaudatus_OX2R_Afrosoricida
+   |  |     |  |                    |  +**|
+   |  |     |  |                    |  |  +--Tupaia_chinensis_OX2R_Scandentia
+   |  |     |  |                    +--|
+   |  |     |  |                       |  +--Oryctolagus_cuniculus_OX2R_Lagomorpha
+   |  |     |  |                       +--|
+   |  |     |  |                          +--Mus_musculus_OX2R_Rodentia
+   |  |     +--|
+   |  |        +--Protopterus_annectens_OX2R_Ceratodontiformes
+   +--|
+      |                +---------OG_Branchiostoma_lanceolatum|XP_066273536.1
+      |        +-------|
+      |        |       +--OG_Branchiostoma_floridae_x_belcheri|XP_078701028.1
+      |     +--|
+      |     |  +-----------------------------------------------OG_Ciona_intestinalis|XP_078495915.1
+      +-----|
+            +-------------------OG_Saccoglossus_kowalevskii|NP_001161621.1
+
+Tree in newick format:
+
+(Pristiophorus_japonicus_OX1R_Pristiophoriformes:0.1668157080,Mustelus_asterias_OX1R_Carcharhiniformes:0.2096080683,((((Erpetoichthys_calabaricus_OX1R_Polypteriformes:0.3330041019,(Polyodon_spathula_OX1R_Acipenseriformes:0.2009887829,(Amia_ocellicauda_OX1R_Amiiformes:0.2206824579,Lepisosteus_oculatus_OX1R_Semionotiformes:0.1952834097):0.4016407504):0.0000023147):0.1129676191,(Pleurodeles_waltl_OX1R_Caudata:0.3812169557,(Ornithorhynchus_anatinus_OX1R_Monotremata:0.1244323814,(((((Tupaia_chinensis_OX1R_Scandentia:0.1672887482,(Echinops_telfairi_OX1R_Afrosoricida:0.0456893460,Mus_musculus_OX1R_Rodentia:0.0646026856):0.0031068319):0.0038977777,(Trichechus_manatus_latirostris_OX1R_Sirenia:0.0310110103,Loxodonta_africana_OX1R_Proboscidea:0.0170362656):0.0000029209):0.0033806216,(((((Equus_przewalskii_OX1R_Perissodactyla:0.0377807366,(Lepus_europaeus_OX1R_Lagomorpha:0.0374249292,Homo_sapiens_OX1R_Primates:0.0350376445):0.0000028049):0.0042690661,(Bos_taurus_OX1R_Artiodactyla:0.0443605622,Cnephaeus_nilssonii_OX1R_Chiroptera:0.0495953068):0.0030093393):0.0102944816,(Galeopterus_variegatus_OX1R_Dermoptera:0.0237669677,Manis_pentadactyla_OX1R_Pholidota:0.0323549748):0.0000028614):0.0067732993,(Orycteropus_afer_afer_OX1R_Tubulidentata:0.0217690278,(Choloepus_didactylus_OX1R_Pilosa:0.0395469590,Dasypus_novemcinctus_OX1R_Cingulata:0.0248807794):0.0231829532):0.0136757591):0.0035381843,Talpa_europaea_OX1R_Eulipotyphla:0.0530685206):0.0034257929):0.0060640662,Canis_lupus_familiaris_OX1R_Carnivora:0.0476314466):0.0149853273,Elephantulus_edwardii_OX1R_Macroscelidea:0.0240595099):0.2161125051):0.2801869397):0.0976355793):0.0437697862,Latimeria_chalumnae_OX1R_Coelacanthiformes:0.1820254051):0.1532116297,(((Callorhinchus_milii_OX2R_Chimaeriformes:0.1533306393,(Heptranchias_perlo_OX2R_Hexanchiformes:0.0891747101,(Pristiophorus_japonicus_OX2R_Pristiophoriformes:0.0715227242,(Somniosus_microcephalus_OX2R_Squaliformes:0.0246354206,(((Raja_brachyura_OX2R_Rajiformes:0.1276738669,(Narcine_bancroftii_OX2R_Torpediniformes:0.2771148256,Pristis_pectinata_OX2R_Rhinopristiformes:0.0840037460):0.0154531445):0.0264122867,Hemitrygon_akajei_OX2R_Myliobatiformes:0.1353584649):0.1248469582,(Heterodontus_francisci_OX2R_Heterodontiformes:0.0342607553,(Chiloscyllium_plagiosum_OX2R_Orectolobiformes:0.1451164851,(Cetorhinus_maximus_OX2R_Lamniformes:0.0483048574,Scyliorhinus_canicula_OX2R_Carcharhiniformes:0.0868832070):0.0169908070):0.0215096785):0.0354611299):0.0007126214):0.0069666177):0.0197484897):0.1175700969):0.1685601550,((Acipenser_ruthenus_OX2R_Acipenseriformes:0.1333490463,(Polypterus_senegalus_OX2R_Polypteriformes:0.2495611070,((Amia_ocellicauda_OX2R_Amiiformes:0.0688711259,(((Paramormyrops_kingsleyae_OX2R_Osteoglossiformes:0.3774592199,Anguilla_anguilla_OX2R_Anguilliformes:0.0424381926):0.0252778489,Megalops_cyprinoides_OX2R_Elopiformes:0.0627081082):0.0146949970,(((Chanos_chanos_OX2R_Gonorynchiformes:0.0852090069,((Pygocentrus_nattereri_OX2R_Characiformes:0.0645243379,(Brachyhypopomus_gauderio_OX2R_Gymnotiformes:0.1335461763,Ictalurus_furcatus_OX2R_Siluriformes:0.1041795887):0.0162379693):0.0388333906,Danio_rerio_OX2R_Cypriniformes:0.1797793987):0.0226808244):0.0363510422,Alosa_alosa_OX2R_Clupeiformes:0.2921056877):0.0332671883,((Argentina_silus_OX2R_Argentiniformes:0.0312506365,(Esox_lucius_OX2R_Esociformes:0.2218882429,Salmo_salar_OX2R_Salmoniformes:0.0706642182):0.0615451028):0.0177736617,(((Borostomias_antarcticus_OX2R_Stomiiformes:0.1870929364,Notolepis_coatsorum_OX2R_Aulopiformes:0.3517344309):0.0303021253,Osmerus_mordax_OX2R_Osmeriformes:0.1275558019):0.0167376699,(Gadus_macrocephalus_OX2R_Gadiformes:0.2305893221,(Myripristis_murdjan_OX2R_Holocentriformes:0.0272080649,(Centroberyx_affinis_OX2R_Beryciformes:0.0300122351,(Genypterus_blacodes_OX2R_Ophidiiformes:0.1333504897,(((((((Parambassis_ranga_OX2R_fam_Ambassidae:0.0502319532,Chelon_labrosus_OX2R_Mugiliformes:0.0646392780):0.0257177477,(((((Labrus_bergylta_OX2R_Labriformes:0.0898587871,Brachionichthys_hirsutus_OX2R_Lophiiformes:0.1333054243):0.0177977952,(Takifugu_rubripes_OX2R_Tetraodontiformes:0.1322119974,Pagrus_major_OX2R_Spariformes:0.0207716025):0.0177405301):0.0020018634,(Chaetodon_trifascialis_OX2R_Chaetodontiformes:0.0233315662,Scatophagus_argus_OX2R_fam_Scatophagidae:0.0230156111):0.0079938388):0.0056443856,Lutjanus_erythropterus_OX2R_Lutjaniformes:0.0354410206):0.0031074714,(Larimichthys_crocea_OX2R_fam_Sciaenidae:0.0190955628,Dicentrarchus_labrax_OX2R_fam_Moronidae:0.0225625334):0.0030226075):0.0000021372):0.0062882557,Enoplosus_armatus_OX2R_Centrarchiformes:0.0392009583):0.0061681858,((((Periophthalmus_magnuspinnatus_OX2R_Gobiiformes:0.1959720715,Sphaeramia_orbicularis_OX2R_Kurtiformes:0.0711407874):0.0210581374,Thalassophryne_amazonica_OX2R_Batrachoidiformes:0.1647140001):0.0144292327,(Syngnathus_floridae_OX2R_Syngnathiformes:0.2004988907,Ammodytes_marinus_OX2R_Uranoscopiformes:0.1155425809):0.0030391793):0.0160346950,Pempheris_klunzingeri_OX2R_Acropomatiformes:0.0517587949):0.0000023613):0.0038196709,((Mastacembelus_armatus_OX2R_Synbranchiformes:0.0801863843,(Brachyistius_frenatus_OX2R_fam_Embiotocidae:0.0476123913,(((Amphiprion_ocellaris_OX2R_fam_Pomacentridae:0.0337177041,((Telmatherina_bonti_OX2R_Atheriniformes:0.0675887748,Xiphophorus_couchianus_OX2R_Cyprinodontiformes:0.1751097641):0.0110082231,Oryzias_latipes_OX2R_Beloniformes:0.1422110954):0.0459899182):0.0074793700,Blennius_ocellaris_OX2R_Blenniiformes:0.0804872743):0.0069130555,Perissodus_microlepis_OX2R_Cichliformes:0.0629415178):0.0047086926):0.0135321271):0.0052290756,(((Toxotes_jaculatrix_OX2R_fam_Toxotidae:0.0345032480,Xiphias_gladius_OX2R_Istiophoriformes:0.0728450644):0.0073372284,Lates_calcarifer_OX2R_fam_Centropomidae:0.0156425088):0.0000026030,(Pleuronectes_platessa_OX2R_Pleuronectiformes:0.0560172368,(Trachurus_trachurus_OX2R_Carangiformes:0.0400059053,Sebastes_umbrosus_OX2R_Perciformes:0.0483926091):0.0108341976):0.0047513300):0.0064333198):0.0059486340):0.0000020791,Thunnus_thynnus_OX2R_Scombriformes:0.0633402280):0.0074422022,Anabas_testudineus_OX2R_Anabantiformes:0.0769997586):0.0195981137):0.0256809467):0.0084235100):0.0203407604):0.0484440887):0.0166749932):0.0380342616):0.0611285273):0.1435647726):0.0308798576,Lepisosteus_oculatus_OX2R_Semionotiformes:0.1174797770):0.0709788423):0.0153336630):0.1527935909,((Latimeria_chalumnae_OX2R_Coelacanthiformes:0.1997147957,(Rhinatrema_bivittatum_OX2R_Gymnophiona:0.1195283144,((Pleurodeles_waltl_OX2R_Caudata:0.1219257012,Xenopus_tropicalis_OX2R_Anura:0.1579151199):0.0130032111,((Anolis_carolinensis_OX2R_Squamata:0.2283292902,((Alligator_mississippiensis_OX2R_Crocodylia:0.0497664822,((((Dromaius_novaehollandiae_OX2R_Casuariiformes:0.0199868681,Rhea_pennata_OX2R_Rheiformes:0.0258069912):0.0019656576,(Apteryx_mantelli_OX2R_Apterygiformes:0.0180279099,Struthio_camelus_OX2R_Struthioniformes:0.0254826646):0.0037402346):0.0071874106,Tinamus_guttatus_OX2R_Tinamiformes:0.0590260939):0.0126447992,((Gallus_gallus_OX2R_Galliformes:0.0381456210,Anser_anser_OX2R_Anseriformes:0.0126278258):0.0122987075,(((Caprimulgus_europaeus_OX2R_Caprimulgiformes:0.0247590983,Gavia_stellata_OX2R_Gaviiformes:0.0119096792):0.0033665127,(Phaethon_aethereus_OX2R_Phaethontiformes:0.0114472132,((((Phalacrocorax_aristotelis_OX2R_Suliformes:0.0137717062,((Heliangelus_exortis_OX2R_Apodiformes:0.0283593173,Taeniopygia_guttata_OX2R_Passeriformes:0.0380710139):0.0062278965,Aptenodytes_patagonicus_OX2R_Sphenisciformes:0.0098139181):0.0020545352):0.0019445549,Mycteria_americana_OX2R_Ciconiiformes:0.0077844138):0.0000020358,Calonectris_borealis_OX2R_Procellariiformes:0.0058152293):0.0000027364,(((Haliaeetus_leucocephalus_OX2R_Accipitriformes:0.0025600220,Pezoporus_flaviventris_OX2R_Psittaciformes:0.0197875140):0.0000023455,(Chlamydotis_macqueenii_OX2R_Otidiformes:0.0277371828,Dryobates_pubescens_OX2R_Piciformes:0.0277397775):0.0000022030):0.0019355507,(((Egretta_garzetta_OX2R_Pelecaniformes:0.0019438034,((Cuculus_canorus_OX2R_Cuculiformes:0.0204018232,Nesoenas_mayeri_OX2R_Columbiformes:0.0098449498):0.0038093351,Strix_aluco_OX2R_Strigiformes:0.0058316687):0.0000020784):0.0000022929,((Colius_striatus_OX2R_Coliiformes:0.0279182821,Nyctibius_grandis_OX2R_Nyctibiiformes:0.0357243947):0.0178194730,((Tauraco_erythrolophus_OX2R_Musophagiformes:0.0337325281,Grus_americana_OX2R_Gruiformes:0.0077181991):0.0000025426,Opisthocomus_hoazin_OX2R_Opisthocomiformes:0.0157575708):0.0078725305):0.0000021291):0.0019372490,(Leptosomus_discolor_OX2R_Leptosomiformes:0.0158787253,Falco_rusticolus_OX2R_Falconiformes:0.0218338395):0.0019955759):0.0019446982):0.0019314658):0.0022514730):0.0020620646):0.0048895371,Larus_argentatus_OX2R_Charadriiformes:0.0172167300):0.0110358635):0.0098810870):0.0495839915):0.0264698931,Chrysemys_picta_bellii_OX2R_Testudines:0.0738608589):0.0295880712):0.0314078036,((Ornithorhynchus_anatinus_OX2R_Monotremata:0.0386466588,(Macrotis_lagotis_OX2R_Peramelemorphia:0.0217607055,(((Monodelphis_domestica_OX2R_Didelphimorphia:0.0077983679,Vombatus_ursinus_OX2R_Diprotodontia:0.0028541471):0.0000021727,Dromiciops_gliroides_OX2R_Microbiotheria:0.0025884329):0.0000021489,Sminthopsis_crassicaudata_OX2R_Dasyuromorphia:0.0157844466):0.0071587892):0.0754009450):0.0155220469,(Canis_lupus_baileyi_OX2R_Carnivora:0.0013267147,((Bos_taurus_OX2R_Artiodactyla:0.0139277908,(Dasypus_novemcinctus_OX2R_Cingulata:0.0203882112,Galeopterus_variegatus_OX2R_Dermoptera:0.0125942894):0.0030568071):0.0056364052,((((((Manis_javanica_OX2R_Pholidota:0.0169964062,(Homo_sapiens_OX2R_Primates:0.0142464734,Tamandua_tetradactyla_OX2R_Pilosa:0.0114489037):0.0027593986):0.0000024097,Equus_przewalskii_OX2R_Perissodactyla:0.0028139554):0.0000022870,(Pteropus_alecto_OX2R_Chiroptera:0.0057802294,Talpa_europaea_OX2R_Eulipotyphla:0.0103612077):0.0025730754):0.0025437053,((Trichechus_manatus_latirostris_OX2R_Sirenia:0.0083842404,Loxodonta_africana_OX2R_Proboscidea:0.0077979641):0.0000020956,(Elephantulus_edwardii_OX2R_Macroscelidea:0.0202230524,(Orycteropus_afer_afer_OX2R_Tubulidentata:0.0155079957,Tenrec_ecaudatus_OX2R_Afrosoricida:0.0419359791):0.0037999911):0.0037559841):0.0102495563):0.0000022283,Tupaia_chinensis_OX2R_Scandentia:0.0128421625):0.0000020738,(Oryctolagus_cuniculus_OX2R_Lagomorpha:0.0140968141,Mus_musculus_OX2R_Rodentia:0.0460690695):0.0027642022):0.0028257507):0.0063849890):0.0110878489):0.0964444124):0.0469287198):0.0137599518):0.0462093319):0.0278789141,Protopterus_annectens_OX2R_Ceratodontiformes:0.1889992438):0.0187979036):0.0530011881):0.0980407732,(((OG_Branchiostoma_lanceolatum|XP_066273536.1:1.1414206243,OG_Branchiostoma_floridae_x_belcheri|XP_078701028.1:0.4378379545):0.9082370189,OG_Ciona_intestinalis|XP_078495915.1:5.3575754784):0.2868441882,OG_Saccoglossus_kowalevskii|NP_001161621.1:2.2726579339):0.7079562179):0.1425381274):0.1890014258);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 05_root/r10_aupl_P_species.treefile -m "JTT+R6{0.319013,0.0474536,0.178106,0.232805,0.143484,0.617989,0.163076,1.21321,0.0963866,2.50312,0.0999341,4.15889}" --length 503
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 05_root/og.trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 05_root/og.trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 10 15:32:26 2026
+Total CPU time used: 54812.6 seconds (15h:13m:32s)
+Total wall-clock time used: 3473.07 seconds (0h:57m:53s)
+

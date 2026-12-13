@@ -1,0 +1,1507 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 03_trim/family_clean_v5.trim.fasta -m JTT+R8 -B 1000 --alrt 1000 -T 16 --seed 12345 -o Homo_sapiens_NPFFR1,Homo_sapiens_NPFFR2,Mus_musculus_NPFFR1,Mus_musculus_NPFFR2 --prefix 04_tree/family_clean_v5 --redo
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Dec  3 16:50:14 2026
+Kernel:  AVX+FMA - 16 threads (32 CPU cores detected)
+
+Reading alignment file 03_trim/family_clean_v5.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.00972819 secs using 76.63% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00853014 secs using 1466% CPU
+Alignment has 1114 sequences with 509 columns, 505 distinct patterns
+441 parsimony-informative, 40 singleton sites, 28 constant sites
+WARNING: Some sequence names are changed as follows:
+Aulonocara_sp._'chitande_type_north'_Nkhata_Bay_OX2R|XP_086114250.1 -> Aulonocara_sp.__chitande_type_north__Nkhata_Bay_OX2R|XP_086114250.1
+Rhamphochromis_sp._'chilingali'_OX2R|XP_080725331.1 -> Rhamphochromis_sp.__chilingali__OX2R|XP_080725331.1
+
+                                                                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000169992 secs using 1392% CPU
+   1  Abramis_brama_OX2R|XP_083949722.1                                     17.09%    passed     86.90%
+   2  Acanthochromis_polyacanthus_OX2R|XP_022067840.1                       17.49%    passed     93.70%
+   3  Acanthopagrus_latus_OX2R|XP_036978557.1                               17.09%    passed     97.50%
+   4  Acinonyx_jubatus_OX1R|XP_026915625.1                                  16.50%    passed     24.70%
+   5  Acinonyx_jubatus_OX2R|XP_014925600.1                                  12.77%    passed     99.99%
+   6  Acipenser_ruthenus_OX2R|XP_033874448.2                                13.56%    passed     85.49%
+   7  Acomys_minous_OX1R|XP_084643311.1                                     18.27%    passed     44.54%
+   8  Acomys_minous_OX2R|XP_084609742.1                                     10.22%    passed    100.00%
+   9  Acomys_russatus_OX1R|XP_051027582.1                                   18.27%    passed     46.22%
+  10  Acomys_russatus_OX2R|XP_050996554.1                                   10.22%    passed    100.00%
+  11  Aethalodelphis_obliquidens_OX1R|XP_026965158.1                        16.50%    passed     20.23%
+  12  Aethalodelphis_obliquidens_OX2R|XP_026982589.1                        12.77%    passed    100.00%
+  13  Agelaius_phoeniceus_OX2R|XP_054486071.1                                1.57%    passed     99.67%
+  14  Agelaius_tricolor_OX2R|XP_071298791.1                                  1.57%    passed     99.73%
+  15  Ahaetulla_prasina_OX2R|XP_058032753.1                                 12.97%    passed     99.94%
+  16  Ailuropoda_melanoleuca_OX1R|XP_034504130.1                            16.50%    passed     18.77%
+  17  Ailuropoda_melanoleuca_OX2R|XP_002923121.1                            12.77%    passed    100.00%
+  18  Alexandromys_fortis_OX1R|XP_050010384.1                               18.27%    passed     50.44%
+  19  Alexandromys_fortis_OX2R|XP_049983385.1                               10.02%    passed    100.00%
+  20  Alligator_mississippiensis_OX2R|XP_006262484.2                         1.57%    passed     99.60%
+  21  Alligator_sinensis_OX2R|XP_025047399.1                                 7.27%    passed     95.69%
+  22  Alosa_alosa_OX2R|XP_048126547.1                                       18.27%    passed     91.29%
+  23  Alosa_pseudoharengus_OX2R|XP_076142582.1                              18.27%    passed     89.17%
+  24  Alosa_sapidissima_OX2R|XP_041921015.1                                 18.27%    passed     92.32%
+  25  Amblyraja_radiata_OX2R|XP_032877973.1                                 15.13%    passed     98.03%
+  26  Ambystoma_mexicanum_OX1R|XP_069481348.1                               17.09%    passed     96.93%
+  27  Ambystoma_mexicanum_OX2R|XP_069462242.1                               13.16%    passed    100.00%
+  28  Amia_ocellicauda_OX2R|XP_066552765.1                                  13.56%    passed     99.66%
+  29  Ammodytes_marinus_OX2R|XP_079893213.1                                 17.88%    passed     71.56%
+  30  Ammospiza_caudacuta_OX2R|XP_058658628.1                                2.36%    passed     99.66%
+  31  Ammospiza_nelsoni_OX2R|XP_059325174.1                                  2.36%    passed     99.46%
+  32  Amphiprion_ocellaris_OX2R|XP_023117124.1                              17.49%    passed     86.25%
+  33  Anabas_testudineus_OX2R|XP_026212037.1                                17.49%    passed     97.76%
+  34  Anarhichas_minor_OX2R|XP_075933512.1                                  18.27%    passed     97.96%
+  35  Anarrhichthys_ocellatus_OX2R|XP_031697669.1                           18.27%    passed     97.52%
+  36  Anas_acuta_OX2R|XP_068534462.1                                         1.57%    passed     99.87%
+  37  Anas_platyrhynchos_OX2R|XP_005009237.1                                 1.57%    passed     99.87%
+  38  Anguilla_anguilla_OX2R|XP_035255752.1                                 17.09%    passed     99.97%
+  39  Anguilla_rostrata_OX2R|XP_064173965.1                                 17.09%    passed     99.97%
+  40  Anolis_carolinensis_OX2R|XP_003226120.2                               12.77%    passed     98.94%
+  41  Anolis_sagrei_OX2R|XP_060611021.2                                     12.77%    passed     99.17%
+  42  Anomaloglossus_baeobatrachus_OX2R|XP_075194566.1                      15.32%    passed     81.59%
+  43  Anomalospiza_imberbis_OX2R|XP_068039773.1                              1.57%    passed     99.67%
+  44  Anoplopoma_fimbria_OX2R|XP_054455643.1                                18.27%    passed     97.76%
+  45  Anser_anser_OX2R|XP_083686708.1                                        1.57%    passed     99.83%
+  46  Anser_brachyrhynchus_OX2R|XP_080442620.1                               1.57%    passed     99.83%
+  47  Anser_cygnoides_OX2R|XP_013027723.1                                    1.57%    passed     99.83%
+  48  Antennarius_striatus_OX2R|XP_068184128.1                              17.29%    passed     84.49%
+  49  Aotus_nancymaae_OX1R|XP_012295533.2                                   17.29%    passed     40.59%
+  50  Aotus_nancymaae_OX2R|XP_064216492.1                                   12.77%    passed     99.99%
+  51  Aphelocoma_coerulescens_OX2R|XP_068867517.1                            1.57%    passed     99.75%
+  52  Apodemus_sylvaticus_OX1R|XP_052031642.1                               18.27%    passed     70.41%
+  53  Apodemus_sylvaticus_OX2R|XP_052045381.1                               10.02%    passed    100.00%
+  54  Aptenodytes_forsteri_OX2R|XP_009278007.1                               1.57%    passed     99.95%
+  55  Aptenodytes_patagonicus_OX2R|XP_076191557.1                            1.57%    passed     99.80%
+  56  Apteryx_mantelli_OX2R|XP_067150272.1                                   1.77%    passed     99.81%
+  57  Apteryx_rowi_OX2R|XP_025930047.1                                      16.11%    passed     99.60%
+  58  Apus_apus_OX2R|XP_051470500.1                                          1.57%    passed     99.16%
+  59  Aquarana_catesbeiana_OX2R|XP_073485217.1                              13.95%    passed     74.55%
+  60  Aquila_chrysaetos_chrysaetos_OX2R|XP_029893818.1                       1.57%    passed     99.83%
+  61  Archocentrus_centrarchus_OX2R|XP_030603480.1                          17.09%    passed     96.97%
+  62  Argentina_silus_OX2R|XP_083552568.1                                   17.09%    passed     98.22%
+  63  Artibeus_jamaicensis_OX1R|XP_053516504.1                              16.50%    passed     35.15%
+  64  Artibeus_jamaicensis_OX2R|XP_037007977.1                               9.82%    passed     99.93%
+  65  Arvicanthis_niloticus_OX1R|XP_034359015.1                             18.27%    passed     54.90%
+  66  Arvicanthis_niloticus_OX2R|XP_034365052.1                             10.02%    passed    100.00%
+  67  Arvicola_amphibius_OX1R|XP_038190982.1                                18.27%    passed     46.59%
+  68  Arvicola_amphibius_OX2R|XP_038180074.1                                10.02%    passed    100.00%
+  69  Ascaphus_truei_OX2R|XP_075450945.1                                    13.36%    passed     92.52%
+  70  Astur_gentilis_OX2R|XP_049675356.1                                     1.57%    passed     99.93%
+  71  Astyanax_mexicanus_OX2R|XP_007239681.2                                17.29%    passed     99.44%
+  72  Athene_cunicularia_OX2R|XP_026699858.1                                15.32%    passed     98.58%
+  73  Athene_noctua_OX2R|XP_074751870.1                                      1.57%    passed     99.95%
+  74  Atractosteus_spatula_OX2R|XP_088790300.1                              13.56%    passed     98.33%
+  75  Aulonocara_sp.__chitande_type_north__Nkhata_Bay_OX2R|XP_086114250.1   17.09%    passed     95.48%
+  76  Aulonocara_stuartgranti_OX2R|XP_082412487.1                           17.09%    passed     94.09%
+  77  Aulostomus_chinensis_OX2R|XP_086036995.1                              18.86%    passed     99.95%
+  78  Austrofundulus_limnaeus_OX2R|XP_013872744.1                           17.09%    passed     95.31%
+  79  Aythya_ferina_OX2R|XP_084371561.1                                      1.57%    passed     99.87%
+  80  Aythya_fuligula_OX2R|XP_032041211.1                                    1.57%    passed     99.92%
+  81  Aythya_marila_OX2R|XP_082611625.1                                      1.57%    passed     99.92%
+  82  Balaenoptera_acutorostrata_OX1R|XP_007170645.1                        16.50%    passed     21.63%
+  83  Balaenoptera_acutorostrata_OX2R|XP_028023449.2                        10.61%    passed     99.99%
+  84  Balaenoptera_borealis_OX1R|XP_082255476.1                             16.50%    passed     21.46%
+  85  Balaenoptera_borealis_OX2R|XP_082203377.1                             29.27%    passed     99.31%
+  86  Balaenoptera_musculus_OX1R|XP_036726471.1                             16.50%    passed     21.25%
+  87  Balaenoptera_musculus_OX2R|XP_036725396.1                             12.77%    passed    100.00%
+  88  Balaenoptera_physalus_OX1R|XP_082268604.1                             16.50%    passed     18.01%
+  89  Balaenoptera_physalus_OX2R|XP_082270512.1                             29.27%    passed     99.35%
+  90  Balaenoptera_ricei_OX1R|XP_059752447.1                                16.50%    passed     21.25%
+  91  Balaenoptera_ricei_OX2R|XP_059793521.1                                10.61%    passed     99.99%
+  92  Balearica_regulorum_gibbericeps_OX2R|XP_075606161.1                    1.57%    passed     99.55%
+  93  Barbatula_barbatula_OX2R|XP_079329730.1                               17.88%    passed     98.27%
+  94  Barbus_barbus_OX2R|XP_079295705.1                                     17.09%    passed     80.50%
+  95  Betta_splendens_OX2R|XP_028982713.1                                   17.49%    passed     99.18%
+  96  Bison_bison_bison_OX1R|XP_010835193.1                                 16.50%    passed     34.55%
+  97  Bison_bison_bison_OX2R|XP_010846844.1                                 12.77%    passed    100.00%
+  98  Blennius_ocellaris_OX2R|XP_080363839.1                                17.09%    passed     99.00%
+  99  Boleophthalmus_pectinirostris_OX2R|XP_020776768.2                     16.90%    passed     84.69%
+ 100  Bombina_bombina_OX2R|XP_053567942.1                                   15.72%    passed     94.44%
+ 101  Borostomias_antarcticus_OX2R|XP_084315040.1                           18.07%    passed     99.89%
+ 102  Bos_grunniens_OX1R|XP_086189691.1                                     16.50%    passed     30.24%
+ 103  Bos_grunniens_OX2R|XP_086225272.1                                     13.75%    passed     99.70%
+ 104  Bos_indicus_OX1R|XP_019834948.2                                       16.50%    passed     34.55%
+ 105  Bos_indicus_OX2R|XP_070634467.1                                       20.83%    passed     99.94%
+ 106  Bos_indicus_x_Bos_taurus_OX1R|XP_027373509.1                          16.50%    passed     29.22%
+ 107  Bos_indicus_x_Bos_taurus_OX2R|XP_027380891.1                          12.77%    passed    100.00%
+ 108  Bos_javanicus_OX1R|XP_061245700.1                                     16.50%    passed     32.82%
+ 109  Bos_mutus_OX1R|XP_070240536.1                                         16.50%    passed     30.24%
+ 110  Bos_mutus_OX2R|XP_005902713.1                                         12.77%    passed    100.00%
+ 111  Bos_taurus_OX1R|NP_001041647.1                                        16.50%    passed     29.22%
+ 112  Bos_taurus_OX2R|NP_001179606.1                                        12.77%    passed    100.00%
+ 113  Brachionichthys_hirsutus_OX2R|XP_068613151.1                          17.29%    passed     91.58%
+ 114  Brachyhypopomus_gauderio_OX2R|XP_076831260.1                          17.29%    passed     97.87%
+ 115  Brachyistius_frenatus_OX2R|XP_069570126.1                             17.68%    passed     92.18%
+ 116  Branta_canadensis_OX2R|XP_081876105.1                                  1.57%    passed     99.74%
+ 117  Brienomyrus_brachyistius_OX2R|XP_048864552.1                          18.27%    passed     99.28%
+ 118  Bubalus_bubalis_OX1R|XP_006054660.2                                   16.50%    passed     30.45%
+ 119  Bubalus_bubalis_OX2R|XP_044787786.1                                   12.77%    passed    100.00%
+ 120  Bubalus_kerabau_OX1R|XP_055429826.1                                   16.50%    passed     34.36%
+ 121  Bubalus_kerabau_OX2R|XP_055430681.1                                   11.98%    passed    100.00%
+ 122  Bucephala_clangula_OX2R|XP_080825856.1                                 1.57%    passed     99.67%
+ 123  Budorcas_taxicolor_OX1R|XP_052491505.1                                16.50%    passed     31.17%
+ 124  Budorcas_taxicolor_OX2R|XP_052505357.1                                12.77%    passed    100.00%
+ 125  Bufo_bufo_OX2R|XP_040282743.1                                         13.36%    passed     57.74%
+ 126  Bufo_gargarizans_OX2R|XP_044148392.1                                  13.56%    passed     42.63%
+ 127  Buteo_buteo_OX2R|XP_074905983.1                                        1.57%    passed     99.82%
+ 128  Calidris_pugnax_OX2R|XP_014804407.1                                    1.57%    passed     99.85%
+ 129  Callionymus_lyra_OX2R|XP_087658962.1                                  18.86%    passed     78.45%
+ 130  Callithrix_jacchus_OX1R|XP_035164409.1                                17.29%    passed     56.88%
+ 131  Callithrix_jacchus_OX2R|XP_054110103.1                                12.77%    passed     99.98%
+ 132  Callorhinchus_milii_OX2R|XP_007892276.1                               13.56%    passed     99.93%
+ 133  Callorhinus_ursinus_OX1R|XP_025712695.1                               16.50%    passed     30.53%
+ 134  Callorhinus_ursinus_OX2R|XP_025746333.1                                9.82%    passed    100.00%
+ 135  Callospermophilus_lateralis_OX1R|XP_076719173.1                       16.50%    passed     32.55%
+ 136  Callospermophilus_lateralis_OX2R|XP_076716190.1                        9.82%    passed    100.00%
+ 137  Caloenas_nicobarica_OX2R|XP_065488622.1                                1.57%    passed     99.73%
+ 138  Calonectris_borealis_OX2R|XP_075004133.1                               1.57%    passed     99.82%
+ 139  Calypte_anna_OX2R|XP_008493863.1                                       1.57%    passed     99.56%
+ 140  Camarhynchus_parvulus_OX2R|XP_030801617.1                              1.57%    passed     99.80%
+ 141  Camelus_bactrianus_OX1R|XP_010950488.1                                16.50%    passed     16.27%
+ 142  Camelus_bactrianus_OX2R|XP_074204046.1                                10.61%    passed     99.99%
+ 143  Camelus_dromedarius_OX1R|XP_010974396.1                               16.50%    passed     17.94%
+ 144  Camelus_dromedarius_OX2R|XP_064332164.1                               12.77%    passed    100.00%
+ 145  Camelus_ferus_OX1R|XP_032351660.1                                     16.50%    passed     16.27%
+ 146  Camelus_ferus_OX2R|XP_032319206.1                                     12.77%    passed    100.00%
+ 147  Candoia_aspera_OX2R|XP_063169880.1                                    12.97%    passed     98.04%
+ 148  Canis_aureus_OX1R|XP_077754889.1                                      16.50%    passed     28.55%
+ 149  Canis_aureus_OX2R|XP_077759716.1                                      12.77%    passed    100.00%
+ 150  Canis_lupus_baileyi_OX1R|XP_072683485.1                               16.50%    passed     28.55%
+ 151  Canis_lupus_baileyi_OX2R|XP_072688654.1                               12.77%    passed    100.00%
+ 152  Canis_lupus_dingo_OX1R|XP_025303842.1                                 16.50%    passed     28.55%
+ 153  Canis_lupus_dingo_OX2R|XP_025274860.1                                 12.77%    passed    100.00%
+ 154  Canis_lupus_familiaris_OX1R|XP_003638985.1                            16.50%    passed     33.86%
+ 155  Canis_lupus_familiaris_OX2R|NP_001002933.1                            12.77%    passed    100.00%
+ 156  Capra_hircus_OX1R|XP_005676782.1                                      16.50%    passed     28.21%
+ 157  Capra_hircus_OX2R|XP_005696247.1                                      12.77%    passed    100.00%
+ 158  Capricornis_sumatraensis_OX1R|XP_068825169.1                          16.50%    passed     27.39%
+ 159  Capricornis_sumatraensis_OX2R|XP_068817050.1                          12.77%    passed    100.00%
+ 160  Caprimulgus_europaeus_OX2R|XP_079043060.1                              1.57%    passed     98.93%
+ 161  Carassius_auratus_OX2R|XP_026080520.1                                 17.09%    passed     76.11%
+ 162  Carassius_carassius_OX2R|XP_059422806.1                               17.09%    passed     80.78%
+ 163  Carassius_gibelio_OX2R|XP_052427662.1                                 17.09%    passed     76.11%
+ 164  Carcharhinus_amblyrhynchos_OX2R|XP_080049299.1                        16.70%    passed     84.88%
+ 165  Carcharodon_carcharias_OX2R|XP_041043302.1                            14.34%    passed     61.74%
+ 166  Caretta_caretta_OX2R|XP_048701220.2                                    1.77%    passed     99.69%
+ 167  Carettochelys_insculpta_OX2R|XP_074844988.1                            1.57%    passed     99.94%
+ 168  Carlito_syrichta_OX1R|XP_008064962.1                                  16.50%    passed     38.52%
+ 169  Carlito_syrichta_OX2R|XP_008064527.1                                  12.77%    passed    100.00%
+ 170  Castor_canadensis_OX1R|XP_020018662.1                                 16.50%    passed     57.50%
+ 171  Castor_canadensis_OX2R|XP_020008836.1                                 12.77%    passed    100.00%
+ 172  Catharus_ustulatus_OX2R|XP_032911780.1                                 1.96%    passed     99.18%
+ 173  Cavia_porcellus_OX1R|XP_003471272.1                                   16.50%    passed     53.60%
+ 174  Cavia_porcellus_OX2R|XP_063109890.1                                   14.15%    passed     43.10%
+ 175  Cebidichthys_violaceus_OX2R|XP_068573868.1                            18.47%    passed     99.43%
+ 176  Cebus_imitator_OX1R|XP_037594176.1                                    17.29%    passed     25.08%
+ 177  Cebus_imitator_OX2R|XP_017398408.1                                    12.77%    passed    100.00%
+ 178  Centroberyx_affinis_OX2R|XP_071399903.1                               17.09%    passed     95.19%
+ 179  Centroberyx_gerrardi_OX2R|XP_071769849.1                              17.09%    passed     94.42%
+ 180  Centrocercus_urophasianus_OX2R|XP_042682324.1                          1.57%    passed     99.33%
+ 181  Centropristis_striata_OX2R|XP_059214820.1                             17.49%    passed     99.38%
+ 182  Ceratotherium_simum_simum_OX1R|XP_004425928.2                         18.27%    passed     49.16%
+ 183  Ceratotherium_simum_simum_OX2R|XP_087294013.1                         12.77%    passed    100.00%
+ 184  Cercocebus_atys_OX2R|XP_011924712.1                                   12.77%    passed    100.00%
+ 185  Cervus_canadensis_OX1R|XP_043301378.1                                 16.50%    passed     29.17%
+ 186  Cervus_canadensis_OX2R|XP_043306058.1                                 12.77%    passed    100.00%
+ 187  Cervus_elaphus_OX1R|XP_043765484.1                                    16.50%    passed     29.17%
+ 188  Cervus_elaphus_OX2R|XP_043764645.1                                    12.77%    passed    100.00%
+ 189  Cetorhinus_maximus_OX2R|XP_078398965.1                                16.11%    passed     74.48%
+ 190  Chaetodon_auriga_OX2R|XP_076599545.1                                  17.09%    passed     99.58%
+ 191  Chaetodon_trifascialis_OX2R|XP_070834247.1                            17.09%    passed     99.14%
+ 192  Chaetura_pelagica_OX2R|XP_009997498.1                                  1.57%    passed     97.31%
+ 193  Chamaea_fasciata_OX2R|XP_066036648.1                                   2.36%    passed     97.90%
+ 194  Channa_argus_OX2R|XP_067378456.1                                      18.07%    passed     95.47%
+ 195  Chanodichthys_erythropterus_OX2R|XP_067241556.1                       17.09%    passed     82.69%
+ 196  Chanos_chanos_OX2R|XP_030628743.1                                     17.09%    passed     92.64%
+ 197  Charadrius_vociferus_OX2R|XP_009878133.1                               1.57%    passed     99.43%
+ 198  Cheilinus_undulatus_OX2R|XP_041644938.1                               19.84%    passed     89.65%
+ 199  Chelmon_rostratus_OX2R|XP_041803967.1                                 17.09%    passed     99.52%
+ 200  Chelon_labrosus_OX2R|XP_084418492.1                                   17.49%    passed     87.61%
+ 201  Chelonia_mydas_OX2R|XP_007055128.1                                     1.77%    passed     99.50%
+ 202  Chelonoidis_abingdonii_OX2R|XP_032627010.1                             1.77%    passed     99.96%
+ 203  Chiloscyllium_plagiosum_OX2R|XP_043543398.1                           14.93%    passed     46.02%
+ 204  Chiloscyllium_punctatum_OX2R|XP_072405878.1                           14.93%    passed     29.72%
+ 205  Chinchilla_lanigera_OX1R|XP_005395086.1                               16.50%    passed     69.89%
+ 206  Chionomys_nivalis_OX1R|XP_057641054.1                                 18.27%    passed     54.55%
+ 207  Chionomys_nivalis_OX2R|XP_057624466.1                                 10.02%    passed    100.00%
+ 208  Chiroxiphia_lanceolata_OX2R|XP_032540390.1                             1.96%    passed     95.47%
+ 209  Chlamydotis_macqueenii_OX2R|XP_086601450.1                             1.57%    passed     97.46%
+ 210  Chlorocebus_sabaeus_OX1R|XP_007977843.1                               16.50%    passed     29.98%
+ 211  Chlorocebus_sabaeus_OX2R|XP_008011863.1                               12.77%    passed    100.00%
+ 212  Choloepus_didactylus_OX1R|XP_037673818.1                              16.50%    passed     56.41%
+ 213  Choloepus_didactylus_OX2R|XP_037699936.1                               9.82%    passed     99.99%
+ 214  Chroicocephalus_ridibundus_OX2R|XP_063187197.1                         1.57%    passed     99.57%
+ 215  Chrysemys_picta_bellii_OX2R|XP_008161982.2                             1.77%    passed     99.91%
+ 216  Chrysochloris_asiatica_OX1R|XP_006862241.1                            16.50%    passed     54.10%
+ 217  Chrysochloris_asiatica_OX2R|XP_006835790.1                            12.77%    passed     99.94%
+ 218  Ciconia_boyciana_OX2R|XP_072713917.1                                   1.57%    passed     99.93%
+ 219  Clangula_hyemalis_OX2R|XP_083801443.1                                  1.57%    passed     99.66%
+ 220  Clarias_gariepinus_OX2R|XP_053358659.1                                18.07%    passed     94.89%
+ 221  Clinocottus_analis_OX2R|XP_068424674.1                                18.47%    passed     93.34%
+ 222  Clupea_harengus_OX2R|XP_012695802.1                                   18.47%    passed     83.97%
+ 223  Cnephaeus_nilssonii_OX1R|XP_079632497.1                               16.50%    passed     28.64%
+ 224  Cnephaeus_nilssonii_OX2R|XP_079637602.1                               12.77%    passed    100.00%
+ 225  Colius_striatus_OX2R|XP_061846464.1                                    2.36%    passed     99.58%
+ 226  Colobus_angolensis_palliatus_OX1R|XP_011810847.1                      16.50%    passed     30.94%
+ 227  Colobus_angolensis_palliatus_OX2R|XP_011815586.1                      12.77%    passed    100.00%
+ 228  Coloeus_monedula_OX2R|XP_082133208.1                                   1.57%    passed     99.70%
+ 229  Cololabis_saira_OX2R|XP_061601499.1                                   17.49%    passed     94.33%
+ 230  Colossoma_macropomum_OX2R|XP_036429284.1                              17.68%    passed     99.90%
+ 231  Columba_livia_OX2R|XP_005506826.1                                      1.57%    passed     99.89%
+ 232  Condylura_cristata_OX1R|XP_004678783.1                                16.50%    passed     10.41%
+ 233  Condylura_cristata_OX2R|XP_004673640.1                                 9.82%    passed     99.91%
+ 234  Conger_conger_OX2R|XP_061084644.1                                     17.09%    passed     99.99%
+ 235  Copadichromis_virginalis_OX2R|XP_085334041.1                          17.09%    passed     94.09%
+ 236  Corapipo_altera_OX2R|XP_027500932.1                                    1.96%    passed     95.47%
+ 237  Corvus_brachyrhynchos_OX2R|XP_008635856.1                              1.57%    passed     99.67%
+ 238  Corvus_cornix_cornix_OX2R|XP_039426009.1                               1.57%    passed     99.67%
+ 239  Corvus_hawaiiensis_OX2R|XP_048155395.1                                 2.36%    passed     99.72%
+ 240  Corvus_kubaryi_OX2R|XP_041873095.1                                     2.36%    passed     99.60%
+ 241  Corvus_moneduloides_OX2R|XP_031960551.1                                2.36%    passed     99.60%
+ 242  Corythoichthys_intestinalis_OX2R|XP_057703422.1                       17.49%    passed     99.30%
+ 243  Cottoperca_gobio_OX2R|XP_029306148.1                                  18.47%    passed     98.93%
+ 244  Coturnix_japonica_OX2R|XP_015714651.1                                  1.57%    passed     99.19%
+ 245  Cricetulus_griseus_OX1R|XP_003498437.1                                18.27%    passed     39.74%
+ 246  Cricetulus_griseus_OX2R|XP_003495056.2                                10.02%    passed    100.00%
+ 247  Crinia_signifera_OX2R|XP_083033449.1                                  13.95%    passed     78.83%
+ 248  Crocodylus_porosus_OX2R|XP_019393092.1                                12.57%    passed     99.97%
+ 249  Crocodylus_siamensis_OX2R|XP_089887515.1                               7.27%    passed     99.09%
+ 250  Crocuta_crocuta_OX1R|XP_077619630.1                                   16.50%    passed     23.65%
+ 251  Crocuta_crocuta_OX2R|XP_077625220.1                                    9.82%    passed     99.98%
+ 252  Ctenopharyngodon_idella_OX2R|XP_051772851.1                           17.09%    passed     80.81%
+ 253  Cuculus_canorus_OX2R|XP_009566071.1                                    1.57%    passed     99.77%
+ 254  Cyanistes_caeruleus_OX2R|XP_086732235.1                                1.57%    passed     99.87%
+ 255  Cyclopterus_lumpus_OX2R|XP_034408324.1                                18.47%    passed     96.23%
+ 256  Cygnus_atratus_OX2R|XP_035398952.1                                     1.57%    passed     99.85%
+ 257  Cygnus_columbianus_OX2R|XP_082659822.1                                 1.57%    passed     99.60%
+ 258  Cygnus_olor_OX2R|XP_040409410.1                                        1.57%    passed     99.76%
+ 259  Cynocephalus_volans_OX1R|XP_062962805.1                               16.50%    passed     57.51%
+ 260  Cynocephalus_volans_OX2R|XP_062954077.1                               10.61%    passed    100.00%
+ 261  Cynoglossus_semilaevis_OX2R|XP_008320321.1                            17.09%    passed     97.16%
+ 262  Cyprinodon_tularosa_OX2R|XP_038152237.1                               17.29%    passed     89.63%
+ 263  Cyprinodon_variegatus_OX2R|XP_015229983.1                             17.29%    passed     87.53%
+ 264  Cyrtonyx_montezumae_OX2R|XP_065587216.1                                1.57%    passed     99.81%
+ 265  Dama_dama_OX1R|XP_061004414.1                                         16.50%    passed     24.77%
+ 266  Dama_dama_OX2R|XP_061002033.1                                         12.57%    passed    100.00%
+ 267  Danio_aesculapii_OX2R|XP_056327367.1                                  16.90%    passed     97.84%
+ 268  Danio_rerio_OX2R|NP_001073337.1                                       16.90%    passed     95.47%
+ 269  Dasypus_novemcinctus_OX1R|XP_012385583.1                              16.50%    passed     20.61%
+ 270  Dasypus_novemcinctus_OX2R|XP_058163645.1                               9.82%    passed    100.00%
+ 271  Delphinapterus_leucas_OX1R|XP_022430761.1                             16.50%    passed     11.75%
+ 272  Delphinapterus_leucas_OX2R|XP_022437148.1                             12.77%    passed    100.00%
+ 273  Delphinus_delphis_OX1R|XP_059859344.1                                 16.50%    passed     23.25%
+ 274  Delphinus_delphis_OX2R|XP_059877333.1                                 10.61%    passed    100.00%
+ 275  Dendrobates_tinctorius_OX2R|XP_073445547.1                            13.36%    passed     49.88%
+ 276  Dendropsophus_ebraccatus_OX2R|XP_069829521.1                          13.36%    passed     70.76%
+ 277  Denticeps_clupeoides_OX2R|XP_028843905.1                              18.66%    passed     99.52%
+ 278  Dermochelys_coriacea_OX2R|XP_038252338.1                              12.97%    passed     99.95%
+ 279  Desmodus_rotundus_OX1R|XP_024410264.2                                 16.50%    passed     42.85%
+ 280  Desmodus_rotundus_OX2R|XP_024413708.1                                 12.77%    passed    100.00%
+ 281  Dicentrarchus_labrax_OX2R|XP_051273148.1                              17.29%    passed     99.57%
+ 282  Diceros_bicornis_minor_OX1R|XP_058409485.1                            18.27%    passed     42.22%
+ 283  Diceros_bicornis_minor_OX2R|XP_058410114.1                            12.77%    passed    100.00%
+ 284  Diplotaxodon_limnothrissa_OX2R|XP_085225486.1                         17.09%    passed     94.09%
+ 285  Dipodomys_merriami_OX1R|XP_069865081.1                                16.50%    passed     60.89%
+ 286  Dipodomys_merriami_OX2R|XP_069873364.1                                12.77%    passed     89.89%
+ 287  Dipodomys_ordii_OX1R|XP_012876012.1                                   16.50%    passed     52.69%
+ 288  Dipodomys_ordii_OX2R|XP_012874514.1                                   12.77%    passed     83.36%
+ 289  Dipodomys_spectabilis_OX1R|XP_042537446.1                             16.50%    passed     52.69%
+ 290  Dipodomys_spectabilis_OX2R|XP_042527807.1                             12.97%    passed     92.38%
+ 291  Doryrhamphus_excisus_OX2R|XP_057914027.2                              17.49%    passed     90.82%
+ 292  Dromaius_novaehollandiae_OX2R|XP_064364655.1                           1.57%    passed     99.58%
+ 293  Dromiciops_gliroides_OX2R|XP_043860785.1                               9.82%    passed     99.96%
+ 294  Dryobates_pubescens_OX2R|XP_009909952.1                                1.57%    passed     99.74%
+ 295  Dunckerocampus_dactyliophorus_OX2R|XP_054655269.1                     17.49%    passed     93.29%
+ 296  Echiichthys_vipera_OX2R|XP_083779466.1                                17.88%    passed     99.97%
+ 297  Echinops_telfairi_OX1R|XP_004705080.1                                 16.50%    passed     19.37%
+ 298  Echinops_telfairi_OX2R|XP_004696403.1                                 12.77%    passed    100.00%
+ 299  Egretta_garzetta_OX2R|XP_009637077.1                                   1.57%    passed     99.73%
+ 300  Eleginops_maclovinus_OX2R|XP_063730495.1                              18.07%    passed     98.14%
+ 301  Elephantulus_edwardii_OX1R|XP_006895009.1                             16.90%    passed     52.92%
+ 302  Elephantulus_edwardii_OX2R|XP_006893199.1                             12.77%    passed     99.98%
+ 303  Elephas_maximus_indicus_OX1R|XP_049731875.1                           16.50%    passed     57.70%
+ 304  Elephas_maximus_indicus_OX2R|XP_049750550.1                           12.77%    passed    100.00%
+ 305  Eleutherodactylus_coqui_OX2R|XP_066465258.1                           13.36%    passed     76.11%
+ 306  Elgaria_multicarinata_webbii_OX2R|XP_062981123.1                      12.97%    passed     99.98%
+ 307  Embiotoca_jacksoni_OX2R|XP_069000924.1                                17.68%    passed     91.42%
+ 308  Empidonax_traillii_OX2R|XP_027754129.1                                 1.96%    passed     95.83%
+ 309  Emydura_macquarii_macquarii_OX2R|XP_067421634.1                        1.57%    passed     99.36%
+ 310  Emys_orbicularis_OX2R|XP_065258143.1                                   1.77%    passed     99.69%
+ 311  Engraulis_encrasicolus_OX2R|XP_063047371.1                            17.68%    passed     92.69%
+ 312  Engystomops_pustulosus_OX2R|XP_071998365.1                            13.95%    passed     82.01%
+ 313  Enoplosus_armatus_OX2R|XP_070772542.1                                 17.09%    passed     99.80%
+ 314  Entelurus_aequoreus_OX2R|XP_061913633.1                               17.88%    passed     84.69%
+ 315  Epinephelus_fuscoguttatus_OX2R|XP_049456542.1                         17.09%    passed     99.30%
+ 316  Epinephelus_lanceolatus_OX2R|XP_078017044.1                           17.88%    passed     99.40%
+ 317  Epinephelus_moara_OX2R|XP_049927387.1                                 17.09%    passed     99.50%
+ 318  Eptesicus_fuscus_OX1R|XP_008155250.2                                  16.50%    passed     28.98%
+ 319  Eptesicus_fuscus_OX2R|XP_008149780.1                                  12.77%    passed    100.00%
+ 320  Equus_asinus_OX1R|XP_044626169.2                                      16.50%    passed     18.07%
+ 321  Equus_asinus_OX2R|XP_014707254.1                                      12.77%    passed    100.00%
+ 322  Equus_caballus_OX1R|XP_070105987.1                                    16.50%    passed     19.78%
+ 323  Equus_caballus_OX2R|XP_070101806.1                                    12.77%    passed    100.00%
+ 324  Equus_przewalskii_OX1R|XP_070452090.1                                 16.50%    passed     19.50%
+ 325  Equus_przewalskii_OX2R|XP_070442403.1                                 12.77%    passed    100.00%
+ 326  Equus_quagga_OX1R|XP_046517905.1                                      16.50%    passed     20.79%
+ 327  Equus_quagga_OX2R|XP_046497449.1                                       9.82%    passed     99.97%
+ 328  Eretmochelys_imbricata_OX2R|XP_077667713.1                             1.77%    passed     99.64%
+ 329  Erinaceus_europaeus_OX1R|XP_007534231.2                               16.50%    passed     37.84%
+ 330  Erinaceus_europaeus_OX2R|XP_007516558.1                               12.77%    passed     99.97%
+ 331  Erithacus_rubecula_OX2R|XP_079182719.1                                 1.57%    passed     99.61%
+ 332  Erpetoichthys_calabaricus_OX2R|XP_028676215.2                         14.15%    passed     99.74%
+ 333  Erythrolamprus_reginae_OX2R|XP_070594992.1                            12.97%    passed     99.99%
+ 334  Eschrichtius_robustus_OX1R|XP_068393939.1                             16.50%    passed     17.05%
+ 335  Eschrichtius_robustus_OX2R|XP_068414320.1                             10.61%    passed    100.00%
+ 336  Esox_lucius_OX2R|XP_010887271.1                                       18.07%    passed     99.57%
+ 337  Etheostoma_cragini_OX2R|XP_034753878.1                                18.27%    passed     99.38%
+ 338  Etheostoma_spectabile_OX2R|XP_032397615.1                             18.27%    passed     99.95%
+ 339  Eubalaena_glacialis_OX1R|XP_061042861.1                               16.50%    passed     23.99%
+ 340  Eubalaena_glacialis_OX2R|XP_061051161.1                               10.61%    passed    100.00%
+ 341  Eublepharis_macularius_OX2R|XP_054848855.1                            12.77%    passed    100.00%
+ 342  Eucyclogobius_newberryi_OX2R|XP_072293054.1                           17.88%    passed     66.80%
+ 343  Eulemur_rufifrons_OX1R|XP_069333687.1                                 17.09%    passed     21.30%
+ 344  Eulemur_rufifrons_OX2R|XP_069344531.1                                 12.77%    passed     99.99%
+ 345  Euleptes_europaea_OX2R|XP_056712673.1                                 12.77%    passed    100.00%
+ 346  Eumetopias_jubatus_OX1R|XP_027969787.1                                16.50%    passed     30.55%
+ 347  Eumetopias_jubatus_OX2R|XP_027953609.1                                 9.82%    passed     99.99%
+ 348  Eutrigla_gurnardus_OX2R|XP_083877144.1                                17.88%    passed     98.98%
+ 349  Excalfactoria_chinensis_OX2R|XP_072189014.1                            1.57%    passed     99.32%
+ 350  Falco_biarmicus_OX2R|XP_056200182.1                                    1.57%    passed     98.98%
+ 351  Falco_cherrug_OX2R|XP_027664956.2                                      1.57%    passed     98.98%
+ 352  Falco_naumanni_OX2R|XP_040454889.1                                     1.57%    passed     99.18%
+ 353  Falco_peregrinus_OX2R|XP_027643651.2                                   1.57%    passed     98.98%
+ 354  Falco_punctatus_OX2R|XP_080245288.1                                    1.57%    passed     99.11%
+ 355  Falco_rusticolus_OX2R|XP_037248488.1                                   1.57%    passed     98.98%
+ 356  Felis_catus_OX1R|XP_003989848.1                                       16.50%    passed     30.61%
+ 357  Felis_catus_OX2R|XP_003986299.2                                       12.77%    passed     99.99%
+ 358  Festucalex_cinctus_OX2R|XP_077352474.1                                17.49%    passed     88.65%
+ 359  Ficedula_albicollis_OX2R|XP_005044221.1                                1.77%    passed     99.67%
+ 360  Filicampus_tigris_OX2R|XP_085901195.1                                 17.49%    passed     95.71%
+ 361  Fistularia_commersonii_OX2R|XP_086017833.1                            17.09%    passed     98.20%
+ 362  Fringilla_coelebs_OX2R|XP_084058511.1                                  1.57%    passed     99.70%
+ 363  Fukomys_damarensis_OX1R|XP_010619904.1                                16.50%    passed     66.60%
+ 364  Fukomys_damarensis_OX2R|XP_010627238.1                                12.57%    passed    100.00%
+ 365  Fundulus_heteroclitus_OX2R|XP_035982755.1                             17.09%    passed     87.35%
+ 366  Furipterus_horrens_OX1R|XP_090127653.1                                16.50%    passed     56.22%
+ 367  Furipterus_horrens_OX2R|XP_090136611.1                                12.77%    passed    100.00%
+ 368  Gadus_macrocephalus_OX2R|XP_059929080.1                               13.56%    passed     87.72%
+ 369  Gadus_morhua_OX2R|XP_030234101.1                                      13.56%    passed     86.67%
+ 370  Galeopterus_variegatus_OX1R|XP_008579668.1                            16.50%    passed     56.61%
+ 371  Galeopterus_variegatus_OX2R|XP_008579165.1                             9.82%    passed    100.00%
+ 372  Gallinula_chloropus_OX2R|XP_084118446.1                                1.57%    passed     99.87%
+ 373  Gallus_gallus_OX2R|NP_001019755.1                                      1.57%    passed     99.27%
+ 374  Gambusia_affinis_OX2R|XP_043992057.1                                  18.27%    passed     68.05%
+ 375  Gasterosteus_aculeatus_OX2R|XP_040033781.1                            18.47%    passed     97.05%
+ 376  Gavia_stellata_OX2R|XP_059691711.1                                     1.57%    passed     99.83%
+ 377  Gavialis_gangeticus_OX2R|XP_019376104.1                               12.57%    passed     99.96%
+ 378  Genypterus_blacodes_OX2R|XP_076022315.1                               17.29%    passed     98.31%
+ 379  Geospiza_fortis_OX2R|XP_005427971.1                                    1.57%    passed     99.86%
+ 380  Geotrypetes_seraphini_OX2R|XP_033794367.1                             13.36%    passed     99.75%
+ 381  Giraffa_tippelskirchi_OX1R|XP_081442131.1                             16.50%    passed     20.23%
+ 382  Giraffa_tippelskirchi_OX2R|XP_081373607.1                             12.77%    passed    100.00%
+ 383  Girardinichthys_multiradiatus_OX2R|XP_047206976.1                     17.49%    passed     81.14%
+ 384  Globicephala_melas_OX1R|XP_060164714.1                                16.50%    passed     25.76%
+ 385  Globicephala_melas_OX2R|XP_030696842.1                                10.61%    passed    100.00%
+ 386  Gobio_gobio_OX2R|XP_079698330.1                                       17.88%    passed     95.34%
+ 387  Gobius_niger_OX2R|XP_079415620.1                                      18.27%    passed     93.25%
+ 388  Gopherus_evgoodei_OX2R|XP_030411488.1                                  1.77%    passed     99.92%
+ 389  Gopherus_flavomarginatus_OX2R|XP_050806771.1                           1.77%    passed     99.74%
+ 390  Gorilla_gorilla_gorilla_OX1R|XP_004025393.1                           16.50%    passed     29.55%
+ 391  Gorilla_gorilla_gorilla_OX2R|XP_004044274.1                           12.77%    passed    100.00%
+ 392  Gouania_willdenowi_OX2R|XP_028324990.1                                17.09%    passed     90.09%
+ 393  Gracilinanus_agilis_OX2R|XP_044529468.1                               12.77%    passed     99.99%
+ 394  Grammomys_surdaster_OX1R|XP_028615766.1                               18.27%    passed     50.68%
+ 395  Grammomys_surdaster_OX2R|XP_028629446.1                               10.02%    passed    100.00%
+ 396  Grampus_griseus_OX1R|XP_082529993.1                                   16.50%    passed     20.23%
+ 397  Grampus_griseus_OX2R|XP_082519624.1                                   21.61%    passed     99.88%
+ 398  Grus_americana_OX2R|XP_054675043.1                                     1.57%    passed     99.89%
+ 399  Grus_grus_OX2R|XP_081268857.1                                          1.57%    passed     99.89%
+ 400  Gymnodraco_acuticeps_OX2R|XP_034057830.1                              18.07%    passed     96.67%
+ 401  Gymnogyps_californianus_OX2R|XP_050750180.1                            1.57%    passed     99.72%
+ 402  Haemorhous_mexicanus_OX2R|XP_059699382.1                               2.36%    passed     99.57%
+ 403  Haliaeetus_albicilla_OX2R|XP_069662077.1                               1.57%    passed     99.90%
+ 404  Haliaeetus_leucocephalus_OX2R|XP_010564671.1                          18.47%    passed     99.84%
+ 405  Halichoeres_trimaculatus_OX2R|XP_074532619.1                          20.04%    passed     96.40%
+ 406  Halichoerus_grypus_OX1R|XP_035954492.1                                16.50%    passed     31.95%
+ 407  Halichoerus_grypus_OX2R|XP_077911345.1                                12.77%    passed    100.00%
+ 408  Haplochromis_burtoni_OX2R|XP_005915584.1                              17.09%    passed     94.09%
+ 409  Harpia_harpyja_OX2R|XP_052665204.1                                     1.57%    passed     99.91%
+ 410  Heliangelus_exortis_OX2R|XP_071597804.1                                1.57%    passed     99.53%
+ 411  Heloderma_suspectum_OX2R|XP_084687108.1                               12.77%    passed     99.98%
+ 412  Hemibagrus_wyckioides_OX2R|XP_058242001.1                             18.07%    passed     98.11%
+ 413  Hemicordylus_capensis_OX2R|XP_053142410.1                             12.77%    passed    100.00%
+ 414  Hemiscyllium_ocellatum_OX2R|XP_060710991.1                            14.93%    passed     56.33%
+ 415  Hemitrygon_akajei_OX2R|XP_072911545.1                                 26.72%    passed     73.07%
+ 416  Heptranchias_perlo_OX2R|XP_067840048.1                                14.93%    passed     95.72%
+ 417  Herpailurus_yagouaroundi_OX1R|XP_040323464.1                          16.50%    passed     24.70%
+ 418  Herpailurus_yagouaroundi_OX2R|XP_040329724.1                          12.77%    passed     99.99%
+ 419  Heterocephalus_glaber_OX1R|XP_004850877.1                             16.50%    passed     68.75%
+ 420  Heterocephalus_glaber_OX2R|XP_004868886.1                             12.57%    passed    100.00%
+ 421  Heterodontus_francisci_OX2R|XP_067884546.1                            15.13%    passed     46.57%
+ 422  Heteronotia_binoei_OX2R|XP_060114290.1                                12.77%    passed     99.78%
+ 423  Hippichthys_cyanospilos_OX2R|XP_088277703.1                           17.49%    passed     96.47%
+ 424  Hippocampus_bargibanti_OX2R|XP_088868112.1                            17.49%    passed     96.66%
+ 425  Hippocampus_guttulatus_OX2R|XP_085978794.1                            17.49%    passed     86.24%
+ 426  Hippocampus_zosterae_OX2R|XP_051936504.1                              17.49%    passed     90.52%
+ 427  Hippoglossus_stenolepis_OX2R|XP_035027965.1                           17.09%    passed     97.69%
+ 428  Hippopotamus_amphibius_kiboko_OX1R|XP_057559566.1                     16.70%    passed     18.82%
+ 429  Hippopotamus_amphibius_kiboko_OX2R|XP_057555534.1                     12.77%    passed    100.00%
+ 430  Hipposideros_armiger_OX1R|XP_019515497.1                              16.50%    passed     24.52%
+ 431  Hipposideros_armiger_OX2R|XP_019484937.1                               9.82%    passed    100.00%
+ 432  Hirundo_rustica_OX2R|XP_039915618.1                                    1.57%    passed     99.25%
+ 433  Homo_sapiens_OX1R|NP_001516.2                                         16.50%    passed     33.83%
+ 434  Homo_sapiens_OX2R|NP_001371201.1                                      12.77%    passed    100.00%
+ 435  Hoplias_malabaricus_OX2R|XP_066534366.1                               17.29%    passed     99.57%
+ 436  Hyaena_hyaena_OX1R|XP_039089372.1                                     16.50%    passed     20.44%
+ 437  Hyaena_hyaena_OX2R|XP_039100252.1                                      9.82%    passed    100.00%
+ 438  Hyla_sarda_OX2R|XP_056421724.1                                        13.36%    passed     84.60%
+ 439  Hylobates_moloch_OX1R|XP_032015925.1                                  16.50%    passed     33.89%
+ 440  Hylobates_moloch_OX2R|XP_031996752.1                                  12.77%    passed    100.00%
+ 441  Hypanus_sabinus_OX2R|XP_059839439.1                                   15.32%    passed     61.26%
+ 442  Hyperolius_riggenbachi_OX2R|XP_068135465.1                            13.36%    passed     81.53%
+ 443  Hyperoodon_ampullatus_OX1R|XP_079583027.1                             16.50%    passed     25.82%
+ 444  Hyperoodon_ampullatus_OX2R|XP_079569663.1                             10.61%    passed    100.00%
+ 445  Hypomesus_nipponensis_OX2R|XP_084565868.1                             17.09%    passed     99.89%
+ 446  Hypomesus_transpacificus_OX2R|XP_046885854.1                          17.09%    passed     99.86%
+ 447  Ictalurus_furcatus_OX2R|XP_053476534.1                                18.07%    passed     91.64%
+ 448  Ictalurus_punctatus_OX2R|XP_017318692.2                               18.07%    passed     91.64%
+ 449  Ictidomys_tridecemlineatus_OX2R|XP_005318602.1                         9.82%    passed    100.00%
+ 450  Idiotropiscis_lumnitzeri_OX2R|XP_088161788.1                          17.68%    passed     97.11%
+ 451  Indicator_indicator_OX2R|XP_054239696.1                                1.57%    passed     99.33%
+ 452  Jaculus_jaculus_OX1R|XP_045004575.1                                   16.50%    passed     38.63%
+ 453  Jaculus_jaculus_OX2R|XP_004668245.2                                   10.22%    passed    100.00%
+ 454  Kogia_breviceps_OX1R|XP_058893588.1                                   17.68%    passed     15.52%
+ 455  Kogia_breviceps_OX2R|XP_058932496.1                                   12.77%    passed    100.00%
+ 456  Kryptolebias_marmoratus_OX2R|XP_017268387.1                           17.09%    passed     96.77%
+ 457  Labeo_rohita_OX2R|XP_050981284.1                                      17.09%    passed     93.33%
+ 458  Labrus_bergylta_OX2R|XP_020511212.1                                   19.84%    passed     89.36%
+ 459  Labrus_mixtus_OX2R|XP_060895607.1                                     19.84%    passed     88.78%
+ 460  Lagenorhynchus_albirostris_OX1R|XP_059998707.1                        16.50%    passed     22.95%
+ 461  Lagenorhynchus_albirostris_OX2R|XP_060020100.1                        10.61%    passed    100.00%
+ 462  Lagopus_leucura_OX2R|XP_042718200.1                                    1.57%    passed     99.61%
+ 463  Lagopus_muta_OX2R|XP_048792158.1                                       1.57%    passed     99.51%
+ 464  Larimichthys_crocea_OX2R|XP_010755026.1                               17.09%    passed     92.24%
+ 465  Larus_argentatus_OX2R|XP_081962205.1                                   1.57%    passed     99.62%
+ 466  Larus_michahellis_OX2R|XP_074434450.1                                  1.57%    passed     99.62%
+ 467  Lates_calcarifer_OX2R|XP_018545421.1                                  17.09%    passed     96.75%
+ 468  Lathamus_discolor_OX2R|XP_065535237.1                                  1.57%    passed     99.38%
+ 469  Latimeria_chalumnae_OX2R|XP_006007993.3                               13.36%    passed     98.65%
+ 470  Lemur_catta_OX1R|XP_045404389.1                                       17.09%    passed     26.34%
+ 471  Lemur_catta_OX2R|XP_045398180.1                                       12.77%    passed    100.00%
+ 472  Leopardus_geoffroyi_OX1R|XP_045332419.1                               16.50%    passed     24.70%
+ 473  Leopardus_geoffroyi_OX2R|XP_045354531.1                               12.77%    passed     99.99%
+ 474  Lepidochelys_kempii_OX2R|XP_073191220.2                                1.77%    passed     99.10%
+ 475  Lepidochelys_olivacea_OX2R|XP_084479729.1                              1.77%    passed     99.10%
+ 476  Lepidothrix_coronata_OX2R|XP_017669986.1                               1.96%    passed     95.93%
+ 477  Lepisosteus_oculatus_OX2R|XP_006638920.2                              13.56%    passed     98.40%
+ 478  Leptodactylus_fuscus_OX2R|XP_075124490.1                              13.56%    passed     55.03%
+ 479  Leptonotus_elevatus_OX2R|XP_085949472.1                               17.49%    passed     96.53%
+ 480  Leptonychotes_weddellii_OX1R|XP_081672969.1                           19.06%    passed     51.86%
+ 481  Leptonychotes_weddellii_OX2R|XP_030893756.2                            9.63%    passed     99.99%
+ 482  Leptosomus_discolor_OX2R|XP_086317648.1                                1.57%    passed     99.28%
+ 483  Lepus_europaeus_OX1R|XP_062049199.1                                   18.27%    passed     29.11%
+ 484  Lepus_europaeus_OX2R|XP_062043539.1                                    9.82%    passed     99.98%
+ 485  Leuciscus_leuciscus_OX2R|XP_082010030.1                               17.09%    passed     90.81%
+ 486  Leucopleurus_acutus_OX1R|XP_082690956.1                               16.50%    passed     22.19%
+ 487  Leucopleurus_acutus_OX2R|XP_082704525.1                               20.43%    passed     99.53%
+ 488  Leucoraja_erinaceus_OX2R|XP_055491198.1                               15.13%    passed     99.43%
+ 489  Leuresthes_tenuis_OX2R|XP_072246489.1                                 17.09%    passed     97.00%
+ 490  Lichenostomus_cassidix_OX2R|XP_084913540.1                             1.57%    passed     99.83%
+ 491  Limanda_limanda_OX2R|XP_060942728.1                                   17.09%    passed     99.36%
+ 492  Lipophrys_pholis_OX2R|XP_080337130.1                                  17.09%    passed     98.44%
+ 493  Lipotes_vexillifer_OX1R|XP_007468714.1                                16.50%    passed     14.48%
+ 494  Lipotes_vexillifer_OX2R|XP_007471262.1                                24.17%    passed     99.76%
+ 495  Lissotriton_helveticus_OX1R|XP_078538218.1                            17.68%    passed     99.67%
+ 496  Lissotriton_helveticus_OX2R|XP_078502925.1                            13.16%    passed     97.62%
+ 497  Lissotriton_vulgaris_OX1R|XP_086810242.1                              17.68%    passed     99.43%
+ 498  Lissotriton_vulgaris_OX2R|XP_086781339.1                              29.47%    passed     95.35%
+ 499  Lithobates_pipiens_OX2R|XP_077346439.1                                13.95%    passed     68.61%
+ 500  Lonchura_striata_OX2R|XP_021406815.1                                   1.57%    passed     99.54%
+ 501  Lontra_canadensis_OX1R|XP_032719908.1                                 16.31%    passed     10.00%
+ 502  Lontra_canadensis_OX2R|XP_032720396.1                                 12.77%    passed    100.00%
+ 503  Loxodonta_africana_OX1R|XP_003415502.1                                16.50%    passed     55.85%
+ 504  Loxodonta_africana_OX2R|XP_010585302.1                                10.61%    passed     99.99%
+ 505  Lutjanus_erythropterus_OX2R|XP_084592206.1                            17.09%    passed     85.77%
+ 506  Lutra_lutra_OX1R|XP_047583190.1                                       16.31%    passed     13.15%
+ 507  Lutra_lutra_OX2R|XP_047589728.1                                       12.77%    passed    100.00%
+ 508  Lynx_canadensis_OX1R|XP_030181930.1                                   16.50%    passed     24.70%
+ 509  Lynx_canadensis_OX2R|XP_030170426.1                                    9.82%    passed    100.00%
+ 510  Lynx_rufus_OX1R|XP_046940963.1                                        16.50%    passed     24.70%
+ 511  Lynx_rufus_OX2R|XP_046959163.1                                         9.82%    passed    100.00%
+ 512  Macaca_fascicularis_OX1R|XP_045231965.1                               16.50%    passed     29.64%
+ 513  Macaca_fascicularis_OX2R|XP_015304778.1                               12.77%    passed    100.00%
+ 514  Macaca_mulatta_OX1R|XP_077821228.1                                    16.50%    passed     29.64%
+ 515  Macaca_nemestrina_OX1R|XP_011761479.2                                 16.50%    passed     26.63%
+ 516  Macaca_nemestrina_OX2R|XP_024647929.1                                 12.77%    passed    100.00%
+ 517  Macaca_thibetana_thibetana_OX1R|XP_050652784.1                        16.50%    passed     31.56%
+ 518  Macaca_thibetana_thibetana_OX2R|XP_050644805.1                        21.22%    passed     99.92%
+ 519  Macrotis_lagotis_OX2R|XP_074046284.1                                   9.82%    passed     99.99%
+ 520  Malaclemys_terrapin_pileata_OX2R|XP_053879770.1                        1.77%    passed     99.88%
+ 521  Malurus_melanocephalus_OX2R|XP_057228173.1                             2.55%    passed     99.88%
+ 522  Manacus_candei_OX2R|XP_051633829.1                                     1.96%    passed     95.47%
+ 523  Manacus_vitellinus_OX2R|XP_008919527.2                                 1.96%    passed     95.47%
+ 524  Mandrillus_leucophaeus_OX1R|XP_011829407.1                            16.50%    passed     30.62%
+ 525  Mandrillus_leucophaeus_OX2R|XP_011836673.1                            12.77%    passed    100.00%
+ 526  Manis_javanica_OX1R|XP_017515810.1                                    17.29%    passed     41.67%
+ 527  Manis_javanica_OX2R|XP_036876712.1                                    12.77%    passed    100.00%
+ 528  Manis_pentadactyla_OX1R|XP_036741071.1                                17.29%    passed     46.22%
+ 529  Manis_pentadactyla_OX2R|XP_036772223.1                                12.77%    passed    100.00%
+ 530  Marmota_flaviventris_OX1R|XP_027793351.1                              16.50%    passed     29.68%
+ 531  Marmota_flaviventris_OX2R|XP_027794068.1                               9.82%    passed    100.00%
+ 532  Marmota_marmota_marmota_OX1R|XP_015340350.1                           16.50%    passed     36.02%
+ 533  Marmota_marmota_marmota_OX2R|XP_015343433.1                            9.82%    passed    100.00%
+ 534  Marmota_monax_OX1R|XP_046325308.1                                     16.50%    passed     29.68%
+ 535  Marmota_monax_OX2R|XP_046282664.1                                     12.77%    passed    100.00%
+ 536  Martes_martes_OX1R|XP_080657934.1                                     16.31%    passed     13.10%
+ 537  Martes_martes_OX2R|XP_080663172.1                                      9.82%    passed    100.00%
+ 538  Mastacembelus_armatus_OX2R|XP_026164695.1                             17.68%    passed     98.78%
+ 539  Mastomys_coucha_OX1R|XP_031232769.1                                   18.27%    passed     59.32%
+ 540  Mastomys_coucha_OX2R|XP_031200667.1                                   10.02%    passed    100.00%
+ 541  Mauremys_mutica_OX2R|XP_044867363.1                                    1.77%    passed     99.86%
+ 542  Mauremys_reevesii_OX2R|XP_039387116.1                                  1.77%    passed     99.83%
+ 543  Maylandia_zebra_OX2R|XP_004556011.1                                   17.09%    passed     94.01%
+ 544  Mchenga_conophoros_OX2R|XP_085099365.1                                17.09%    passed     94.09%
+ 545  Megalops_cyprinoides_OX2R|XP_036403348.1                              16.90%    passed     97.70%
+ 546  Megascapheus_bottae_OX1R|XP_090189948.1                               16.50%    passed     47.67%
+ 547  Megascapheus_bottae_OX2R|XP_090212631.1                               13.56%    passed     46.48%
+ 548  Melanostigma_gelatinosum_OX2R|XP_079136631.1                          18.47%    passed     89.11%
+ 549  Melanotaenia_boesemani_OX2R|XP_041866506.1                            17.29%    passed     86.10%
+ 550  Meleagris_gallopavo_OX2R|XP_010706123.2                                1.57%    passed     99.36%
+ 551  Meles_meles_OX1R|XP_045875934.1                                       16.31%    passed     16.19%
+ 552  Meles_meles_OX2R|XP_045862177.1                                       12.77%    passed    100.00%
+ 553  Melopsittacus_undulatus_OX2R|XP_005153250.2                            1.57%    passed     98.18%
+ 554  Melospiza_georgiana_OX2R|XP_057877026.1                                2.36%    passed     99.60%
+ 555  Melospiza_melodia_melodia_OX2R|XP_063009477.1                          1.57%    passed     99.83%
+ 556  Melozone_crissalis_OX2R|XP_054136555.1                                 2.36%    passed     99.57%
+ 557  Meriones_unguiculatus_OX1R|XP_060235458.1                             18.27%    passed     38.36%
+ 558  Meriones_unguiculatus_OX2R|XP_060240725.1                             10.02%    passed    100.00%
+ 559  Mesocricetus_auratus_OX1R|XP_005079565.1                              18.27%    passed     49.72%
+ 560  Mesocricetus_auratus_OX2R|XP_040596182.1                              12.97%    passed    100.00%
+ 561  Mesoplodon_bidens_OX1R|XP_081080971.1                                 16.50%    passed     25.82%
+ 562  Mesoplodon_bidens_OX2R|XP_081103159.1                                 10.61%    passed     99.97%
+ 563  Mesoplodon_densirostris_OX1R|XP_059937611.1                           16.50%    passed     25.66%
+ 564  Mesoplodon_densirostris_OX2R|XP_059966269.1                           10.61%    passed    100.00%
+ 565  Mesoplodon_mirus_OX1R|XP_082470827.1                                  16.50%    passed     25.82%
+ 566  Mesoplodon_mirus_OX2R|XP_082493847.1                                  18.07%    passed     99.67%
+ 567  Microcebus_murinus_OX1R|XP_020145667.1                                16.70%    passed     31.90%
+ 568  Microcebus_murinus_OX2R|XP_075858859.1                                12.77%    passed    100.00%
+ 569  Microchirus_variegatus_OX2R|XP_083753851.1                            17.29%    passed     98.42%
+ 570  Micromesistius_poutassou_OX2R|XP_084326265.1                          17.29%    passed     98.84%
+ 571  Micromys_minutus_OX1R|XP_080777950.1                                  18.86%    passed     73.44%
+ 572  Micromys_minutus_OX2R|XP_080790555.1                                  10.02%    passed    100.00%
+ 573  Micropterus_salmoides_OX2R|XP_038593892.1                             17.09%    passed     96.11%
+ 574  Microtus_ochrogaster_OX1R|XP_005353218.1                              18.27%    passed     55.67%
+ 575  Microtus_ochrogaster_OX2R|XP_005347664.1                              10.02%    passed    100.00%
+ 576  Microtus_oregoni_OX1R|XP_041508732.1                                  18.27%    passed     55.67%
+ 577  Microtus_oregoni_OX2R|XP_041535650.1                                  10.02%    passed    100.00%
+ 578  Microtus_pennsylvanicus_OX1R|XP_075801451.1                           18.27%    passed     55.67%
+ 579  Microtus_pennsylvanicus_OX2R|XP_075821335.1                           10.02%    passed    100.00%
+ 580  Miniopterus_natalensis_OX1R|XP_016075187.1                            16.50%    passed     33.77%
+ 581  Miniopterus_natalensis_OX2R|XP_016053543.1                            13.16%    passed    100.00%
+ 582  Miniopterus_schreibersii_OX1R|XP_081000995.1                          16.50%    passed     33.77%
+ 583  Miniopterus_schreibersii_OX2R|XP_080996780.1                          13.16%    passed    100.00%
+ 584  Mirounga_angustirostris_OX1R|XP_045754183.1                           16.50%    passed     70.04%
+ 585  Mirounga_angustirostris_OX2R|XP_045721980.1                           12.77%    passed    100.00%
+ 586  Mirounga_leonina_OX1R|XP_034875133.1                                  16.50%    passed     70.04%
+ 587  Mirounga_leonina_OX2R|XP_034846434.1                                  12.77%    passed    100.00%
+ 588  Misgurnus_anguillicaudatus_OX2R|XP_055025961.2                        16.90%    passed     94.37%
+ 589  Mixophyes_fleayi_OX2R|XP_075056705.1                                  13.95%    passed     88.84%
+ 590  Mobula_hypostoma_OX2R|XP_062924713.1                                  15.32%    passed     63.23%
+ 591  Molossus_molossus_OX1R|XP_036112874.1                                 16.50%    passed     23.92%
+ 592  Molossus_molossus_OX2R|XP_036104837.1                                 12.77%    passed    100.00%
+ 593  Molothrus_ater_OX2R|XP_036235265.1                                     1.57%    passed     99.67%
+ 594  Monodelphis_domestica_OX2R|XP_056674410.1                              9.82%    passed     99.97%
+ 595  Monodon_monoceros_OX1R|XP_029086090.1                                 16.50%    passed     11.75%
+ 596  Monodon_monoceros_OX2R|XP_029099290.1                                 10.61%    passed    100.00%
+ 597  Monopterus_albus_OX2R|XP_020458795.1                                  17.49%    passed     97.04%
+ 598  Morone_saxatilis_OX2R|XP_035519675.1                                  17.09%    passed     99.42%
+ 599  Moschus_berezovskii_OX1R|XP_055253892.1                               16.50%    passed     39.04%
+ 600  Moschus_berezovskii_OX2R|XP_055262736.1                               12.77%    passed    100.00%
+ 601  Motacilla_alba_alba_OX2R|XP_037989889.1                                1.57%    passed     99.83%
+ 602  Mugil_cephalus_OX2R|XP_047459876.1                                    17.49%    passed     91.45%
+ 603  Muntiacus_reevesi_OX1R|XP_065786349.1                                 16.50%    passed     44.88%
+ 604  Muntiacus_reevesi_OX2R|XP_065769200.1                                 12.57%    passed    100.00%
+ 605  Mus_caroli_OX1R|XP_021016474.1                                        18.27%    passed     53.95%
+ 606  Mus_caroli_OX2R|XP_021028404.1                                        10.02%    passed    100.00%
+ 607  Mus_musculus_OX1R|NP_001156499.1                                      18.27%    passed     53.95%
+ 608  Mus_musculus_OX2R|NP_001351480.1                                      12.97%    passed    100.00%
+ 609  Mus_pahari_OX1R|XP_021056237.1                                        18.27%    passed     44.58%
+ 610  Mus_pahari_OX2R|XP_021063119.1                                        10.02%    passed    100.00%
+ 611  Muscardinus_avellanarius_OX1R|XP_080548940.1                          16.50%    passed     35.49%
+ 612  Muscardinus_avellanarius_OX2R|XP_080556307.1                           9.82%    passed    100.00%
+ 613  Mustela_erminea_OX1R|XP_032217245.1                                   16.31%    passed     13.00%
+ 614  Mustela_erminea_OX2R|XP_032196183.1                                    9.82%    passed    100.00%
+ 615  Mustela_lutreola_OX1R|XP_058991952.1                                  16.31%    passed     13.53%
+ 616  Mustela_lutreola_OX2R|XP_059034268.1                                  12.77%    passed    100.00%
+ 617  Mustela_nigripes_OX1R|XP_059232959.1                                  16.31%    passed     14.30%
+ 618  Mustela_nigripes_OX2R|XP_059255018.1                                   9.82%    passed    100.00%
+ 619  Mustela_nivalis_OX1R|XP_082541871.1                                   16.31%    passed     18.28%
+ 620  Mustela_nivalis_OX2R|XP_082587367.1                                   12.77%    passed    100.00%
+ 621  Mustela_putorius_furo_OX1R|XP_044920034.1                             16.31%    passed     14.30%
+ 622  Mustela_putorius_furo_OX2R|XP_004772466.3                             12.77%    passed    100.00%
+ 623  Mustelus_asterias_OX2R|XP_078069716.1                                 16.90%    passed     82.95%
+ 624  Mycteria_americana_OX2R|XP_075353397.1                                 1.57%    passed     99.82%
+ 625  Myiozetetes_cayanensis_OX2R|XP_050172087.1                             1.96%    passed     93.88%
+ 626  Myodes_glareolus_OX1R|XP_087759987.1                                  18.27%    passed     50.66%
+ 627  Myotis_brandtii_OX1R|XP_005878386.1                                   16.50%    passed     29.13%
+ 628  Myotis_brandtii_OX2R|XP_005863361.1                                   12.77%    passed    100.00%
+ 629  Myotis_daubentonii_OX1R|XP_059546399.1                                16.50%    passed     23.60%
+ 630  Myotis_daubentonii_OX2R|XP_059555629.1                                12.77%    passed    100.00%
+ 631  Myotis_davidii_OX1R|XP_006777462.1                                    16.50%    passed     23.11%
+ 632  Myotis_davidii_OX2R|XP_006757807.1                                    12.77%    passed     99.99%
+ 633  Myotis_myotis_OX1R|XP_036205457.1                                     16.50%    passed     30.75%
+ 634  Myotis_myotis_OX2R|XP_036173354.1                                     12.77%    passed    100.00%
+ 635  Myotis_nattereri_OX1R|XP_080944297.1                                  16.50%    passed     30.23%
+ 636  Myotis_nattereri_OX2R|XP_080951105.1                                  12.77%    passed     99.99%
+ 637  Myotis_yumanensis_OX1R|XP_070260693.1                                 16.50%    passed     28.42%
+ 638  Myotis_yumanensis_OX2R|XP_070275444.1                                 12.77%    passed    100.00%
+ 639  Myripristis_murdjan_OX2R|XP_029926354.1                               17.49%    passed     99.63%
+ 640  Nannospalax_galili_OX1R|XP_008846424.1                                16.50%    passed     42.39%
+ 641  Nannospalax_galili_OX2R|XP_008844346.1                                 9.82%    passed     99.94%
+ 642  Nanorana_parkeri_OX2R|XP_018414364.1                                  13.36%    passed     82.18%
+ 643  Nansenia_antarctica_OX2R|XP_080380708.1                               18.66%    passed     99.10%
+ 644  Narcine_bancroftii_OX2R|XP_069744195.1                                15.13%    passed     72.11%
+ 645  Natator_depressus_OX2R|XP_074803953.1                                  1.77%    passed     99.41%
+ 646  Natrix_helvetica_OX2R|XP_081800009.1                                  12.97%    passed     99.94%
+ 647  Nelusetta_ayraudi_OX2R|XP_075874835.1                                 17.09%    passed     99.35%
+ 648  Nematolebias_whitei_OX2R|XP_037541384.1                               17.09%    passed     96.42%
+ 649  Neoarius_graeffei_OX2R|XP_060780593.1                                 18.07%    passed     95.95%
+ 650  Neofelis_nebulosa_OX1R|XP_058574256.1                                 16.50%    passed     19.48%
+ 651  Neofelis_nebulosa_OX2R|XP_058590278.1                                 12.77%    passed     99.99%
+ 652  Neogale_vison_OX1R|XP_044092285.1                                     16.31%    passed     20.45%
+ 653  Neogale_vison_OX2R|XP_044093712.1                                      9.82%    passed    100.00%
+ 654  Neolamprologus_brichardi_OX2R|XP_006800802.1                          17.09%    passed     94.09%
+ 655  Neolamprologus_multifasciatus_OX2R|XP_085039164.1                     17.09%    passed     94.09%
+ 656  Neomonachus_schauinslandi_OX1R|XP_021539315.1                         16.50%    passed     57.80%
+ 657  Neomonachus_schauinslandi_OX2R|XP_021547764.1                         12.77%    passed    100.00%
+ 658  Neopelma_chrysocephalum_OX2R|XP_027551865.1                            1.96%    passed     96.73%
+ 659  Neophocaena_asiaeorientalis_asiaeorientalis_OX1R|XP_024622560.1       16.50%    passed     24.56%
+ 660  Neophocaena_asiaeorientalis_asiaeorientalis_OX2R|XP_024610467.1       12.77%    passed    100.00%
+ 661  Neopsephotus_bourkii_OX2R|XP_061210922.1                               1.77%    passed     99.75%
+ 662  Nerophis_lumbriciformis_OX2R|XP_061816715.1                           17.88%    passed     87.11%
+ 663  Nerophis_ophidion_OX2R|XP_061766320.1                                 17.88%    passed     83.69%
+ 664  Nesoenas_mayeri_OX2R|XP_080197044.1                                    1.57%    passed     99.94%
+ 665  Netta_rufina_OX2R|XP_084140496.1                                       1.57%    passed     99.90%
+ 666  Nipponia_nippon_OX2R|XP_009472654.1                                    1.57%    passed     99.89%
+ 667  Nomascus_leucogenys_OX1R|XP_030679140.1                               16.50%    passed     35.08%
+ 668  Nomascus_leucogenys_OX2R|XP_030659044.1                               12.77%    passed    100.00%
+ 669  Notamacropus_eugenii_OX2R|XP_072494533.1                               9.82%    passed     99.98%
+ 670  Notechis_scutatus_OX2R|XP_026520904.2                                 12.77%    passed     99.81%
+ 671  Nothobranchius_furzeri_OX2R|XP_015800024.3                            17.49%    passed     95.44%
+ 672  Nothoprocta_perdicaria_OX2R|XP_025890082.1                             1.57%    passed     99.95%
+ 673  Notolabrus_celidotus_OX2R|XP_034538629.1                              19.84%    passed     91.58%
+ 674  Notolepis_coatsorum_OX2R|XP_084178160.1                               16.11%    passed     92.32%
+ 675  Notothenia_rossii_OX2R|XP_079544067.1                                 18.86%    passed     98.38%
+ 676  Numenius_arquata_OX2R|XP_074009892.1                                   1.77%    passed     99.78%
+ 677  Numida_meleagris_OX2R|XP_021248908.1                                   1.57%    passed     98.35%
+ 678  Nyctereutes_procyonoides_OX1R|XP_055188404.1                          16.50%    passed     34.92%
+ 679  Nyctereutes_procyonoides_OX2R|XP_055186832.1                          12.77%    passed    100.00%
+ 680  Nyctibius_grandis_OX2R|XP_068269469.1                                  2.95%    passed     99.62%
+ 681  Nycticebus_coucang_OX1R|XP_053432056.1                                16.70%    passed     44.94%
+ 682  Nycticebus_coucang_OX2R|XP_053458229.1                                 9.63%    passed     99.99%
+ 683  Ochotona_curzoniae_OX1R|XP_040830318.1                                18.27%    passed     59.92%
+ 684  Ochotona_curzoniae_OX2R|XP_040838960.1                                12.57%    passed    100.00%
+ 685  Ochotona_princeps_OX1R|XP_004591699.2                                 18.27%    passed     46.63%
+ 686  Ochotona_princeps_OX2R|XP_058527823.1                                 12.57%    passed    100.00%
+ 687  Octodon_degus_OX1R|XP_004642984.1                                     16.50%    passed     77.89%
+ 688  Odobenus_rosmarus_divergens_OX1R|XP_004406454.1                       16.50%    passed     34.92%
+ 689  Odobenus_rosmarus_divergens_OX2R|XP_012423422.1                        9.82%    passed     99.99%
+ 690  Odocoileus_virginianus_OX1R|XP_020738445.1                            16.50%    passed     22.76%
+ 691  Odocoileus_virginianus_OX2R|XP_020733916.1                            12.77%    passed    100.00%
+ 692  Oenanthe_melanoleuca_OX2R|XP_056343593.1                               2.55%    passed     99.35%
+ 693  Oncorhynchus_clarkii_lewisi_OX2R|XP_070973604.1                       17.09%    passed     98.82%
+ 694  Oncorhynchus_gorbuscha_OX2R|XP_046211277.1                            17.09%    passed     98.97%
+ 695  Oncorhynchus_keta_OX2R|XP_035656888.1                                 17.09%    passed     99.12%
+ 696  Oncorhynchus_kisutch_OX2R|XP_020316203.1                              17.09%    passed     99.05%
+ 697  Oncorhynchus_masou_masou_OX2R|XP_064808931.1                          17.09%    passed     98.83%
+ 698  Oncorhynchus_nerka_OX2R|XP_029541283.1                                17.09%    passed     99.15%
+ 699  Oncorhynchus_tshawytscha_OX2R|XP_024244069.1                          17.09%    passed     99.46%
+ 700  Onychomys_torridus_OX1R|XP_036035026.1                                18.66%    passed     68.30%
+ 701  Onychomys_torridus_OX2R|XP_036049766.1                                10.02%    passed    100.00%
+ 702  Onychostoma_macrolepis_OX2R|XP_058651996.1                            17.09%    passed     82.33%
+ 703  Onychostruthus_taczanowskii_OX2R|XP_041266636.1                        1.57%    passed     99.78%
+ 704  Opisthocomus_hoazin_OX2R|XP_009940638.1                                1.57%    passed     99.28%
+ 705  Orcinus_orca_OX1R|XP_033278224.1                                      16.50%    passed     23.25%
+ 706  Orcinus_orca_OX2R|XP_004267821.1                                      12.97%    passed    100.00%
+ 707  Oreochromis_aureus_OX2R|XP_031598832.1                                17.09%    passed     94.97%
+ 708  Oreochromis_niloticus_OX2R|XP_013124492.2                             17.09%    passed     94.97%
+ 709  Ornithorhynchus_anatinus_OX1R|XP_028936750.1                          18.47%    passed     59.00%
+ 710  Ornithorhynchus_anatinus_OX2R|XP_028912298.1                           9.82%    passed     99.99%
+ 711  Orycteropus_afer_afer_OX1R|XP_007952316.1                             16.50%    passed     45.13%
+ 712  Orycteropus_afer_afer_OX2R|XP_007943814.2                              9.82%    passed     99.96%
+ 713  Oryctolagus_cuniculus_OX1R|XP_017205757.1                             18.27%    passed     29.11%
+ 714  Oryctolagus_cuniculus_OX2R|XP_089189204.1                             12.77%    passed    100.00%
+ 715  Oryx_dammah_OX1R|XP_040083937.1                                       16.50%    passed     23.94%
+ 716  Oryx_dammah_OX2R|XP_040105118.1                                       12.77%    passed    100.00%
+ 717  Oryzias_latipes_OX2R|XP_004077470.1                                   16.70%    passed     80.93%
+ 718  Oryzias_melastigma_OX2R|XP_024153646.1                                16.70%    passed     86.62%
+ 719  Osmerus_eperlanus_OX2R|XP_062320546.1                                 17.09%    passed     99.97%
+ 720  Osmerus_mordax_OX2R|XP_067093047.1                                    17.09%    passed     99.98%
+ 721  Otolemur_garnettii_OX1R|XP_003800793.1                                16.70%    passed     30.60%
+ 722  Otolemur_garnettii_OX2R|XP_003789703.1                                12.77%    passed    100.00%
+ 723  Ovis_aries_OX1R|XP_012005281.2                                        16.50%    passed     30.23%
+ 724  Ovis_aries_OX2R|XP_060259542.1                                        29.27%    passed     99.76%
+ 725  Ovis_canadensis_OX1R|XP_069430880.1                                   16.50%    passed     31.61%
+ 726  Ovis_canadensis_OX2R|XP_069420183.1                                   12.77%    passed    100.00%
+ 727  Oxyura_jamaicensis_OX2R|XP_035176974.1                                 1.57%    passed     99.78%
+ 728  Pagrus_major_OX2R|XP_073338708.1                                      17.09%    passed     99.10%
+ 729  Pagrus_pagrus_OX2R|XP_084231398.1                                     17.09%    passed     98.59%
+ 730  Pan_paniscus_OX1R|XP_054959326.2                                      16.50%    passed     29.76%
+ 731  Pan_paniscus_OX2R|XP_024784972.1                                      12.77%    passed    100.00%
+ 732  Pan_troglodytes_OX1R|XP_063659842.1                                   16.50%    passed     29.55%
+ 733  Pan_troglodytes_OX2R|XP_024212765.1                                   12.77%    passed    100.00%
+ 734  Pangasianodon_hypophthalmus_OX2R|XP_026795285.3                       18.07%    passed     95.78%
+ 735  Panthera_leo_OX1R|XP_042807551.1                                      16.50%    passed     24.70%
+ 736  Panthera_leo_OX2R|XP_042793259.1                                      12.77%    passed    100.00%
+ 737  Panthera_onca_OX1R|XP_060481114.1                                     16.50%    passed     24.70%
+ 738  Panthera_onca_OX2R|XP_060471765.1                                     12.77%    passed     99.99%
+ 739  Panthera_pardus_OX1R|XP_019285452.1                                   16.50%    passed     23.79%
+ 740  Panthera_pardus_OX2R|XP_019312997.1                                   12.77%    passed    100.00%
+ 741  Panthera_tigris_OX1R|XP_007092462.2                                   16.50%    passed     24.70%
+ 742  Panthera_tigris_OX2R|XP_007095601.1                                   12.77%    passed    100.00%
+ 743  Panthera_uncia_OX1R|XP_049473582.1                                    16.50%    passed     24.70%
+ 744  Panthera_uncia_OX2R|XP_049509812.1                                    12.77%    passed    100.00%
+ 745  Pantherophis_guttatus_OX2R|XP_034292594.1                             12.97%    passed     99.99%
+ 746  Papio_anubis_OX1R|XP_021794446.1                                      16.50%    passed     36.94%
+ 747  Papio_anubis_OX2R|XP_021793086.1                                      12.77%    passed    100.00%
+ 748  Paralichthys_olivaceus_OX2R|XP_019946611.1                            17.09%    passed     99.57%
+ 749  Parambassis_ranga_OX2R|XP_028279651.1                                 17.68%    passed     96.10%
+ 750  Paramormyrops_kingsleyae_OX2R|XP_023684890.1                          18.27%    passed     99.25%
+ 751  Paroedura_picta_OX2R|XP_077164831.1                                   12.77%    passed     99.94%
+ 752  Parus_major_OX2R|XP_033368900.1                                        1.57%    passed     99.89%
+ 753  Passer_domesticus_OX2R|XP_064268284.1                                  1.57%    passed     99.41%
+ 754  Passer_montanus_OX2R|XP_039584498.1                                    1.57%    passed     99.84%
+ 755  Patagioenas_fasciata_OX2R|XP_065691602.1                               1.57%    passed     99.96%
+ 756  Pelecanus_crispus_OX2R|XP_075564344.1                                  1.57%    passed     99.83%
+ 757  Pelmatolapia_mariae_OX2R|XP_063346961.1                               17.09%    passed     94.28%
+ 758  Pelobates_fuscus_OX2R|XP_063297195.1                                  13.56%    passed     87.23%
+ 759  Pelodiscus_sinensis_OX2R|XP_006111031.2                                1.57%    passed     99.81%
+ 760  Pelophylax_lessonae_OX2R|XP_082105277.1                               13.95%    passed     74.14%
+ 761  Pempheris_klunzingeri_OX2R|XP_070697587.1                             17.09%    passed     97.83%
+ 762  Perca_fluviatilis_OX2R|XP_039640799.1                                 17.68%    passed     99.95%
+ 763  Periophthalmus_magnuspinnatus_OX2R|XP_033835208.1                     16.90%    passed     80.91%
+ 764  Perissodus_microlepis_OX2R|XP_084804622.1                             17.09%    passed     94.09%
+ 765  Perognathus_longimembris_pacificus_OX1R|XP_048205818.1                16.50%    passed     54.16%
+ 766  Perognathus_longimembris_pacificus_OX2R|XP_048203250.1                12.77%    passed     92.36%
+ 767  Peromyscus_californicus_insignis_OX1R|XP_052574162.1                  18.66%    passed     48.49%
+ 768  Peromyscus_californicus_insignis_OX2R|XP_052570746.1                  10.02%    passed    100.00%
+ 769  Peromyscus_eremicus_OX1R|XP_059112128.1                               18.66%    passed     50.93%
+ 770  Peromyscus_eremicus_OX2R|XP_059123003.1                               12.97%    passed    100.00%
+ 771  Peromyscus_leucopus_OX1R|XP_028743489.1                               18.66%    passed     48.24%
+ 772  Peromyscus_leucopus_OX2R|XP_037066840.1                               12.97%    passed    100.00%
+ 773  Peromyscus_maniculatus_bairdii_OX1R|XP_042127887.2                    18.66%    passed     56.65%
+ 774  Peromyscus_maniculatus_bairdii_OX2R|XP_006973798.1                    10.02%    passed    100.00%
+ 775  Petaurus_breviceps_papuanus_OX2R|XP_068926748.1                        9.82%    passed     99.98%
+ 776  Pezoporus_flaviventris_OX2R|XP_061317796.1                             1.77%    passed     99.38%
+ 777  Pezoporus_occidentalis_OX2R|XP_062482280.1                             1.77%    passed     99.16%
+ 778  Pezoporus_wallicus_OX2R|XP_057270077.1                                 1.77%    passed     99.62%
+ 779  Phacochoerus_africanus_OX1R|XP_047648961.1                            16.50%    passed     32.00%
+ 780  Phacochoerus_africanus_OX2R|XP_047652279.1                            12.77%    passed    100.00%
+ 781  Phaenicophaeus_curvirostris_OX2R|XP_069707040.1                        1.57%    passed     99.61%
+ 782  Phaethon_aethereus_OX2R|XP_081853539.1                                 1.57%    passed     99.96%
+ 783  Phalacrocorax_aristotelis_OX2R|XP_074943095.1                          1.57%    passed     99.94%
+ 784  Phalacrocorax_carbo_OX2R|XP_064303961.1                                1.57%    passed     99.92%
+ 785  Phascolarctos_cinereus_OX2R|XP_020856161.2                             9.82%    passed     99.93%
+ 786  Phasianus_colchicus_OX2R|XP_031467038.2                                1.57%    passed     99.62%
+ 787  Phoca_vitulina_OX1R|XP_032273548.1                                    16.50%    passed     31.95%
+ 788  Phoca_vitulina_OX2R|XP_032265520.1                                    12.77%    passed    100.00%
+ 789  Phocoena_phocoena_OX1R|XP_065734120.1                                 16.50%    passed     20.68%
+ 790  Phocoena_phocoena_OX2R|XP_065741186.1                                 12.77%    passed    100.00%
+ 791  Phocoena_sinus_OX1R|XP_032481055.1                                    16.50%    passed     23.78%
+ 792  Phocoena_sinus_OX2R|XP_032505081.1                                    12.77%    passed    100.00%
+ 793  Phodopus_roborovskii_OX1R|XP_051044878.1                              18.27%    passed     63.05%
+ 794  Phodopus_roborovskii_OX2R|XP_051053926.1                              12.97%    passed    100.00%
+ 795  Pholis_gunnellus_OX2R|XP_079024464.1                                  18.27%    passed     96.13%
+ 796  Phoxinus_phoxinus_OX2R|XP_079490842.1                                 17.09%    passed     98.73%
+ 797  Phycodurus_eques_OX2R|XP_061546448.1                                  15.32%    passed     97.54%
+ 798  Phyllobates_terribilis_OX2R|XP_073531528.1                            13.36%    passed     58.96%
+ 799  Phyllopteryx_taeniolatus_OX2R|XP_061646964.1                          15.32%    passed     97.58%
+ 800  Phyllostomus_discolor_OX1R|XP_028369286.1                             16.50%    passed     36.46%
+ 801  Phyllostomus_discolor_OX2R|XP_028365890.1                             12.77%    passed     99.99%
+ 802  Phyllostomus_hastatus_OX1R|XP_045715569.1                             16.50%    passed     34.02%
+ 803  Phyllostomus_hastatus_OX2R|XP_045699860.1                             12.77%    passed     99.99%
+ 804  Physeter_macrocephalus_OX2R|XP_007107808.2                            12.77%    passed    100.00%
+ 805  Piliocolobus_tephrosceles_OX1R|XP_023075142.2                         16.50%    passed     19.91%
+ 806  Piliocolobus_tephrosceles_OX2R|XP_023078770.1                         12.77%    passed    100.00%
+ 807  Pimephales_promelas_OX2R|XP_039546351.2                               17.09%    passed     95.96%
+ 808  Pipistrellus_hanaki_OX1R|XP_084732000.1                               16.90%    passed     33.65%
+ 809  Pipistrellus_hanaki_OX2R|XP_084746997.1                               12.77%    passed    100.00%
+ 810  Pipistrellus_kuhlii_OX1R|XP_036301144.1                               16.90%    passed     29.62%
+ 811  Pipistrellus_kuhlii_OX2R|XP_036270990.1                               12.77%    passed    100.00%
+ 812  Pipra_filicauda_OX2R|XP_027586312.1                                    1.96%    passed     96.35%
+ 813  Pithys_albifrons_albifrons_OX2R|XP_071403918.1                         2.75%    passed     98.45%
+ 814  Pituophis_catenifer_annectens_OX2R|XP_070810899.1                     12.97%    passed    100.00%
+ 815  Platalea_leucorodia_OX2R|XP_082162866.1                                1.57%    passed     99.97%
+ 816  Platichthys_flesus_OX2R|XP_062257516.1                                17.09%    passed     99.14%
+ 817  Plecotus_auritus_OX1R|XP_080513427.1                                  16.50%    passed     33.28%
+ 818  Plecotus_auritus_OX2R|XP_080521177.1                                  12.77%    passed     99.99%
+ 819  Plectropomus_leopardus_OX2R|XP_042357977.1                            17.09%    passed     99.76%
+ 820  Pleurodeles_waltl_OX1R|XP_069079392.1                                 17.68%    passed     84.89%
+ 821  Pleurodeles_waltl_OX2R|XP_069092874.1                                 13.16%    passed     99.97%
+ 822  Pleuronectes_platessa_OX2R|XP_053291926.1                             17.09%    passed     99.01%
+ 823  Podarcis_bocagei_OX2R|XP_081043208.1                                  12.38%    passed     97.91%
+ 824  Podarcis_cretensis_OX2R|XP_079826643.1                                12.38%    passed     99.30%
+ 825  Podarcis_erhardii_OX2R|XP_081713344.1                                 11.20%    passed     98.70%
+ 826  Podarcis_filfolensis_OX2R|XP_083462380.1                              11.20%    passed     99.39%
+ 827  Podarcis_gaigeae_OX2R|XP_083586657.1                                  12.38%    passed     98.04%
+ 828  Podarcis_liolepis_OX2R|XP_083351779.1                                 12.38%    passed     98.12%
+ 829  Podarcis_melisellensis_OX2R|XP_081762507.1                            12.38%    passed     98.82%
+ 830  Podarcis_muralis_OX2R|XP_028578449.2                                  11.20%    passed     98.63%
+ 831  Podarcis_pityusensis_OX2R|XP_080853652.1                              12.38%    passed     95.90%
+ 832  Podarcis_raffonei_OX2R|XP_053237063.1                                 11.20%    passed     98.65%
+ 833  Podarcis_tiliguerta_OX2R|XP_083287829.1                               12.77%    passed     98.23%
+ 834  Podarcis_vaucheri_OX2R|XP_082074456.1                                 12.38%    passed     98.29%
+ 835  Poecile_atricapillus_OX2R|XP_058692574.1                               2.55%    passed     99.94%
+ 836  Poecilia_formosa_OX2R|XP_007546384.1                                  17.09%    passed     90.88%
+ 837  Poecilia_latipinna_OX2R|XP_014915872.1                                17.09%    passed     87.82%
+ 838  Poecilia_mexicana_OX2R|XP_014837345.2                                 17.09%    passed     91.32%
+ 839  Poecilia_reticulata_OX2R|XP_008428021.1                               17.09%    passed     89.53%
+ 840  Poeciliopsis_prolifica_OX2R|XP_054886130.1                            17.09%    passed     89.14%
+ 841  Pogona_vitticeps_OX2R|XP_020637444.3                                  12.77%    passed     99.96%
+ 842  Pogoniulus_pusillus_OX2R|XP_064002843.1                                1.57%    passed     99.74%
+ 843  Pollachius_pollachius_OX2R|XP_079615145.1                             13.56%    passed     98.75%
+ 844  Polypterus_senegalus_OX2R|XP_039594277.1                              14.15%    passed     99.27%
+ 845  Pongo_abelii_OX1R|XP_002811181.2                                      16.50%    passed     20.58%
+ 846  Pongo_abelii_OX2R|XP_024104447.1                                      12.77%    passed    100.00%
+ 847  Pongo_pygmaeus_OX1R|XP_054321295.1                                    16.50%    passed     21.65%
+ 848  Pongo_pygmaeus_OX2R|XP_063521760.1                                    12.77%    passed    100.00%
+ 849  Prinia_subflava_OX2R|XP_063247912.1                                    1.57%    passed     99.82%
+ 850  Prionailurus_bengalensis_OX1R|XP_043430309.1                          16.50%    passed     24.70%
+ 851  Prionailurus_bengalensis_OX2R|XP_043447606.1                          12.77%    passed     99.99%
+ 852  Prionailurus_viverrinus_OX1R|XP_047728396.1                           16.50%    passed     24.70%
+ 853  Prionailurus_viverrinus_OX2R|XP_047715986.1                            9.82%    passed    100.00%
+ 854  Pristiophorus_japonicus_OX2R|XP_070740442.1                           15.13%    passed     95.96%
+ 855  Pristis_pectinata_OX2R|XP_051880804.1                                 15.13%    passed     89.65%
+ 856  Propithecus_coquereli_OX1R|XP_012497769.1                             16.70%    passed     29.50%
+ 857  Propithecus_coquereli_OX2R|XP_012504177.1                              9.82%    passed     99.98%
+ 858  Protobothrops_mucrosquamatus_OX2R|XP_015682044.1                      23.97%    passed     99.98%
+ 859  Protopterus_annectens_OX2R|XP_043919802.1                             29.47%    passed     96.46%
+ 860  Psammomys_obesus_OX1R|XP_055467142.1                                  18.27%    passed     34.71%
+ 861  Pseudochaenichthys_georgianus_OX2R|XP_033957328.1                     18.27%    passed     98.88%
+ 862  Pseudoliparis_swirei_OX2R|XP_056291929.1                              18.47%    passed     84.83%
+ 863  Pseudonaja_textilis_OX2R|XP_026582340.1                               12.97%    passed     99.98%
+ 864  Pseudophryne_corroboree_OX2R|XP_063772792.1                           13.95%    passed     84.36%
+ 865  Pseudopipra_pipra_OX2R|XP_064506391.1                                  1.96%    passed     95.64%
+ 866  Pseudopodoces_humilis_OX2R|XP_005518164.1                              1.57%    passed     99.60%
+ 867  Pseudorasbora_parva_OX2R|XP_067278016.1                               17.88%    passed     92.72%
+ 868  Pseudorca_crassidens_OX1R|XP_067581320.1                              16.50%    passed     25.76%
+ 869  Pseudorca_crassidens_OX2R|XP_067611952.1                              10.61%    passed    100.00%
+ 870  Psittacula_echo_OX2R|XP_080471974.1                                    1.57%    passed     99.19%
+ 871  Pteronotus_mesoamericanus_OX1R|XP_054427494.1                         16.50%    passed     22.82%
+ 872  Pteronotus_mesoamericanus_OX2R|XP_054424806.1                         11.79%    passed    100.00%
+ 873  Pteropus_alecto_OX1R|XP_006924373.1                                   17.49%    passed     35.95%
+ 874  Pteropus_alecto_OX2R|XP_006926489.1                                   12.77%    passed     99.99%
+ 875  Pteropus_medius_OX1R|XP_039692805.1                                   17.49%    passed     38.11%
+ 876  Pteropus_medius_OX2R|XP_039709021.1                                   12.77%    passed     99.99%
+ 877  Pteropus_vampyrus_OX2R|XP_011373322.1                                 12.77%    passed     99.99%
+ 878  Puma_concolor_OX1R|XP_086572418.1                                     16.50%    passed     24.70%
+ 879  Puma_concolor_OX2R|XP_025781376.2                                     12.77%    passed     99.98%
+ 880  Pungitius_pungitius_OX2R|XP_037321428.1                               18.47%    passed     96.72%
+ 881  Pygocentrus_nattereri_OX2R|XP_017549538.2                             17.68%    passed     99.95%
+ 882  Pygoscelis_adeliae_OX2R|XP_009331453.1                                18.47%    passed     99.79%
+ 883  Pyrgilauda_ruficollis_OX2R|XP_041333437.1                              1.57%    passed     99.79%
+ 884  Python_bivittatus_OX2R|XP_007434834.1                                 12.97%    passed     99.74%
+ 885  Pyxicephalus_adspersus_OX2R|XP_072264559.1                            13.36%    passed     71.80%
+ 886  Raja_brachyura_OX2R|XP_080079606.1                                    15.32%    passed     94.38%
+ 887  Rana_temporaria_OX2R|XP_040205781.1                                   13.95%    passed     73.73%
+ 888  Ranitomeya_imitator_OX2R|XP_069624121.1                               15.32%    passed     82.70%
+ 889  Ranitomeya_variabilis_OX2R|XP_077146130.1                             13.56%    passed     50.88%
+ 890  Rattus_norvegicus_OX1R|NP_037196.1                                    18.27%    passed     50.11%
+ 891  Rattus_norvegicus_OX2R|NP_001380748.1                                 12.97%    passed    100.00%
+ 892  Rattus_rattus_OX1R|XP_032744253.1                                     18.27%    passed     50.11%
+ 893  Rattus_rattus_OX2R|XP_032766741.1                                     10.02%    passed     99.99%
+ 894  Rhamphochromis_longiceps_OX2R|XP_085284119.1                          17.09%    passed     94.09%
+ 895  Rhamphochromis_sp.__chilingali__OX2R|XP_080725331.1                   17.09%    passed     91.40%
+ 896  Rhea_americana_OX2R|XP_085180983.1                                     1.57%    passed     99.92%
+ 897  Rhea_pennata_OX2R|XP_062427091.1                                       1.57%    passed     99.91%
+ 898  Rhinatrema_bivittatum_OX2R|XP_029451556.1                             13.36%    passed     82.73%
+ 899  Rhincodon_typus_OX2R|XP_020371090.2                                   14.93%    passed     19.98%
+ 900  Rhineura_floridana_OX2R|XP_061482232.1                                11.39%    passed     99.99%
+ 901  Rhinichthys_klamathensis_goyatoka_OX2R|XP_056116138.1                 17.09%    passed     95.59%
+ 902  Rhinoderma_darwinii_OX2R|XP_075720249.1                               14.34%    passed     70.81%
+ 903  Rhinolophus_ferrumequinum_OX1R|XP_032970927.1                         16.50%    passed     33.67%
+ 904  Rhinolophus_ferrumequinum_OX2R|XP_032958527.1                         12.77%    passed    100.00%
+ 905  Rhinolophus_hipposideros_OX1R|XP_080911683.1                          16.50%    passed     40.93%
+ 906  Rhinolophus_hipposideros_OX2R|XP_080901078.1                          12.77%    passed    100.00%
+ 907  Rhinolophus_sinicus_OX1R|XP_088646982.1                               16.50%    passed     34.24%
+ 908  Rhinolophus_sinicus_OX2R|XP_019590151.2                               12.77%    passed    100.00%
+ 909  Rhinopithecus_bieti_OX1R|XP_017712519.1                               16.50%    passed     29.98%
+ 910  Rhinopithecus_roxellana_OX1R|XP_030768594.1                           16.50%    passed     29.98%
+ 911  Rhinopithecus_roxellana_OX2R|XP_030785080.1                           12.77%    passed    100.00%
+ 912  Rhinoraja_longicauda_OX2R|XP_078255298.1                              15.13%    passed     85.24%
+ 913  Rissa_tridactyla_OX2R|XP_054052326.1                                   1.57%    passed     99.85%
+ 914  Rousettus_aegyptiacus_OX1R|XP_016005880.2                             16.50%    passed     25.75%
+ 915  Rousettus_aegyptiacus_OX2R|XP_036074839.1                             12.77%    passed    100.00%
+ 916  Rutilus_rutilus_OX2R|XP_084247394.1                                   17.09%    passed     92.22%
+ 917  Saccopteryx_bilineata_OX1R|XP_066121199.1                             16.50%    passed     45.18%
+ 918  Saccopteryx_bilineata_OX2R|XP_066109080.1                             12.97%    passed    100.00%
+ 919  Saccopteryx_leptura_OX1R|XP_066228185.1                               16.50%    passed     47.71%
+ 920  Saccopteryx_leptura_OX2R|XP_066217474.1                               12.97%    passed    100.00%
+ 921  Saimiri_boliviensis_OX1R|XP_074236526.1                               17.29%    passed     49.95%
+ 922  Saimiri_boliviensis_OX2R|XP_003926427.3                               12.77%    passed    100.00%
+ 923  Salarias_fasciatus_OX2R|XP_029962803.1                                17.09%    passed     97.18%
+ 924  Salminus_brasiliensis_OX2R|XP_072532920.1                             17.29%    passed     97.13%
+ 925  Salmo_salar_OX2R|XP_014035607.2                                       17.09%    passed     99.63%
+ 926  Salmo_trutta_OX2R|XP_029621226.1                                      17.09%    passed     99.26%
+ 927  Salvelinus_alpinus_OX2R|XP_071265244.1                                17.09%    passed     99.54%
+ 928  Salvelinus_fontinalis_OX2R|XP_055745822.1                             17.09%    passed     99.44%
+ 929  Salvelinus_namaycush_OX2R|XP_038830542.1                              17.09%    passed     99.40%
+ 930  Salvelinus_sp._IW2-2015_OX2R|XP_023849413.1                           17.29%    passed     99.43%
+ 931  Sander_lucioperca_OX2R|XP_031156992.1                                 17.68%    passed     99.97%
+ 932  Sander_vitreus_OX2R|XP_078129874.1                                    17.68%    passed     99.71%
+ 933  Sapajus_apella_OX1R|XP_032102588.1                                    17.29%    passed     21.88%
+ 934  Sapajus_apella_OX2R|XP_032155634.1                                    12.77%    passed    100.00%
+ 935  Sarcophilus_harrisii_OX2R|XP_031820567.1                              12.77%    passed     99.99%
+ 936  Sardina_pilchardus_OX2R|XP_062375154.1                                18.27%    passed     98.11%
+ 937  Scardinius_erythrophthalmus_OX2R|XP_081207019.1                       17.09%    passed     88.77%
+ 938  Scatophagus_argus_OX2R|XP_046258816.1                                 17.09%    passed     98.47%
+ 939  Sceloporus_undulatus_OX2R|XP_042301398.1                              12.77%    passed     98.20%
+ 940  Sciurus_carolinensis_OX1R|XP_047419072.1                              16.50%    passed     20.31%
+ 941  Sciurus_carolinensis_OX2R|XP_047414990.1                               9.82%    passed     99.99%
+ 942  Sciurus_vulgaris_OX1R|XP_078959484.1                                  16.50%    passed     29.19%
+ 943  Sciurus_vulgaris_OX2R|XP_079003771.1                                   9.82%    passed     99.99%
+ 944  Scleropages_formosus_OX2R|XP_018604825.2                              17.09%    passed    100.00%
+ 945  Scomber_japonicus_OX2R|XP_053189183.1                                 17.09%    passed     95.88%
+ 946  Scomber_scombrus_OX2R|XP_062286790.1                                  17.09%    passed     97.71%
+ 947  Scophthalmus_maximus_OX2R|XP_035462944.1                              17.09%    passed     98.55%
+ 948  Scyliorhinus_canicula_OX2R|XP_038656978.1                             16.70%    passed     90.18%
+ 949  Scyliorhinus_torazame_OX2R|XP_072354667.1                             17.49%    passed     88.84%
+ 950  Sebastes_fasciatus_OX2R|XP_074502499.1                                18.07%    passed     99.73%
+ 951  Sebastes_umbrosus_OX2R|XP_037639167.1                                 18.07%    passed     99.70%
+ 952  Semicossyphus_pulcher_OX2R|XP_069515331.1                             19.84%    passed     90.95%
+ 953  Serinus_canaria_OX2R|XP_009092789.2                                    2.36%    passed     99.53%
+ 954  Seriola_aureovittata_OX2R|XP_056250736.1                              17.09%    passed     93.36%
+ 955  Seriola_dumerili_OX2R|XP_022619198.1                                  17.09%    passed     92.72%
+ 956  Seriola_lalandi_dorsalis_OX2R|XP_023264239.1                          17.09%    passed     94.09%
+ 957  Silurus_aristotelis_OX2R|XP_083395284.1                               18.07%    passed     99.28%
+ 958  Silurus_meridionalis_OX2R|XP_046719743.1                              18.07%    passed     99.28%
+ 959  Simochromis_diagramma_OX2R|XP_039857829.1                             17.09%    passed     93.34%
+ 960  Siniperca_chuatsi_OX2R|XP_044071280.1                                 17.09%    passed     94.42%
+ 961  Sinocyclocheilus_anshuiensis_OX2R|XP_016332626.1                      17.09%    passed     77.48%
+ 962  Sinocyclocheilus_grahami_OX2R|XP_016144384.1                          17.09%    passed     72.84%
+ 963  Sinocyclocheilus_rhinocerous_OX2R|XP_016422741.1                      17.09%    passed     80.30%
+ 964  Siphateles_boraxobius_OX2R|XP_077086439.1                             17.09%    passed     95.10%
+ 965  Sminthopsis_crassicaudata_OX2R|XP_074166731.1                          9.82%    passed     99.95%
+ 966  Solea_senegalensis_OX2R|XP_043901230.1                                17.29%    passed     92.91%
+ 967  Solea_solea_OX2R|XP_058507391.1                                       17.29%    passed     95.70%
+ 968  Somniosus_microcephalus_OX2R|XP_085852642.1                           15.52%    passed     85.34%
+ 969  Sorex_araneus_OX1R|XP_004603785.2                                     17.68%    passed     17.75%
+ 970  Sorex_araneus_OX2R|XP_004615848.1                                      9.43%    passed    100.00%
+ 971  Sorex_fumeus_OX1R|XP_055978668.1                                      17.68%    passed     34.40%
+ 972  Sorex_fumeus_OX2R|XP_055972773.1                                       9.43%    passed    100.00%
+ 973  Sparus_aurata_OX2R|XP_030297305.1                                     17.09%    passed     98.85%
+ 974  Spea_bombifrons_OX2R|XP_053315725.1                                   13.36%    passed     92.84%
+ 975  Spermophilus_citellus_OX1R|XP_081164302.1                             16.50%    passed     23.02%
+ 976  Spermophilus_citellus_OX2R|XP_081152312.1                              9.82%    passed    100.00%
+ 977  Sphaeramia_orbicularis_OX2R|XP_030011155.1                            17.09%    passed     98.17%
+ 978  Sprattus_sprattus_OX2R|XP_080704699.1                                 18.86%    passed     87.95%
+ 979  Squalius_cephalus_OX2R|XP_079712478.1                                 17.09%    passed     87.90%
+ 980  Staurois_parvus_OX2R|XP_089550239.1                                   13.36%    passed     86.83%
+ 981  Stegastes_partitus_OX2R|XP_008295825.1                                17.49%    passed     91.44%
+ 982  Stegostoma_tigrinum_OX2R|XP_048387440.1                               14.93%    passed     32.54%
+ 983  Stenella_coeruleoalba_OX1R|XP_079799610.1                             16.50%    passed     21.16%
+ 984  Stenella_coeruleoalba_OX2R|XP_079790968.1                             10.61%    passed    100.00%
+ 985  Stigmatopora_argus_OX2R|XP_077469761.1                                17.49%    passed     94.57%
+ 986  Stigmatopora_nigra_OX2R|XP_077585852.1                                17.49%    passed     95.98%
+ 987  Streptopelia_decaocto_OX2R|XP_081903442.1                              1.57%    passed     99.94%
+ 988  Strigops_habroptila_OX2R|XP_030346529.1                                1.57%    passed     99.72%
+ 989  Strix_aluco_OX2R|XP_074676891.1                                        1.57%    passed     99.89%
+ 990  Strix_uralensis_OX2R|XP_074720819.1                                    1.57%    passed     99.89%
+ 991  Struthio_camelus_OX2R|XP_068792540.1                                   1.57%    passed     99.66%
+ 992  Sturnira_hondurensis_OX1R|XP_036917310.1                              16.50%    passed     51.65%
+ 993  Sturnira_hondurensis_OX2R|XP_036912135.1                              12.77%    passed     99.99%
+ 994  Sturnus_vulgaris_OX2R|XP_088018392.1                                   1.57%    passed     99.91%
+ 995  Suncus_etruscus_OX1R|XP_049630800.1                                   16.50%    passed     15.51%
+ 996  Suncus_etruscus_OX2R|XP_049632976.1                                   12.77%    passed     99.89%
+ 997  Suricata_suricatta_OX1R|XP_029804611.1                                16.50%    passed     24.64%
+ 998  Suricata_suricatta_OX2R|XP_029800980.1                                12.77%    passed    100.00%
+ 999  Sus_scrofa_OX1R|NP_001036811.1                                        16.50%    passed     26.48%
+1000  Sus_scrofa_OX2R|NP_001123423.1                                        12.77%    passed    100.00%
+1001  Sylvia_atricapilla_OX2R|XP_066170401.1                                 1.57%    passed     99.70%
+1002  Symphalangus_syndactylus_OX1R|XP_063481279.1                          16.50%    passed     37.09%
+1003  Symphalangus_syndactylus_OX2R|XP_055120007.1                           9.82%    passed     99.99%
+1004  Symphodus_melops_OX2R|XP_079219612.1                                  19.84%    passed     80.12%
+1005  Synchiropus_splendidus_OX2R|XP_053730977.1                            17.29%    passed     91.98%
+1006  Syngnathoides_biaculeatus_OX2R|XP_061693742.1                         15.32%    passed     93.01%
+1007  Syngnathus_acus_OX2R|XP_037127652.1                                   17.29%    passed     87.41%
+1008  Syngnathus_floridae_OX2R|XP_088240901.1                               17.29%    passed     91.14%
+1009  Syngnathus_leptorhynchus_OX2R|XP_085778573.1                          17.88%    passed     82.85%
+1010  Syngnathus_scovelli_OX2R|XP_049593059.1                               17.29%    passed     94.73%
+1011  Syngnathus_typhle_OX2R|XP_061140635.1                                 17.29%    passed     91.03%
+1012  Tachyglossus_aculeatus_OX1R|XP_038614157.1                            18.47%    passed     72.62%
+1013  Tachyglossus_aculeatus_OX2R|XP_038605272.1                             9.82%    passed    100.00%
+1014  Tachysurus_fulvidraco_OX2R|XP_027021489.2                             18.07%    passed     98.05%
+1015  Tachysurus_vachellii_OX2R|XP_060727321.1                              18.07%    passed     98.05%
+1016  Taeniopygia_guttata_OX2R|XP_002195247.2                                1.57%    passed     99.57%
+1017  Takifugu_flavidus_OX2R|XP_056903315.1                                 17.68%    passed     98.59%
+1018  Takifugu_rubripes_OX2R|XP_011601712.1                                 17.68%    passed     97.54%
+1019  Talpa_europaea_OX1R|XP_084099012.1                                    16.50%    passed     27.32%
+1020  Talpa_europaea_OX2R|XP_084084948.1                                     9.82%    passed     99.91%
+1021  Talpa_occidentalis_OX1R|XP_037354719.1                                16.50%    passed     27.32%
+1022  Talpa_occidentalis_OX2R|XP_054554856.1                                12.77%    passed     99.96%
+1023  Tamandua_tetradactyla_OX2R|XP_077015350.1                             12.77%    passed    100.00%
+1024  Taudactylus_pleione_OX2R|XP_088335870.1                               20.43%    passed     74.61%
+1025  Tauraco_erythrolophus_OX2R|XP_086464450.1                             12.57%    passed     99.99%
+1026  Taurulus_bubalis_OX2R|XP_079085677.1                                  18.47%    passed     87.02%
+1027  Telmatherina_bonti_OX2R|XP_079105293.1                                17.49%    passed     82.65%
+1028  Tenrec_ecaudatus_OX1R|XP_075394977.1                                  16.50%    passed     27.72%
+1029  Tenrec_ecaudatus_OX2R|XP_075410172.1                                   9.82%    passed    100.00%
+1030  Terrapene_triunguis_OX2R|XP_024072271.2                                1.77%    passed     99.61%
+1031  Tetrao_urogallus_OX2R|XP_079406271.1                                   1.57%    passed     99.82%
+1032  Thalassophryne_amazonica_OX2R|XP_034040267.1                          16.50%    passed     92.69%
+1033  Thamnophis_elegans_OX2R|XP_032071047.1                                12.97%    passed    100.00%
+1034  Thamnophis_sirtalis_OX2R|XP_087575080.1                               12.97%    passed    100.00%
+1035  Theropithecus_gelada_OX1R|XP_025245194.1                              16.50%    passed     29.98%
+1036  Theropithecus_gelada_OX2R|XP_025239408.1                               9.82%    passed    100.00%
+1037  Thunnus_albacares_OX2R|XP_044229517.1                                 17.09%    passed     95.67%
+1038  Thunnus_thynnus_OX2R|XP_067466025.1                                   17.09%    passed     95.60%
+1039  Tiliqua_scincoides_OX2R|XP_066496918.1                                12.77%    passed    100.00%
+1040  Tinamus_guttatus_OX2R|XP_010220711.1                                   1.57%    passed     99.71%
+1041  Toxotes_jaculatrix_OX2R|XP_040906142.1                                17.09%    passed     96.76%
+1042  Trachemys_scripta_elegans_OX2R|XP_034622910.1                          1.77%    passed     99.93%
+1043  Trachinotus_anak_OX2R|XP_071336929.1                                  17.49%    passed     97.33%
+1044  Trachurus_japonicus_OX2R|XP_085655147.1                               17.09%    passed     98.74%
+1045  Trachurus_trachurus_OX2R|XP_083844247.1                               17.09%    passed     98.41%
+1046  Trachypithecus_francoisi_OX1R|XP_033083262.1                          16.50%    passed     29.98%
+1047  Trachypithecus_francoisi_OX2R|XP_033073385.1                          12.77%    passed    100.00%
+1048  Trematomus_bernacchii_OX2R|XP_034007810.1                             18.27%    passed     98.62%
+1049  Trichechus_manatus_latirostris_OX1R|XP_004372074.1                    16.50%    passed     36.42%
+1050  Trichechus_manatus_latirostris_OX2R|XP_004386878.1                    12.77%    passed     99.99%
+1051  Trichomycterus_rosablanca_OX2R|XP_062851067.1                         18.27%    passed     88.07%
+1052  Trichosurus_vulpecula_OX2R|XP_036623638.1                             12.77%    passed    100.00%
+1053  Triplophysa_dalaica_OX2R|XP_056617206.1                               18.07%    passed     83.57%
+1054  Triplophysa_rosa_OX2R|XP_057197796.1                                  17.88%    passed     91.48%
+1055  Triturus_cristatus_OX1R|XP_085502974.1                                17.68%    passed     99.88%
+1056  Triturus_cristatus_OX2R|XP_085465315.1                                13.16%    passed     98.20%
+1057  Tupaia_chinensis_OX1R|XP_006158188.1                                  18.07%    failed      3.19%
+1058  Tupaia_chinensis_OX2R|XP_006149249.1                                   9.82%    passed     99.97%
+1059  Tursiops_truncatus_OX1R|XP_033694958.1                                16.50%    passed     22.55%
+1060  Tursiops_truncatus_OX2R|XP_019786947.1                                10.61%    passed    100.00%
+1061  Tympanuchus_pallidicinctus_OX2R|XP_052533037.1                         1.57%    passed     99.61%
+1062  Tyto_alba_OX2R|XP_032865851.1                                          1.57%    passed     99.06%
+1063  Urocampus_carinirostris_OX2R|XP_088207266.1                           18.27%    passed     87.24%
+1064  Urocitellus_parryii_OX1R|XP_026247538.1                               16.50%    passed     23.02%
+1065  Urocitellus_parryii_OX2R|XP_026254741.1                                9.82%    passed    100.00%
+1066  Ursus_americanus_OX1R|XP_045638212.2                                  16.50%    passed     18.59%
+1067  Ursus_americanus_OX2R|XP_045661231.2                                  12.77%    passed    100.00%
+1068  Ursus_arctos_OX1R|XP_026372606.2                                      16.50%    passed     28.30%
+1069  Ursus_maritimus_OX1R|XP_008692705.1                                   16.50%    passed     22.52%
+1070  Ursus_maritimus_OX2R|XP_008689990.1                                   12.77%    passed    100.00%
+1071  Vanacampus_margaritifer_OX2R|XP_077438969.1                           17.49%    passed     95.15%
+1072  Vanellus_vanellus_OX2R|XP_082337924.1                                  1.57%    passed     99.64%
+1073  Varanus_komodoensis_OX2R|XP_044277515.1                               12.77%    passed     99.91%
+1074  Vicugna_pacos_OX1R|XP_072831920.1                                     16.50%    passed     20.06%
+1075  Vicugna_pacos_OX2R|XP_072800894.1                                     29.27%    passed     99.95%
+1076  Vipera_berus_OX2R|XP_081202051.1                                      12.97%    passed     97.24%
+1077  Vipera_ursinii_OX2R|XP_083228523.1                                    12.97%    passed     98.14%
+1078  Vombatus_ursinus_OX2R|XP_027708782.1                                  12.77%    passed    100.00%
+1079  Vulpes_lagopus_OX1R|XP_041623204.1                                    16.50%    passed     34.75%
+1080  Vulpes_lagopus_OX2R|XP_041577743.1                                    12.77%    passed    100.00%
+1081  Vulpes_vulpes_OX1R|XP_025870114.1                                     16.50%    passed     33.86%
+1082  Vulpes_vulpes_OX2R|XP_025847016.2                                     12.77%    passed    100.00%
+1083  Xenopus_laevis_OX2R|NP_001233162.1                                    13.56%    passed     66.40%
+1084  Xenopus_tropicalis_OX2R|XP_002934896.3                                13.56%    passed     63.46%
+1085  Xiphias_gladius_OX2R|XP_039994350.1                                   17.68%    passed     98.90%
+1086  Xiphophorus_couchianus_OX2R|XP_027863577.1                            17.09%    passed     77.61%
+1087  Xiphophorus_hellerii_OX2R|XP_032408261.1                              17.09%    passed     77.61%
+1088  Xiphophorus_maculatus_OX2R|XP_005811951.1                             17.09%    passed     77.61%
+1089  Xyrauchen_texanus_OX2R|XP_051945654.1                                 17.09%    passed     87.08%
+1090  Zalophus_californianus_OX1R|XP_027423703.2                            16.50%    passed     30.55%
+1091  Zalophus_californianus_OX2R|XP_027459043.1                             9.82%    passed     99.99%
+1092  Zonotrichia_albicollis_OX2R|XP_026648586.1                             1.57%    passed     99.89%
+1093  Zonotrichia_leucophrys_gambelii_OX2R|XP_064566186.1                    1.57%    passed     99.84%
+1094  Zootoca_vivipara_OX2R|XP_088521827.1                                  11.20%    passed     99.82%
+1095  Zosterops_lateralis_OX2R|XP_083714467.1                                1.57%    passed     98.56%
+1096  Latimeria_chalumnae_OX1R|XP_064408156.1                               17.68%    passed     99.00%
+1097  Homo_sapiens_NPFFR1                                                   20.24%    failed      0.56%
+1098  Homo_sapiens_NPFFR2                                                   22.00%    failed      0.23%
+1099  Mus_musculus_NPFFR1                                                   19.84%    failed      1.62%
+1100  Mus_musculus_NPFFR2                                                   22.20%    passed     64.27%
+1101  Polypterus_senegalus_OX1R|XP_039596644.1                              14.93%    passed     99.80%
+1102  Erpetoichthys_calabaricus_OX1R|XP_028675473.1                         14.93%    passed     98.59%
+1103  Acipenser_ruthenus_OX1R|XP_058853333.1                                16.50%    passed     96.24%
+1104  Polyodon_spathula_OX1R|XP_041090099.1                                 15.52%    passed     92.15%
+1105  Lepisosteus_oculatus_OX1R|XP_069051849.1                              16.11%    passed     17.73%
+1106  Lepisosteus_platostomus_OX1R|XP_088458559.1                           16.11%    passed     15.42%
+1107  Atractosteus_spatula_OX1R|XP_088788859.1                              16.11%    passed      9.14%
+1108  Amia_ocellicauda_OX1R|XP_066573309.1                                  15.72%    passed     74.50%
+1109  Carcharhinus_amblyrhynchos_OX1R|XP_080067270.1                        14.73%    passed     99.55%
+1110  Mustelus_asterias_OX1R|XP_078093247.1                                 14.73%    passed    100.00%
+1111  Pristiophorus_japonicus_OX1R|XP_070754805.1                           15.13%    passed     99.32%
+1112  Scyliorhinus_canicula_OX1Rpseudo|NC_052146.1_109385000                67.39%    passed     22.49%
+1113  Stegostoma_tigrinum_OX1Rpseudo|NC_081377.1_33860000                   66.40%    passed     27.07%
+1114  Carcharodon_carcharias_OX1Rpseudo|NC_054485.1_17560000                57.76%    passed     81.39%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                                                 13.28%  4 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: Herpailurus_yagouaroundi_OX1R|XP_040323464.1 is identical to Acinonyx_jubatus_OX1R|XP_026915625.1 but kept for subsequent analysis
+NOTE: Felis_catus_OX2R|XP_003986299.2 is identical to Acinonyx_jubatus_OX2R|XP_014925600.1 but kept for subsequent analysis
+NOTE: Grampus_griseus_OX1R|XP_082529993.1 is identical to Aethalodelphis_obliquidens_OX1R|XP_026965158.1 but kept for subsequent analysis
+NOTE: Anomalospiza_imberbis_OX2R|XP_068039773.1 is identical to Agelaius_phoeniceus_OX2R|XP_054486071.1 but kept for subsequent analysis
+NOTE: Anas_platyrhynchos_OX2R|XP_005009237.1 is identical to Anas_acuta_OX2R|XP_068534462.1 but kept for subsequent analysis
+NOTE: Anguilla_rostrata_OX2R|XP_064173965.1 is identical to Anguilla_anguilla_OX2R|XP_035255752.1 but kept for subsequent analysis
+NOTE: Anser_brachyrhynchus_OX2R|XP_080442620.1 is identical to Anser_anser_OX2R|XP_083686708.1 but kept for subsequent analysis
+NOTE: Copadichromis_virginalis_OX2R|XP_085334041.1 is identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1 but kept for subsequent analysis
+NOTE: Aythya_marila_OX2R|XP_082611625.1 is identical to Aythya_fuligula_OX2R|XP_032041211.1 but kept for subsequent analysis
+NOTE: Balaenoptera_ricei_OX1R|XP_059752447.1 is identical to Balaenoptera_musculus_OX1R|XP_036726471.1 but kept for subsequent analysis
+NOTE: Bos_indicus_OX1R|XP_019834948.2 is identical to Bison_bison_bison_OX1R|XP_010835193.1 but kept for subsequent analysis
+NOTE: Bos_mutus_OX1R|XP_070240536.1 is identical to Bos_grunniens_OX1R|XP_086189691.1 but kept for subsequent analysis
+NOTE: Bos_taurus_OX1R|NP_001041647.1 is identical to Bos_indicus_x_Bos_taurus_OX1R|XP_027373509.1 but kept for subsequent analysis
+NOTE: Bos_mutus_OX2R|XP_005902713.1 is identical to Bos_indicus_x_Bos_taurus_OX2R|XP_027380891.1 but kept for subsequent analysis
+NOTE: Marmota_flaviventris_OX2R|XP_027794068.1 is identical to Callospermophilus_lateralis_OX2R|XP_076716190.1 but kept for subsequent analysis
+NOTE: Camelus_ferus_OX1R|XP_032351660.1 is identical to Camelus_bactrianus_OX1R|XP_010950488.1 but kept for subsequent analysis
+NOTE: Canis_lupus_baileyi_OX1R|XP_072683485.1 is identical to Canis_aureus_OX1R|XP_077754889.1 but kept for subsequent analysis
+NOTE: Canis_lupus_baileyi_OX2R|XP_072688654.1 is identical to Canis_aureus_OX2R|XP_077759716.1 but kept for subsequent analysis
+NOTE: Carassius_gibelio_OX2R|XP_052427662.1 is identical to Carassius_auratus_OX2R|XP_026080520.1 but kept for subsequent analysis
+NOTE: Sapajus_apella_OX2R|XP_032155634.1 is identical to Cebus_imitator_OX2R|XP_017398408.1 but kept for subsequent analysis
+NOTE: Diceros_bicornis_minor_OX2R|XP_058410114.1 is identical to Ceratotherium_simum_simum_OX2R|XP_087294013.1 but kept for subsequent analysis
+NOTE: Macaca_fascicularis_OX2R|XP_015304778.1 is identical to Cercocebus_atys_OX2R|XP_011924712.1 but kept for subsequent analysis
+NOTE: Cervus_elaphus_OX1R|XP_043765484.1 is identical to Cervus_canadensis_OX1R|XP_043301378.1 but kept for subsequent analysis
+NOTE: Corapipo_altera_OX2R|XP_027500932.1 is identical to Chiroxiphia_lanceolata_OX2R|XP_032540390.1 but kept for subsequent analysis
+NOTE: Theropithecus_gelada_OX1R|XP_025245194.1 is identical to Chlorocebus_sabaeus_OX1R|XP_007977843.1 but kept for subsequent analysis
+NOTE: Corvus_cornix_cornix_OX2R|XP_039426009.1 is identical to Corvus_brachyrhynchos_OX2R|XP_008635856.1 but kept for subsequent analysis
+NOTE: Corvus_moneduloides_OX2R|XP_031960551.1 is identical to Corvus_kubaryi_OX2R|XP_041873095.1 but kept for subsequent analysis
+NOTE: Monodon_monoceros_OX1R|XP_029086090.1 is identical to Delphinapterus_leucas_OX1R|XP_022430761.1 but kept for subsequent analysis
+NOTE: Orcinus_orca_OX1R|XP_033278224.1 is identical to Delphinus_delphis_OX1R|XP_059859344.1 but kept for subsequent analysis
+NOTE: Dipodomys_spectabilis_OX1R|XP_042537446.1 is identical to Dipodomys_ordii_OX1R|XP_012876012.1 but kept for subsequent analysis
+NOTE: Equus_przewalskii_OX2R|XP_070442403.1 is identical to Equus_caballus_OX2R|XP_070101806.1 but kept for subsequent analysis
+NOTE: Zalophus_californianus_OX1R|XP_027423703.2 is identical to Eumetopias_jubatus_OX1R|XP_027969787.1 but kept for subsequent analysis
+NOTE: Zalophus_californianus_OX2R|XP_027459043.1 is identical to Eumetopias_jubatus_OX2R|XP_027953609.1 but kept for subsequent analysis
+NOTE: Falco_cherrug_OX2R|XP_027664956.2 is identical to Falco_biarmicus_OX2R|XP_056200182.1 but kept for subsequent analysis
+NOTE: Pseudorca_crassidens_OX1R|XP_067581320.1 is identical to Globicephala_melas_OX1R|XP_060164714.1 but kept for subsequent analysis
+NOTE: Pan_troglodytes_OX1R|XP_063659842.1 is identical to Gorilla_gorilla_gorilla_OX1R|XP_004025393.1 but kept for subsequent analysis
+NOTE: Grus_grus_OX2R|XP_081268857.1 is identical to Grus_americana_OX2R|XP_054675043.1 but kept for subsequent analysis
+NOTE: Melozone_crissalis_OX2R|XP_054136555.1 is identical to Haemorhous_mexicanus_OX2R|XP_059699382.1 but kept for subsequent analysis
+NOTE: Phoca_vitulina_OX1R|XP_032273548.1 is identical to Halichoerus_grypus_OX1R|XP_035954492.1 but kept for subsequent analysis
+NOTE: Mustela_lutreola_OX2R|XP_059034268.1 is identical to Halichoerus_grypus_OX2R|XP_077911345.1 but kept for subsequent analysis
+NOTE: Nomascus_leucogenys_OX2R|XP_030659044.1 is identical to Hylobates_moloch_OX2R|XP_031996752.1 but kept for subsequent analysis
+NOTE: Mesoplodon_bidens_OX1R|XP_081080971.1 is identical to Hyperoodon_ampullatus_OX1R|XP_079583027.1 but kept for subsequent analysis
+NOTE: Ictalurus_punctatus_OX2R|XP_017318692.2 is identical to Ictalurus_furcatus_OX2R|XP_053476534.1 but kept for subsequent analysis
+NOTE: Tympanuchus_pallidicinctus_OX2R|XP_052533037.1 is identical to Lagopus_leucura_OX2R|XP_042718200.1 but kept for subsequent analysis
+NOTE: Larus_michahellis_OX2R|XP_074434450.1 is identical to Larus_argentatus_OX2R|XP_081962205.1 but kept for subsequent analysis
+NOTE: Lepidochelys_olivacea_OX2R|XP_084479729.1 is identical to Lepidochelys_kempii_OX2R|XP_073191220.2 but kept for subsequent analysis
+NOTE: Oryctolagus_cuniculus_OX1R|XP_017205757.1 is identical to Lepus_europaeus_OX1R|XP_062049199.1 but kept for subsequent analysis
+NOTE: Lynx_rufus_OX2R|XP_046959163.1 is identical to Lynx_canadensis_OX2R|XP_030170426.1 but kept for subsequent analysis
+NOTE: Macaca_mulatta_OX1R|XP_077821228.1 is identical to Macaca_fascicularis_OX1R|XP_045231965.1 but kept for subsequent analysis
+NOTE: Marmota_monax_OX1R|XP_046325308.1 is identical to Marmota_flaviventris_OX1R|XP_027793351.1 but kept for subsequent analysis
+NOTE: Microtus_oregoni_OX1R|XP_041508732.1 is identical to Microtus_ochrogaster_OX1R|XP_005353218.1 but kept for subsequent analysis
+NOTE: Miniopterus_schreibersii_OX1R|XP_081000995.1 is identical to Miniopterus_natalensis_OX1R|XP_016075187.1 but kept for subsequent analysis
+NOTE: Miniopterus_schreibersii_OX2R|XP_080996780.1 is identical to Miniopterus_natalensis_OX2R|XP_016053543.1 but kept for subsequent analysis
+NOTE: Mirounga_leonina_OX1R|XP_034875133.1 is identical to Mirounga_angustirostris_OX1R|XP_045754183.1 but kept for subsequent analysis
+NOTE: Mirounga_leonina_OX2R|XP_034846434.1 is identical to Mirounga_angustirostris_OX2R|XP_045721980.1 but kept for subsequent analysis
+NOTE: Mus_musculus_OX1R|NP_001156499.1 is identical to Mus_caroli_OX1R|XP_021016474.1 but kept for subsequent analysis
+NOTE: Neogale_vison_OX2R|XP_044093712.1 is identical to Mustela_erminea_OX2R|XP_032196183.1 but kept for subsequent analysis
+NOTE: Mustela_putorius_furo_OX1R|XP_044920034.1 is identical to Mustela_nigripes_OX1R|XP_059232959.1 but kept for subsequent analysis
+NOTE: Phocoena_sinus_OX2R|XP_032505081.1 is identical to Neophocaena_asiaeorientalis_asiaeorientalis_OX2R|XP_024610467.1 but kept for subsequent analysis
+NOTE: Streptopelia_decaocto_OX2R|XP_081903442.1 is identical to Nesoenas_mayeri_OX2R|XP_080197044.1 but kept for subsequent analysis
+NOTE: Oreochromis_niloticus_OX2R|XP_013124492.2 is identical to Oreochromis_aureus_OX2R|XP_031598832.1 but kept for subsequent analysis
+NOTE: Pan_troglodytes_OX2R|XP_024212765.1 is identical to Pan_paniscus_OX2R|XP_024784972.1 but kept for subsequent analysis
+NOTE: Panthera_pardus_OX2R|XP_019312997.1 is identical to Panthera_leo_OX2R|XP_042793259.1 but kept for subsequent analysis
+NOTE: Peromyscus_maniculatus_bairdii_OX2R|XP_006973798.1 is identical to Peromyscus_californicus_insignis_OX2R|XP_052570746.1 but kept for subsequent analysis
+NOTE: Sus_scrofa_OX2R|NP_001123423.1 is identical to Phacochoerus_africanus_OX2R|XP_047652279.1 but kept for subsequent analysis
+NOTE: Pongo_pygmaeus_OX2R|XP_063521760.1 is identical to Pongo_abelii_OX2R|XP_024104447.1 but kept for subsequent analysis
+NOTE: Pteropus_medius_OX2R|XP_039709021.1 is identical to Pteropus_alecto_OX2R|XP_006926489.1 but kept for subsequent analysis
+NOTE: Rattus_rattus_OX1R|XP_032744253.1 is identical to Rattus_norvegicus_OX1R|NP_037196.1 but kept for subsequent analysis
+NOTE: Rhinopithecus_roxellana_OX1R|XP_030768594.1 is identical to Rhinopithecus_bieti_OX1R|XP_017712519.1 but kept for subsequent analysis
+NOTE: Silurus_meridionalis_OX2R|XP_046719743.1 is identical to Silurus_aristotelis_OX2R|XP_083395284.1 but kept for subsequent analysis
+NOTE: Urocitellus_parryii_OX1R|XP_026247538.1 is identical to Spermophilus_citellus_OX1R|XP_081164302.1 but kept for subsequent analysis
+NOTE: Strix_uralensis_OX2R|XP_074720819.1 is identical to Strix_aluco_OX2R|XP_074676891.1 but kept for subsequent analysis
+NOTE: Tachysurus_vachellii_OX2R|XP_060727321.1 is identical to Tachysurus_fulvidraco_OX2R|XP_027021489.2 but kept for subsequent analysis
+NOTE: Talpa_occidentalis_OX1R|XP_037354719.1 is identical to Talpa_europaea_OX1R|XP_084099012.1 but kept for subsequent analysis
+NOTE: Xiphophorus_hellerii_OX2R|XP_032408261.1 is identical to Xiphophorus_couchianus_OX2R|XP_027863577.1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00477505 secs using 1372% CPU
+Identifying sites to remove: done in 0.00550318 secs using 1496% CPU
+NOTE: 49 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: Leopardus_geoffroyi_OX1R|XP_045332419.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Lynx_canadensis_OX1R|XP_030181930.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Lynx_rufus_OX1R|XP_046940963.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Panthera_leo_OX1R|XP_042807551.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Panthera_onca_OX1R|XP_060481114.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Panthera_tigris_OX1R|XP_007092462.2 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Panthera_uncia_OX1R|XP_049473582.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Prionailurus_bengalensis_OX1R|XP_043430309.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Prionailurus_viverrinus_OX1R|XP_047728396.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Puma_concolor_OX1R|XP_086572418.1 (identical to Acinonyx_jubatus_OX1R|XP_026915625.1) is ignored but added at the end
+NOTE: Herpailurus_yagouaroundi_OX2R|XP_040329724.1 (identical to Acinonyx_jubatus_OX2R|XP_014925600.1) is ignored but added at the end
+NOTE: Leopardus_geoffroyi_OX2R|XP_045354531.1 (identical to Acinonyx_jubatus_OX2R|XP_014925600.1) is ignored but added at the end
+NOTE: Neofelis_nebulosa_OX2R|XP_058590278.1 (identical to Acinonyx_jubatus_OX2R|XP_014925600.1) is ignored but added at the end
+NOTE: Panthera_onca_OX2R|XP_060471765.1 (identical to Acinonyx_jubatus_OX2R|XP_014925600.1) is ignored but added at the end
+NOTE: Prionailurus_bengalensis_OX2R|XP_043447606.1 (identical to Acinonyx_jubatus_OX2R|XP_014925600.1) is ignored but added at the end
+NOTE: Molothrus_ater_OX2R|XP_036235265.1 (identical to Agelaius_phoeniceus_OX2R|XP_054486071.1) is ignored but added at the end
+NOTE: Anser_cygnoides_OX2R|XP_013027723.1 (identical to Anser_anser_OX2R|XP_083686708.1) is ignored but added at the end
+NOTE: Diplotaxodon_limnothrissa_OX2R|XP_085225486.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Haplochromis_burtoni_OX2R|XP_005915584.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Mchenga_conophoros_OX2R|XP_085099365.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Neolamprologus_brichardi_OX2R|XP_006800802.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Neolamprologus_multifasciatus_OX2R|XP_085039164.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Perissodus_microlepis_OX2R|XP_084804622.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Rhamphochromis_longiceps_OX2R|XP_085284119.1 (identical to Aulonocara_stuartgranti_OX2R|XP_082412487.1) is ignored but added at the end
+NOTE: Bos_taurus_OX2R|NP_001179606.1 (identical to Bos_indicus_x_Bos_taurus_OX2R|XP_027380891.1) is ignored but added at the end
+NOTE: Marmota_marmota_marmota_OX2R|XP_015343433.1 (identical to Callospermophilus_lateralis_OX2R|XP_076716190.1) is ignored but added at the end
+NOTE: Spermophilus_citellus_OX2R|XP_081152312.1 (identical to Callospermophilus_lateralis_OX2R|XP_076716190.1) is ignored but added at the end
+NOTE: Canis_lupus_dingo_OX1R|XP_025303842.1 (identical to Canis_aureus_OX1R|XP_077754889.1) is ignored but added at the end
+NOTE: Canis_lupus_dingo_OX2R|XP_025274860.1 (identical to Canis_aureus_OX2R|XP_077759716.1) is ignored but added at the end
+NOTE: Canis_lupus_familiaris_OX2R|NP_001002933.1 (identical to Canis_aureus_OX2R|XP_077759716.1) is ignored but added at the end
+NOTE: Nyctereutes_procyonoides_OX2R|XP_055186832.1 (identical to Canis_aureus_OX2R|XP_077759716.1) is ignored but added at the end
+NOTE: Vulpes_lagopus_OX2R|XP_041577743.1 (identical to Canis_aureus_OX2R|XP_077759716.1) is ignored but added at the end
+NOTE: Macaca_nemestrina_OX2R|XP_024647929.1 (identical to Cercocebus_atys_OX2R|XP_011924712.1) is ignored but added at the end
+NOTE: Mandrillus_leucophaeus_OX2R|XP_011836673.1 (identical to Cercocebus_atys_OX2R|XP_011924712.1) is ignored but added at the end
+NOTE: Papio_anubis_OX2R|XP_021793086.1 (identical to Cercocebus_atys_OX2R|XP_011924712.1) is ignored but added at the end
+NOTE: Piliocolobus_tephrosceles_OX2R|XP_023078770.1 (identical to Cercocebus_atys_OX2R|XP_011924712.1) is ignored but added at the end
+NOTE: Manacus_candei_OX2R|XP_051633829.1 (identical to Chiroxiphia_lanceolata_OX2R|XP_032540390.1) is ignored but added at the end
+NOTE: Manacus_vitellinus_OX2R|XP_008919527.2 (identical to Chiroxiphia_lanceolata_OX2R|XP_032540390.1) is ignored but added at the end
+NOTE: Falco_peregrinus_OX2R|XP_027643651.2 (identical to Falco_biarmicus_OX2R|XP_056200182.1) is ignored but added at the end
+NOTE: Falco_rusticolus_OX2R|XP_037248488.1 (identical to Falco_biarmicus_OX2R|XP_056200182.1) is ignored but added at the end
+NOTE: Phoca_vitulina_OX2R|XP_032265520.1 (identical to Halichoerus_grypus_OX2R|XP_077911345.1) is ignored but added at the end
+NOTE: Mesoplodon_mirus_OX1R|XP_082470827.1 (identical to Hyperoodon_ampullatus_OX1R|XP_079583027.1) is ignored but added at the end
+NOTE: Prionailurus_viverrinus_OX2R|XP_047715986.1 (identical to Lynx_canadensis_OX2R|XP_030170426.1) is ignored but added at the end
+NOTE: Microtus_pennsylvanicus_OX1R|XP_075801451.1 (identical to Microtus_ochrogaster_OX1R|XP_005353218.1) is ignored but added at the end
+NOTE: Panthera_tigris_OX2R|XP_007095601.1 (identical to Panthera_leo_OX2R|XP_042793259.1) is ignored but added at the end
+NOTE: Panthera_uncia_OX2R|XP_049509812.1 (identical to Panthera_leo_OX2R|XP_042793259.1) is ignored but added at the end
+NOTE: Pteropus_vampyrus_OX2R|XP_011373322.1 (identical to Pteropus_alecto_OX2R|XP_006926489.1) is ignored but added at the end
+NOTE: Trachypithecus_francoisi_OX1R|XP_033083262.1 (identical to Rhinopithecus_bieti_OX1R|XP_017712519.1) is ignored but added at the end
+NOTE: Xiphophorus_maculatus_OX2R|XP_005811951.1 (identical to Xiphophorus_couchianus_OX2R|XP_027863577.1) is ignored but added at the end
+Alignment was printed to 04_tree/family_clean_v5.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to 04_tree/family_clean_v5.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 1.057 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 696 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -67668.212
+2. Current log-likelihood: -66503.192
+3. Current log-likelihood: -66492.433
+4. Current log-likelihood: -66491.976
+5. Current log-likelihood: -66491.851
+Optimal log-likelihood: -66491.790
+Site proportion and rates:  (0.329,0.057) (0.083,0.211) (0.067,0.277) (0.091,0.508) (0.093,0.868) (0.101,1.279) (0.109,2.167) (0.128,3.537)
+Parameters optimization took 5 rounds (33.442 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 15.4609 secs using 1600% CPU
+Computing ML distances took 15.466103 sec (of wall-clock time) 247.425326 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00264192 secs using 1668% CPU
+Constructing RapidNJ tree: done in 0.177072 secs using 1651% CPU
+Computing RapidNJ tree took 0.179787 sec (of wall-clock time) 2.969680 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -68260.080
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 112.115 second
+Computing log-likelihood of 98 initial trees ... 64.129 seconds
+Current best score: -66491.790
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -66321.014
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -66289.320
+Iteration 10 / LogL: -66385.099 / Time: 0h:10m:45s
+Iteration 20 / LogL: -66382.926 / Time: 0h:17m:39s
+Finish initializing candidate tree set (20)
+Current best tree score: -66289.320 / CPU time: 1001.258
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -66334.920 / Time: 0h:22m:21s (0h:55m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -66289.181
+Iteration 40 / LogL: -66289.512 / Time: 0h:27m:15s (1h:3m:32s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 44: -66288.422
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 47: -66287.322
+Iteration 50 / LogL: -66309.311 / Time: 0h:32m:33s (1h:4m:25s left)
+Log-likelihood cutoff on original alignment: -66402.850
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 51: -66276.374
+Iteration 60 / LogL: -66324.219 / Time: 0h:37m:46s (0h:58m:14s left)
+Iteration 70 / LogL: -66380.227 / Time: 0h:42m:26s (0h:49m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 73: -66270.266
+Iteration 80 / LogL: -66287.715 / Time: 0h:47m:44s (0h:56m:11s left)
+Iteration 90 / LogL: -66389.862 / Time: 0h:52m:40s (0h:49m:6s left)
+Iteration 100 / LogL: -66336.796 / Time: 0h:57m:15s (0h:42m:12s left)
+Log-likelihood cutoff on original alignment: -66402.850
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.993
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 103: -66265.747
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 104: -66264.424
+Iteration 110 / LogL: -66296.744 / Time: 1h:2m:42s (0h:54m:3s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 114: -66257.997
+Iteration 120 / LogL: -66298.411 / Time: 1h:8m:15s (0h:53m:53s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 127: -66251.294
+Iteration 130 / LogL: -66274.517 / Time: 1h:13m:30s (0h:55m:15s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 136: -66245.691
+Iteration 140 / LogL: -66254.700 / Time: 1h:18m:39s (0h:54m:18s left)
+Iteration 150 / LogL: -66271.753 / Time: 1h:23m:45s (0h:48m:19s left)
+Log-likelihood cutoff on original alignment: -66402.850
+Iteration 160 / LogL: -66273.761 / Time: 1h:28m:46s (0h:42m:25s left)
+Iteration 170 / LogL: -66306.074 / Time: 1h:33m:39s (0h:36m:34s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 174: -66236.861
+Iteration 180 / LogL: -66291.209 / Time: 1h:38m:28s (0h:51m:42s left)
+Iteration 190 / LogL: -66294.378 / Time: 1h:43m:27s (0h:45m:58s left)
+Iteration 200 / LogL: -66252.436 / Time: 1h:48m:14s (0h:40m:14s left)
+Log-likelihood cutoff on original alignment: -66402.850
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.980
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 210 / LogL: -66318.401 / Time: 1h:53m:26s (0h:48m:50s left)
+Iteration 220 / LogL: -66395.378 / Time: 1h:58m:19s (0h:43m:13s left)
+Iteration 230 / LogL: -66344.238 / Time: 2h:3m:31s (0h:37m:45s left)
+Iteration 240 / LogL: -66292.620 / Time: 2h:8m:43s (0h:32m:18s left)
+Iteration 250 / LogL: -66338.214 / Time: 2h:14m:3s (0h:26m:54s left)
+Log-likelihood cutoff on original alignment: -66402.850
+Iteration 260 / LogL: -66257.364 / Time: 2h:19m:2s (0h:21m:28s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 268: -66230.828
+Iteration 270 / LogL: -66263.039 / Time: 2h:24m:17s (0h:52m:33s left)
+Iteration 280 / LogL: -66342.223 / Time: 2h:29m:6s (0h:47m:1s left)
+Iteration 290 / LogL: -66265.587 / Time: 2h:34m:30s (0h:41m:41s left)
+Iteration 300 / LogL: -66238.933 / Time: 2h:39m:32s (0h:36m:16s left)
+Log-likelihood cutoff on original alignment: -66402.850
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.989
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 310 / LogL: -66278.886 / Time: 2h:44m:53s (0h:48m:1s left)
+Iteration 320 / LogL: -66279.818 / Time: 2h:49m:48s (0h:42m:34s left)
+Iteration 330 / LogL: -66255.306 / Time: 2h:54m:59s (0h:37m:13s left)
+Iteration 340 / LogL: -66280.975 / Time: 3h:0m:26s (0h:31m:56s left)
+Iteration 350 / LogL: -66259.513 / Time: 3h:5m:24s (0h:26m:33s left)
+Log-likelihood cutoff on original alignment: -66402.850
+Iteration 360 / LogL: -66261.670 / Time: 3h:10m:58s (0h:21m:16s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 364: -66230.292
+Iteration 370 / LogL: -66296.582 / Time: 3h:16m:49s (0h:50m:8s left)
+Iteration 380 / LogL: -66239.552 / Time: 3h:22m:4s (0h:44m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 384: -66222.633
+Iteration 390 / LogL: -66272.471 / Time: 3h:27m:20s (0h:50m:5s left)
+Iteration 400 / LogL: -66242.154 / Time: 3h:32m:29s (0h:44m:43s left)
+Log-likelihood cutoff on original alignment: -66402.850
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.987
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 410 / LogL: -66251.339 / Time: 3h:37m:33s (0h:47m:52s left)
+Iteration 420 / LogL: -66279.571 / Time: 3h:42m:39s (0h:42m:30s left)
+Iteration 430 / LogL: -66292.062 / Time: 3h:47m:59s (0h:37m:11s left)
+Iteration 440 / LogL: -66287.785 / Time: 3h:53m:0s (0h:31m:50s left)
+Iteration 450 / LogL: -66238.812 / Time: 3h:57m:55s (0h:26m:29s left)
+Log-likelihood cutoff on original alignment: -66387.751
+Iteration 460 / LogL: -66271.458 / Time: 4h:3m:20s (0h:21m:12s left)
+Iteration 470 / LogL: -66240.617 / Time: 4h:8m:31s (0h:15m:53s left)
+Iteration 480 / LogL: -66287.944 / Time: 4h:13m:55s (0h:10m:36s left)
+Iteration 490 / LogL: -66245.167 / Time: 4h:19m:16s (0h:5m:18s left)
+Iteration 500 / LogL: -66399.930 / Time: 4h:24m:39s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -66387.751
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.985
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 510 / LogL: -66397.708 / Time: 4h:30m:3s (0h:47m:44s left)
+Iteration 520 / LogL: -66286.885 / Time: 4h:35m:32s (0h:42m:28s left)
+Iteration 530 / LogL: -66300.477 / Time: 4h:40m:48s (0h:37m:9s left)
+Iteration 540 / LogL: -66318.044 / Time: 4h:46m:1s (0h:31m:50s left)
+Iteration 550 / LogL: -66307.029 / Time: 4h:51m:2s (0h:26m:30s left)
+Log-likelihood cutoff on original alignment: -66387.751
+Iteration 560 / LogL: -66271.521 / Time: 4h:56m:46s (0h:21m:14s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 561: -66216.564
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 568: -66214.329
+Iteration 570 / LogL: -66225.534 / Time: 5h:2m:14s (0h:52m:3s left)
+Iteration 580 / LogL: -66227.533 / Time: 5h:7m:6s (0h:46m:40s left)
+Iteration 590 / LogL: -66260.741 / Time: 5h:12m:18s (0h:41m:21s left)
+Iteration 600 / LogL: -66515.972 / Time: 5h:17m:27s (0h:36m:2s left)
+Log-likelihood cutoff on original alignment: -66387.751
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.991
+Iteration 610 / LogL: -66221.673 / Time: 5h:23m:8s (0h:47m:45s left)
+Iteration 620 / LogL: -66294.588 / Time: 5h:28m:30s (0h:42m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 622: -66210.712
+Iteration 630 / LogL: -66365.073 / Time: 5h:33m:47s (0h:48m:49s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 639: -66210.151
+Iteration 640 / LogL: -66249.701 / Time: 5h:39m:2s (0h:52m:31s left)
+Iteration 650 / LogL: -66264.335 / Time: 5h:44m:19s (0h:47m:13s left)
+Log-likelihood cutoff on original alignment: -66374.121
+Iteration 660 / LogL: -66282.816 / Time: 5h:49m:48s (0h:41m:55s left)
+Iteration 670 / LogL: -66212.970 / Time: 5h:54m:59s (0h:36m:36s left)
+Iteration 680 / LogL: -66241.867 / Time: 6h:0m:13s (0h:31m:17s left)
+Iteration 690 / LogL: -66339.437 / Time: 6h:5m:3s (0h:25m:57s left)
+Iteration 700 / LogL: -66287.634 / Time: 6h:10m:29s (0h:20m:40s left)
+Log-likelihood cutoff on original alignment: -66374.121
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.988
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 710 / LogL: -66221.831 / Time: 6h:16m:4s (0h:47m:44s left)
+Iteration 720 / LogL: -66216.360 / Time: 6h:21m:37s (0h:42m:27s left)
+Iteration 730 / LogL: -66264.219 / Time: 6h:26m:54s (0h:37m:9s left)
+Iteration 740 / LogL: -66220.331 / Time: 6h:32m:33s (0h:31m:52s left)
+Iteration 750 / LogL: -66239.953 / Time: 6h:37m:53s (0h:26m:33s left)
+Log-likelihood cutoff on original alignment: -66374.121
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 759: -66208.725
+Iteration 760 / LogL: -66347.265 / Time: 6h:43m:25s (0h:52m:37s left)
+Iteration 770 / LogL: -66257.666 / Time: 6h:49m:3s (0h:47m:20s left)
+Iteration 780 / LogL: -66245.878 / Time: 6h:54m:15s (0h:42m:0s left)
+Iteration 790 / LogL: -66252.801 / Time: 6h:59m:48s (0h:36m:42s left)
+Iteration 800 / LogL: -66238.129 / Time: 7h:5m:43s (0h:31m:26s left)
+Log-likelihood cutoff on original alignment: -66374.121
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.990
+Iteration 810 / LogL: -66351.562 / Time: 7h:11m:11s (0h:47m:58s left)
+Iteration 820 / LogL: -66275.936 / Time: 7h:16m:31s (0h:42m:38s left)
+Iteration 830 / LogL: -66241.185 / Time: 7h:21m:59s (0h:37m:19s left)
+Iteration 840 / LogL: -66236.168 / Time: 7h:27m:30s (0h:32m:0s left)
+Iteration 850 / LogL: -66228.159 / Time: 7h:32m:49s (0h:26m:40s left)
+Log-likelihood cutoff on original alignment: -66374.121
+Iteration 860 / LogL: -66317.120 / Time: 7h:38m:19s (0h:21m:20s left)
+TREE SEARCH COMPLETED AFTER 860 ITERATIONS / Time: 7h:38m:20s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -66208.725
+Optimal log-likelihood: -66208.725
+Site proportion and rates:  (0.325,0.056) (0.093,0.207) (0.057,0.278) (0.091,0.494) (0.092,0.843) (0.106,1.268) (0.114,2.201) (0.122,3.602)
+Parameters optimization took 1 rounds (2.894 sec)
+BEST SCORE FOUND : -66208.725
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+Alternative NNI shows better log-likelihood -66208.721 > -66208.725
+2.710 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 04_tree/family_clean_v5.splits.nex
+Total tree length: 49.984
+
+Total number of iterations: 860
+CPU time used for tree search: 415365.171 sec (115h:22m:45s)
+Wall-clock time used for tree search: 27442.365 sec (7h:37m:22s)
+Total CPU time used: 416367.887 sec (115h:39m:27s)
+Total wall-clock time used: 27512.130 sec (7h:38m:32s)
+
+Computing bootstrap consensus tree...
+Reading input file 04_tree/family_clean_v5.splits.nex...
+1065 taxa and 10717 splits.
+Consensus tree written to 04_tree/family_clean_v5.contree
+Reading input trees file 04_tree/family_clean_v5.contree
+Log-likelihood of consensus tree: -66193.427
+
+Analysis results written to: 
+  IQ-TREE report:                04_tree/family_clean_v5.iqtree
+  Maximum-likelihood tree:       04_tree/family_clean_v5.treefile
+  Likelihood distances:          04_tree/family_clean_v5.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          04_tree/family_clean_v5.splits.nex
+  Consensus tree:                04_tree/family_clean_v5.contree
+  Screen log file:               04_tree/family_clean_v5.log
+
+Date and Time: Fri Dec  4 00:28:56 2026

@@ -1,0 +1,384 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s 05_root/og.trim.fasta -m JTT+R6 -g 05_root/aupl_SPECIES.constr -T 16 --seed 1 --prefix 05_root/aupl_SPECIES --redo --quiet
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec  9 00:49:39 2026
+Kernel:  AVX+FMA - 16 threads (32 CPU cores detected)
+
+Reading alignment file 05_root/og.trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.00128794 secs using 98.84% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0017302 secs using 1575% CPU
+Alignment has 164 sequences with 503 columns, 472 distinct patterns
+353 parsimony-informative, 89 singleton sites, 61 constant sites
+                                                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.48091e-05 secs using 499.9% CPU
+   1  Pristiophorus_japonicus_OX1R_Pristiophoriformes       15.11%    passed     99.72%
+   2  Mustelus_asterias_OX1R_Carcharhiniformes              14.91%    passed    100.00%
+   3  Erpetoichthys_calabaricus_OX1R_Polypteriformes        14.91%    passed     99.12%
+   4  Polyodon_spathula_OX1R_Acipenseriformes               15.31%    passed     90.03%
+   5  Amia_ocellicauda_OX1R_Amiiformes                      12.13%    passed     12.90%
+   6  Lepisosteus_oculatus_OX1R_Semionotiformes             14.91%    failed      4.14%
+   7  Latimeria_chalumnae_OX1R_Coelacanthiformes            16.50%    passed     99.72%
+   8  Pleurodeles_waltl_OX1R_Caudata                        16.30%    passed     87.16%
+   9  Ornithorhynchus_anatinus_OX1R_Monotremata             17.50%    passed     33.31%
+  10  Tupaia_chinensis_OX1R_Scandentia                      17.10%    failed      0.35%
+  11  Echinops_telfairi_OX1R_Afrosoricida                   15.51%    failed      3.60%
+  12  Trichechus_manatus_latirostris_OX1R_Sirenia           15.51%    passed      9.86%
+  13  Loxodonta_africana_OX1R_Proboscidea                   15.51%    passed     19.64%
+  14  Elephantulus_edwardii_OX1R_Macroscelidea              15.90%    passed     19.48%
+  15  Equus_przewalskii_OX1R_Perissodactyla                 15.51%    failed      4.01%
+  16  Mus_musculus_OX1R_Rodentia                            17.30%    passed     20.18%
+  17  Lepus_europaeus_OX1R_Lagomorpha                       17.30%    passed      7.99%
+  18  Homo_sapiens_OX1R_Primates                            15.51%    passed      8.27%
+  19  Galeopterus_variegatus_OX1R_Dermoptera                15.51%    passed     22.27%
+  20  Manis_pentadactyla_OX1R_Pholidota                     16.30%    passed     14.37%
+  21  Orycteropus_afer_afer_OX1R_Tubulidentata              15.51%    passed     14.77%
+  22  Talpa_europaea_OX1R_Eulipotyphla                      15.51%    passed      6.25%
+  23  Bos_taurus_OX1R_Artiodactyla                          15.51%    passed      6.87%
+  24  Cnephaeus_nilssonii_OX1R_Chiroptera                   15.51%    passed      6.92%
+  25  Choloepus_didactylus_OX1R_Pilosa                      14.71%    passed     14.17%
+  26  Dasypus_novemcinctus_OX1R_Cingulata                   14.71%    failed      3.44%
+  27  Canis_lupus_familiaris_OX1R_Carnivora                 15.31%    passed      7.85%
+  28  Callorhinchus_milii_OX2R_Chimaeriformes               13.72%    passed     99.91%
+  29  Heptranchias_perlo_OX2R_Hexanchiformes                13.92%    passed     99.74%
+  30  Pristiophorus_japonicus_OX2R_Pristiophoriformes       14.12%    passed     99.70%
+  31  Somniosus_microcephalus_OX2R_Squaliformes             14.51%    passed     98.86%
+  32  Raja_brachyura_OX2R_Rajiformes                        14.31%    passed     98.62%
+  33  Narcine_bancroftii_OX2R_Torpediniformes               14.12%    passed     82.48%
+  34  Pristis_pectinata_OX2R_Rhinopristiformes              14.71%    passed     94.40%
+  35  Hemitrygon_akajei_OX2R_Myliobatiformes                25.84%    passed     90.61%
+  36  Heterodontus_francisci_OX2R_Heterodontiformes         14.12%    passed     84.04%
+  37  Chiloscyllium_plagiosum_OX2R_Orectolobiformes         14.31%    passed     71.41%
+  38  Cetorhinus_maximus_OX2R_Lamniformes                   15.11%    passed     91.70%
+  39  Scyliorhinus_canicula_OX2R_Carcharhiniformes          15.51%    passed     99.00%
+  40  Acipenser_ruthenus_OX2R_Acipenseriformes              12.52%    passed     97.58%
+  41  Polypterus_senegalus_OX2R_Polypteriformes             12.92%    passed     99.94%
+  42  Amia_ocellicauda_OX2R_Amiiformes                      12.52%    passed     99.99%
+  43  Lepisosteus_oculatus_OX2R_Semionotiformes             12.52%    passed     99.92%
+  44  Paramormyrops_kingsleyae_OX2R_Osteoglossiformes       17.50%    passed     99.83%
+  45  Megalops_cyprinoides_OX2R_Elopiformes                 16.10%    passed     99.86%
+  46  Anguilla_anguilla_OX2R_Anguilliformes                 16.10%    passed    100.00%
+  47  Chanos_chanos_OX2R_Gonorynchiformes                   16.10%    passed     99.32%
+  48  Pygocentrus_nattereri_OX2R_Characiformes              16.70%    passed     99.99%
+  49  Brachyhypopomus_gauderio_OX2R_Gymnotiformes           16.30%    passed     99.67%
+  50  Ictalurus_furcatus_OX2R_Siluriformes                  17.10%    passed     98.79%
+  51  Danio_rerio_OX2R_Cypriniformes                        16.10%    passed     99.23%
+  52  Alosa_alosa_OX2R_Clupeiformes                         17.30%    passed     98.22%
+  53  Argentina_silus_OX2R_Argentiniformes                  16.10%    passed     99.93%
+  54  Esox_lucius_OX2R_Esociformes                          17.10%    passed     99.91%
+  55  Salmo_salar_OX2R_Salmoniformes                        16.10%    passed     99.97%
+  56  Borostomias_antarcticus_OX2R_Stomiiformes             17.10%    passed     99.97%
+  57  Notolepis_coatsorum_OX2R_Aulopiformes                 14.71%    passed     89.72%
+  58  Osmerus_mordax_OX2R_Osmeriformes                      16.10%    passed    100.00%
+  59  Gadus_macrocephalus_OX2R_Gadiformes                   12.72%    passed     93.84%
+  60  Myripristis_murdjan_OX2R_Holocentriformes             16.50%    passed     99.99%
+  61  Centroberyx_affinis_OX2R_Beryciformes                 16.10%    passed     99.60%
+  62  Genypterus_blacodes_OX2R_Ophidiiformes                16.30%    passed     99.76%
+  63  Parambassis_ranga_OX2R_fam_Ambassidae                 16.70%    passed     99.53%
+  64  Periophthalmus_magnuspinnatus_OX2R_Gobiiformes        16.10%    passed     97.77%
+  65  Anabas_testudineus_OX2R_Anabantiformes                16.50%    passed     99.59%
+  66  Mastacembelus_armatus_OX2R_Synbranchiformes           16.70%    passed     99.90%
+  67  Thunnus_thynnus_OX2R_Scombriformes                    16.10%    passed     99.70%
+  68  Enoplosus_armatus_OX2R_Centrarchiformes               16.10%    passed     99.99%
+  69  Labrus_bergylta_OX2R_Labriformes                      18.89%    passed     97.38%
+  70  Larimichthys_crocea_OX2R_fam_Sciaenidae               16.10%    passed     98.89%
+  71  Dicentrarchus_labrax_OX2R_fam_Moronidae               16.30%    passed     99.98%
+  72  Lutjanus_erythropterus_OX2R_Lutjaniformes             16.10%    passed     97.46%
+  73  Chaetodon_trifascialis_OX2R_Chaetodontiformes         16.10%    passed     99.94%
+  74  Brachionichthys_hirsutus_OX2R_Lophiiformes            16.30%    passed     97.98%
+  75  Scatophagus_argus_OX2R_fam_Scatophagidae              16.10%    passed     99.85%
+  76  Takifugu_rubripes_OX2R_Tetraodontiformes              16.70%    passed     99.70%
+  77  Pagrus_major_OX2R_Spariformes                         16.10%    passed     99.95%
+  78  Pempheris_klunzingeri_OX2R_Acropomatiformes           16.10%    passed     99.83%
+  79  Syngnathus_floridae_OX2R_Syngnathiformes              16.30%    passed     97.97%
+  80  Toxotes_jaculatrix_OX2R_fam_Toxotidae                 16.10%    passed     99.82%
+  81  Lates_calcarifer_OX2R_fam_Centropomidae               16.10%    passed     99.79%
+  82  Xiphias_gladius_OX2R_Istiophoriformes                 16.70%    passed     99.94%
+  83  Pleuronectes_platessa_OX2R_Pleuronectiformes          16.10%    passed     99.92%
+  84  Trachurus_trachurus_OX2R_Carangiformes                16.10%    passed     99.92%
+  85  Ammodytes_marinus_OX2R_Uranoscopiformes               16.90%    passed     88.98%
+  86  Thalassophryne_amazonica_OX2R_Batrachoidiformes       16.50%    passed     94.71%
+  87  Sebastes_umbrosus_OX2R_Perciformes                    17.10%    passed     99.98%
+  88  Sphaeramia_orbicularis_OX2R_Kurtiformes               16.10%    passed     99.92%
+  89  Brachyistius_frenatus_OX2R_fam_Embiotocidae           16.70%    passed     98.96%
+  90  Amphiprion_ocellaris_OX2R_fam_Pomacentridae           16.50%    passed     97.16%
+  91  Blennius_ocellaris_OX2R_Blenniiformes                 16.10%    passed     99.89%
+  92  Perissodus_microlepis_OX2R_Cichliformes               16.10%    passed     99.09%
+  93  Chelon_labrosus_OX2R_Mugiliformes                     16.50%    passed     97.86%
+  94  Telmatherina_bonti_OX2R_Atheriniformes                16.50%    passed     96.87%
+  95  Oryzias_latipes_OX2R_Beloniformes                     15.71%    passed     96.44%
+  96  Xiphophorus_couchianus_OX2R_Cyprinodontiformes        16.10%    passed     95.13%
+  97  Latimeria_chalumnae_OX2R_Coelacanthiformes            12.33%    passed     99.77%
+  98  Protopterus_annectens_OX2R_Ceratodontiformes          28.63%    passed     99.04%
+  99  Rhinatrema_bivittatum_OX2R_Gymnophiona                12.72%    passed     90.71%
+ 100  Pleurodeles_waltl_OX2R_Caudata                        12.13%    passed    100.00%
+ 101  Xenopus_tropicalis_OX2R_Anura                         12.52%    passed     85.54%
+ 102  Anolis_carolinensis_OX2R_Squamata                     11.73%    passed     99.38%
+ 103  Alligator_mississippiensis_OX2R_Crocodylia             0.40%    passed     99.96%
+ 104  Chrysemys_picta_bellii_OX2R_Testudines                 0.60%    passed     99.94%
+ 105  Dromaius_novaehollandiae_OX2R_Casuariiformes           0.40%    passed     99.64%
+ 106  Apteryx_mantelli_OX2R_Apterygiformes                   0.60%    passed     99.91%
+ 107  Tinamus_guttatus_OX2R_Tinamiformes                     0.40%    passed     99.77%
+ 108  Struthio_camelus_OX2R_Struthioniformes                 0.40%    passed     99.68%
+ 109  Rhea_pennata_OX2R_Rheiformes                           0.40%    passed     99.90%
+ 110  Gallus_gallus_OX2R_Galliformes                         0.40%    passed     99.83%
+ 111  Anser_anser_OX2R_Anseriformes                          0.40%    passed     99.97%
+ 112  Caprimulgus_europaeus_OX2R_Caprimulgiformes            0.40%    passed     99.62%
+ 113  Larus_argentatus_OX2R_Charadriiformes                  0.40%    passed     99.85%
+ 114  Gavia_stellata_OX2R_Gaviiformes                        0.40%    passed     99.95%
+ 115  Phaethon_aethereus_OX2R_Phaethontiformes               0.40%    passed     99.99%
+ 116  Phalacrocorax_aristotelis_OX2R_Suliformes              0.40%    passed     99.98%
+ 117  Calonectris_borealis_OX2R_Procellariiformes            0.40%    passed     99.97%
+ 118  Haliaeetus_leucocephalus_OX2R_Accipitriformes         17.50%    passed     99.98%
+ 119  Chlamydotis_macqueenii_OX2R_Otidiformes                0.40%    passed     99.14%
+ 120  Dryobates_pubescens_OX2R_Piciformes                    0.40%    passed     99.96%
+ 121  Pezoporus_flaviventris_OX2R_Psittaciformes             0.60%    passed     99.87%
+ 122  Heliangelus_exortis_OX2R_Apodiformes                   0.40%    passed     99.86%
+ 123  Egretta_garzetta_OX2R_Pelecaniformes                   0.40%    passed     99.88%
+ 124  Cuculus_canorus_OX2R_Cuculiformes                      0.40%    passed     99.70%
+ 125  Colius_striatus_OX2R_Coliiformes                       1.19%    passed     99.86%
+ 126  Nyctibius_grandis_OX2R_Nyctibiiformes                  1.79%    passed     99.92%
+ 127  Tauraco_erythrolophus_OX2R_Musophagiformes            11.53%    passed    100.00%
+ 128  Opisthocomus_hoazin_OX2R_Opisthocomiformes             0.40%    passed     99.56%
+ 129  Grus_americana_OX2R_Gruiformes                         0.40%    passed     99.97%
+ 130  Leptosomus_discolor_OX2R_Leptosomiformes               0.40%    passed     99.85%
+ 131  Falco_rusticolus_OX2R_Falconiformes                    0.40%    passed     99.66%
+ 132  Strix_aluco_OX2R_Strigiformes                          0.40%    passed     99.96%
+ 133  Nesoenas_mayeri_OX2R_Columbiformes                     0.40%    passed     99.97%
+ 134  Aptenodytes_patagonicus_OX2R_Sphenisciformes           0.40%    passed     99.95%
+ 135  Mycteria_americana_OX2R_Ciconiiformes                  0.40%    passed     99.94%
+ 136  Taeniopygia_guttata_OX2R_Passeriformes                 0.40%    passed     99.73%
+ 137  Ornithorhynchus_anatinus_OX2R_Monotremata              8.35%    passed     99.95%
+ 138  Macrotis_lagotis_OX2R_Peramelemorphia                  8.35%    passed     99.92%
+ 139  Monodelphis_domestica_OX2R_Didelphimorphia             8.35%    passed     99.71%
+ 140  Dromiciops_gliroides_OX2R_Microbiotheria               8.35%    passed     99.68%
+ 141  Vombatus_ursinus_OX2R_Diprotodontia                   11.73%    passed     99.99%
+ 142  Sminthopsis_crassicaudata_OX2R_Dasyuromorphia          8.35%    passed     99.77%
+ 143  Canis_lupus_baileyi_OX2R_Carnivora                    11.73%    passed    100.00%
+ 144  Bos_taurus_OX2R_Artiodactyla                          11.73%    passed    100.00%
+ 145  Manis_javanica_OX2R_Pholidota                         11.73%    passed    100.00%
+ 146  Dasypus_novemcinctus_OX2R_Cingulata                    8.35%    passed    100.00%
+ 147  Galeopterus_variegatus_OX2R_Dermoptera                 8.35%    passed     99.98%
+ 148  Pteropus_alecto_OX2R_Chiroptera                       11.73%    passed    100.00%
+ 149  Equus_przewalskii_OX2R_Perissodactyla                 11.73%    passed    100.00%
+ 150  Tupaia_chinensis_OX2R_Scandentia                       8.35%    passed     99.96%
+ 151  Oryctolagus_cuniculus_OX2R_Lagomorpha                 11.73%    passed    100.00%
+ 152  Mus_musculus_OX2R_Rodentia                            11.93%    passed    100.00%
+ 153  Homo_sapiens_OX2R_Primates                            11.73%    passed    100.00%
+ 154  Tamandua_tetradactyla_OX2R_Pilosa                     11.73%    passed    100.00%
+ 155  Talpa_europaea_OX2R_Eulipotyphla                       8.35%    passed     99.90%
+ 156  Trichechus_manatus_latirostris_OX2R_Sirenia           11.73%    passed    100.00%
+ 157  Loxodonta_africana_OX2R_Proboscidea                    9.15%    passed     99.99%
+ 158  Elephantulus_edwardii_OX2R_Macroscelidea              11.73%    passed    100.00%
+ 159  Orycteropus_afer_afer_OX2R_Tubulidentata               8.35%    passed     99.98%
+ 160  Tenrec_ecaudatus_OX2R_Afrosoricida                     8.35%    passed     99.99%
+ 161  OG_Branchiostoma_lanceolatum|XP_066273536.1           19.48%    passed     93.37%
+ 162  OG_Branchiostoma_floridae_x_belcheri|XP_078701028.1   14.51%    passed     36.44%
+ 163  OG_Ciona_intestinalis|XP_078495915.1                  19.88%    passed     54.77%
+ 164  OG_Saccoglossus_kowalevskii|NP_001161621.1            20.08%    passed     19.03%
+****  TOTAL                                                 12.02%  5 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading constraint tree 05_root/aupl_SPECIES.constr...
+Creating fast initial parsimony tree by random order stepwise addition...
+0.139 seconds, parsimony score: 5234 (based on 442 sites)
+
+NOTE: 74 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -28756.830
+2. Current log-likelihood: -28094.102
+3. Current log-likelihood: -28079.173
+4. Current log-likelihood: -28075.886
+5. Current log-likelihood: -28073.415
+6. Current log-likelihood: -28071.348
+7. Current log-likelihood: -28069.560
+8. Current log-likelihood: -28067.975
+9. Current log-likelihood: -28066.522
+10. Current log-likelihood: -28065.189
+11. Current log-likelihood: -28063.662
+12. Current log-likelihood: -28061.716
+13. Current log-likelihood: -28059.681
+14. Current log-likelihood: -28058.738
+15. Current log-likelihood: -28058.367
+16. Current log-likelihood: -28058.094
+17. Current log-likelihood: -28057.933
+18. Current log-likelihood: -28057.776
+Optimal log-likelihood: -28057.662
+Site proportion and rates:  (0.352,0.064) (0.168,0.286) (0.138,0.695) (0.144,1.273) (0.092,2.450) (0.107,3.982)
+Parameters optimization took 18 rounds (10.872 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.333 second
+Computing log-likelihood of 99 initial trees ... 6.188 seconds
+Current best score: -28057.662
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -27914.223
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -27868.056
+Iteration 10 / LogL: -27900.043 / Time: 0h:0m:45s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 20: -27851.676
+Iteration 20 / LogL: -27851.676 / Time: 0h:1m:5s
+Finish initializing candidate tree set (20)
+Current best tree score: -27851.676 / CPU time: 54.609
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 23: -27851.238
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -27849.758
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 25: -27846.672
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 28: -27846.074
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 30: -27841.345
+Iteration 30 / LogL: -27841.345 / Time: 0h:1m:27s (0h:5m:1s left)
+Iteration 40 / LogL: -27874.420 / Time: 0h:1m:42s (0h:3m:57s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 47: -27840.497
+Iteration 50 / LogL: -27841.767 / Time: 0h:1m:58s (0h:3m:53s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 59: -27836.648
+Iteration 60 / LogL: -27841.469 / Time: 0h:2m:13s (0h:3m:43s left)
+Iteration 70 / LogL: -27933.077 / Time: 0h:2m:28s (0h:3m:11s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 75: -27834.746
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 77: -27834.437
+Iteration 80 / LogL: -27847.239 / Time: 0h:2m:45s (0h:3m:23s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 82: -27831.636
+Iteration 90 / LogL: -27834.448 / Time: 0h:3m:0s (0h:3m:6s left)
+Iteration 100 / LogL: -27841.250 / Time: 0h:3m:14s (0h:2m:41s left)
+Iteration 110 / LogL: -27832.851 / Time: 0h:3m:29s (0h:2m:18s left)
+Iteration 120 / LogL: -27839.798 / Time: 0h:3m:43s (0h:1m:56s left)
+Iteration 130 / LogL: -27835.074 / Time: 0h:3m:59s (0h:1m:36s left)
+Iteration 140 / LogL: -27886.033 / Time: 0h:4m:13s (0h:1m:16s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 142: -27831.215
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 149: -27825.933
+Iteration 150 / LogL: -27881.992 / Time: 0h:4m:28s (0h:2m:58s left)
+Iteration 160 / LogL: -27833.747 / Time: 0h:4m:41s (0h:2m:37s left)
+Iteration 170 / LogL: -27878.215 / Time: 0h:4m:56s (0h:2m:18s left)
+Iteration 180 / LogL: -27834.223 / Time: 0h:5m:9s (0h:1m:59s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 182: -27825.520
+Iteration 190 / LogL: -27842.471 / Time: 0h:5m:24s (0h:2m:37s left)
+Iteration 200 / LogL: -27878.182 / Time: 0h:5m:39s (0h:2m:19s left)
+Iteration 210 / LogL: -27826.542 / Time: 0h:5m:54s (0h:2m:2s left)
+Iteration 220 / LogL: -27863.842 / Time: 0h:6m:8s (0h:1m:44s left)
+Iteration 230 / LogL: -27826.455 / Time: 0h:6m:23s (0h:1m:27s left)
+Iteration 240 / LogL: -27830.320 / Time: 0h:6m:39s (0h:1m:10s left)
+Iteration 250 / LogL: -27826.819 / Time: 0h:6m:54s (0h:0m:53s left)
+Iteration 260 / LogL: -27873.585 / Time: 0h:7m:8s (0h:0m:36s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 269: -27825.492
+Iteration 270 / LogL: -27826.609 / Time: 0h:7m:23s (0h:2m:43s left)
+Iteration 280 / LogL: -27825.975 / Time: 0h:7m:38s (0h:2m:26s left)
+Iteration 290 / LogL: -27829.193 / Time: 0h:7m:53s (0h:2m:9s left)
+Iteration 300 / LogL: -27827.969 / Time: 0h:8m:9s (0h:1m:52s left)
+Iteration 310 / LogL: -27826.928 / Time: 0h:8m:24s (0h:1m:36s left)
+Iteration 320 / LogL: -27870.814 / Time: 0h:8m:39s (0h:1m:19s left)
+Iteration 330 / LogL: -27825.512 / Time: 0h:8m:54s (0h:1m:3s left)
+BETTER TREE FOUND at iteration 336: -27825.490
+Iteration 340 / LogL: -27837.406 / Time: 0h:9m:9s (0h:2m:35s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 342: -27825.469
+Iteration 350 / LogL: -27827.624 / Time: 0h:9m:24s (0h:2m:28s left)
+Iteration 360 / LogL: -27833.855 / Time: 0h:9m:39s (0h:2m:12s left)
+Iteration 370 / LogL: -27837.099 / Time: 0h:9m:54s (0h:1m:55s left)
+BETTER TREE FOUND at iteration 372: -27825.469
+Iteration 380 / LogL: -27851.022 / Time: 0h:10m:8s (0h:2m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 385: -27825.319
+Iteration 390 / LogL: -27851.366 / Time: 0h:10m:24s (0h:2m:32s left)
+Iteration 400 / LogL: -27827.282 / Time: 0h:10m:39s (0h:2m:16s left)
+Iteration 410 / LogL: -27825.508 / Time: 0h:10m:53s (0h:1m:59s left)
+Iteration 420 / LogL: -27828.578 / Time: 0h:11m:9s (0h:1m:43s left)
+Iteration 430 / LogL: -27855.286 / Time: 0h:11m:24s (0h:1m:27s left)
+Iteration 440 / LogL: -27825.881 / Time: 0h:11m:39s (0h:1m:11s left)
+Iteration 450 / LogL: -27845.937 / Time: 0h:11m:54s (0h:0m:55s left)
+Iteration 460 / LogL: -27838.983 / Time: 0h:12m:9s (0h:0m:39s left)
+Iteration 470 / LogL: -27826.632 / Time: 0h:12m:24s (0h:0m:23s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 478: -27823.202
+Iteration 480 / LogL: -27825.179 / Time: 0h:12m:39s (0h:2m:35s left)
+Iteration 490 / LogL: -27833.013 / Time: 0h:12m:54s (0h:2m:19s left)
+Iteration 500 / LogL: -27831.579 / Time: 0h:13m:8s (0h:2m:3s left)
+Iteration 510 / LogL: -27826.013 / Time: 0h:13m:22s (0h:1m:47s left)
+Iteration 520 / LogL: -27834.580 / Time: 0h:13m:37s (0h:1m:31s left)
+Iteration 530 / LogL: -27840.658 / Time: 0h:13m:51s (0h:1m:15s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 539: -27821.070
+Iteration 540 / LogL: -27823.245 / Time: 0h:14m:5s (0h:2m:35s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 541: -27821.029
+Iteration 550 / LogL: -27821.895 / Time: 0h:14m:21s (0h:2m:22s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 558: -27820.899
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 559: -27820.511
+Iteration 560 / LogL: -27832.342 / Time: 0h:14m:35s (0h:2m:35s left)
+Iteration 570 / LogL: -27826.250 / Time: 0h:14m:50s (0h:2m:19s left)
+Iteration 580 / LogL: -27820.913 / Time: 0h:15m:4s (0h:2m:3s left)
+Iteration 590 / LogL: -27868.209 / Time: 0h:15m:16s (0h:1m:47s left)
+Iteration 600 / LogL: -27824.151 / Time: 0h:15m:29s (0h:1m:31s left)
+Iteration 610 / LogL: -27821.161 / Time: 0h:15m:43s (0h:1m:15s left)
+Iteration 620 / LogL: -27832.847 / Time: 0h:15m:57s (0h:1m:0s left)
+Iteration 630 / LogL: -27824.013 / Time: 0h:16m:10s (0h:0m:44s left)
+Iteration 640 / LogL: -27925.391 / Time: 0h:16m:24s (0h:0m:29s left)
+Iteration 650 / LogL: -27824.694 / Time: 0h:16m:38s (0h:0m:13s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 653: -27820.440
+Iteration 660 / LogL: -27828.335 / Time: 0h:16m:52s (0h:2m:22s left)
+Iteration 670 / LogL: -27827.219 / Time: 0h:17m:6s (0h:2m:7s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 677: -27820.422
+Iteration 680 / LogL: -27820.424 / Time: 0h:17m:21s (0h:2m:28s left)
+Iteration 690 / LogL: -27827.762 / Time: 0h:17m:35s (0h:2m:13s left)
+Iteration 700 / LogL: -27829.195 / Time: 0h:17m:50s (0h:1m:57s left)
+Iteration 710 / LogL: -27834.356 / Time: 0h:18m:4s (0h:1m:42s left)
+Iteration 720 / LogL: -27864.023 / Time: 0h:18m:17s (0h:1m:27s left)
+Iteration 730 / LogL: -27822.765 / Time: 0h:18m:32s (0h:1m:11s left)
+Iteration 740 / LogL: -27827.014 / Time: 0h:18m:46s (0h:0m:56s left)
+UPDATE BEST LOG-LIKELIHOOD: -27820.421
+Iteration 750 / LogL: -27821.102 / Time: 0h:18m:59s (0h:0m:41s left)
+Iteration 760 / LogL: -27830.566 / Time: 0h:19m:13s (0h:0m:25s left)
+Iteration 770 / LogL: -27824.661 / Time: 0h:19m:28s (0h:0m:10s left)
+TREE SEARCH COMPLETED AFTER 778 ITERATIONS / Time: 0h:19m:40s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -27820.421
+Optimal log-likelihood: -27820.419
+Site proportion and rates:  (0.312,0.045) (0.183,0.225) (0.149,0.620) (0.161,1.231) (0.094,2.495) (0.100,4.175)
+Parameters optimization took 1 rounds (0.336 sec)
+BEST SCORE FOUND : -27820.419
+Total tree length: 27.768
+
+Total number of iterations: 778
+CPU time used for tree search: 18469.825 sec (5h:7m:49s)
+Wall-clock time used for tree search: 1169.901 sec (0h:19m:29s)
+Total CPU time used: 18649.382 sec (5h:10m:49s)
+Total wall-clock time used: 1181.281 sec (0h:19m:41s)
+
+Analysis results written to: 
+  IQ-TREE report:                05_root/aupl_SPECIES.iqtree
+  Maximum-likelihood tree:       05_root/aupl_SPECIES.treefile
+  Screen log file:               05_root/aupl_SPECIES.log
+
+Date and Time: Wed Dec  9 01:09:20 2026

@@ -1,0 +1,8 @@
+ERROR: Tree file does not start with an opening-bracket '(' (line 1 column 1)
+OX1R 27 (рыбы и акулы 6 , четвероногие 20 ) OX2R 133 (хрящевые 12 ) OG 4
+Traceback (most recent call last):
+  File "~/projects/hcrtr2-phylo/scripts/root_og_au.py", line 41, in <module>
+    subprocess.run(['iqtree', '-s', '05_root/og.trim.fasta', '-m', model, '-z', '05_root/au.trees', '-n', '0', '-zb', '10000',
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['iqtree', '-s', '05_root/og.trim.fasta', '-m', 'JTT+R6', '-z', '05_root/au.trees', '-n', '0', '-zb', '10000', '-au', '-T', '16', '--prefix', '05_root/au', '--redo', '--quiet']' returned non-zero exit status 2.

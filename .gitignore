@@ -1,0 +1,6 @@
+00_raw/genomes/
+06_blast/db/
+06_blast/regions/*.fa
+*.ckp.gz
+*.mldist
+__pycache__/

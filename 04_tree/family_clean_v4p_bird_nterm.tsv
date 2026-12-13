@@ -1,0 +1,22 @@
+# id	длина_было	отрезано_N	длина_стало	новое_начало	старт	заметка
+Ammospiza_caudacuta_OX2R|XP_058658628.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Ammospiza_nelsoni_OX2R|XP_059325174.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Apteryx_rowi_OX2R|XP_025930047.1	521	93	428	QPGVCIAVWKNH	нет Met	чужой N-конец до колонки сходства; в дереве v4 было 64 а.к. отрезанного участка
+Athene_cunicularia_OX2R|XP_026699858.1	594	163	431	GQNPLKVCIAVW	нет Met	чужой N-конец до колонки сходства; в дереве v4 было 67 а.к. отрезанного участка
+Catharus_ustulatus_OX2R|XP_032911780.1	564	58	506	MSGIQPEDGSPP	M	
+Chamaea_fasciata_OX2R|XP_066036648.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Colius_striatus_OX2R|XP_061846464.1	541	44	497	IPGLFPHWLPNW	нет Met	
+Corvus_hawaiiensis_OX2R|XP_048155395.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Corvus_kubaryi_OX2R|XP_041873095.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Corvus_moneduloides_OX2R|XP_031960551.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Haemorhous_mexicanus_OX2R|XP_059699382.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Malurus_melanocephalus_OX2R|XP_057228173.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Melospiza_georgiana_OX2R|XP_057877026.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Melozone_crissalis_OX2R|XP_054136555.1	538	41	497	IPSLFPHWFPNW	нет Met	
+Numida_meleagris_OX2R|XP_021248908.1	632	131	501	MSGTQPEDASPP	M	
+Nyctibius_grandis_OX2R|XP_068269469.1	535	41	494	IPSLFPHWFPNW	нет Met	
+Oenanthe_melanoleuca_OX2R|XP_056343593.1	537	41	496	IPSLFPHWFPNW	нет Met	
+Phasianus_colchicus_OX2R|XP_031467038.2	584	83	501	MSGTQPEDASPP	M	
+Pithys_albifrons_albifrons_OX2R|XP_071403918.1	536	41	495	IPSLFPHWFPNW	нет Met	
+Poecile_atricapillus_OX2R|XP_058692574.1	503	7	496	PQCCMQHSRNWT	нет Met	в дереве v4 было 5 а.к. отрезанного участка
+Serinus_canaria_OX2R|XP_009092789.2	538	41	497	IPSLFPHWFPNW	нет Met	

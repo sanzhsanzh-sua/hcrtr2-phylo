@@ -1,0 +1,49 @@
+## Amblyraja radiata NC_045982.1: якоря pef1 11.486 Мб; участок 11.186–11.792 Мб
+## Amblyraja radiata NC_045982.1: якоря tinagl1 25.871 Мб; участок 25.571–26.209 Мб
+   HSP (e ≤ 1e-3) нет
+## Leucoraja erinaceus NC_073402.1: якоря tinagl1 9.602 Мб; участок 9.302–9.940 Мб
+## Leucoraja erinaceus NC_073402.1: якоря pef1 21.777 Мб; участок 21.477–22.083 Мб
+   HSP (e ≤ 1e-3) нет
+## Raja brachyura NC_137389.1: якоря tinagl1 12.215 Мб; участок 11.915–12.556 Мб
+## Raja brachyura NC_137389.1: якоря pef1 26.081 Мб; участок 25.781–26.388 Мб
+   HSP (e ≤ 1e-3) нет
+## Hypanus sabinus NC_082735.1: якоря tinagl1 8.718 Мб; участок 8.418–9.064 Мб
+## Hypanus sabinus NC_082735.1: якоря pef1 33.323 Мб; участок 33.023–33.643 Мб
+   HSP (e ≤ 1e-3) нет
+## Hemitrygon akajei NC_133155.1: якоря pef1 8.174 Мб; участок 7.874–8.489 Мб
+## Hemitrygon akajei NC_133155.1: якоря tinagl1 33.033 Мб; участок 32.733–33.413 Мб
+   HSP (e ≤ 1e-3) нет
+## Mobula birostris NC_092399.1: якоря pef1 8.224 Мб; участок 7.924–8.536 Мб
+## Mobula birostris NC_092399.1: якоря tinagl1 33.321 Мб; участок 33.021–33.679 Мб
+   HSP (e ≤ 1e-3) нет
+## Pristis pectinata NC_067426.1: якоря pef1 16.838 Мб; участок 16.538–17.147 Мб
+## Pristis pectinata NC_067426.1: якоря tinagl1 33.204 Мб; участок 32.904–33.548 Мб
+   HSP (e ≤ 1e-3) нет
+## Narcine bancroftii NC_091476.1: якоря pef1 156.289 Мб; участок 155.989–156.601 Мб
+## Narcine bancroftii NC_091476.1: якоря tinagl1 174.722 Мб; участок 174.422–175.077 Мб
+   HSP (e ≤ 1e-3) нет
+## Rhinatrema bivittatum NC_042625.1: якоря tinagl1 99.103, pef1 99.178 Мб; участок 98.803–99.490 Мб
+   HSP (e ≤ 1e-3) нет
+## Geotrypetes seraphini NC_047091.1: якоря tinagl1 24.796, pef1 24.847 Мб; участок 24.496–25.161 Мб
+   HSP (e ≤ 1e-3) нет
+## Microcaecilia unicolor NC_044041.1: якоря tinagl1 205.902, pef1 205.945 Мб; участок 205.602–206.252 Мб
+   HSP (e ≤ 1e-3) нет
+## Protopterus annectens NC_056726.1: якоря pef1 1524.817 Мб; участок 1524.517–1525.289 Мб
+## Protopterus annectens NC_056743.1: якоря tinagl1 947.896 Мб; участок 947.596–948.724 Мб
+   HSP (e ≤ 1e-3) нет
+## Anguilla anguilla NC_049208.1: якоря pef1 27.514 Мб; участок 27.214–27.823 Мб
+## Anguilla anguilla NC_049208.1: якоря tinagl1 29.356 Мб; участок 29.056–29.686 Мб
+   HSP (e ≤ 1e-3) нет
+## Megalops cyprinoides NC_050603.1: якоря tinagl1 4.846 Мб; участок 4.546–5.175 Мб
+   HSP (e ≤ 1e-3) нет
+## Scleropages formosus NC_041820.1: якоря pef1 0.169 Мб; участок 0.000–0.472 Мб
+## Scleropages formosus NC_041828.1: якоря tinagl1 1.821 Мб; участок 1.521–2.147 Мб
+   HSP (e ≤ 1e-3) нет
+## Paramormyrops kingsleyae NC_132819.1: якоря tinagl1 8.309 Мб; участок 8.009–8.630 Мб
+   HSP (e ≤ 1e-3) нет
+## Salmo salar NC_138304.1: якоря pef1 105.188 Мб; участок 104.888–105.495 Мб
+## Salmo salar NC_138317.1: якоря tinagl1 32.100 Мб; участок 31.800–32.463 Мб
+   HSP (e ≤ 1e-3) нет
+## Callorhinchus milii NW_024704751.1: якоря pef1 11.515 Мб; участок 11.215–11.821 Мб
+## Callorhinchus milii NW_024704796.1: якоря tinagl1 0.014 Мб; участок 0.000–0.339 Мб
+   HSP (e ≤ 1e-3) нет

@@ -1,0 +1,137 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    localhost (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -s place3.aln.fasta -m JTT+G4 -g P_H2.nwk -T 12 --seed 12345 --prefix P_H2 --redo --quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  1 16:35:19 2026
+Kernel:  AVX+FMA - 12 threads (32 CPU cores detected)
+
+Reading alignment file place3.aln.fasta ... Fasta format detected
+Reading fasta file: done in 0.00051403 secs using 88.13% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000994205 secs using 1057% CPU
+Alignment has 51 sequences with 444 columns, 413 distinct patterns
+245 parsimony-informative, 90 singleton sites, 109 constant sites
+                                                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.09808e-05 secs using 314.6% CPU
+   1  Rattus_norvegicus_OX1R                                    6.31%    passed     47.96%
+   2  Rattus_norvegicus_OX2R                                    0.90%    passed    100.00%
+   3  Mus_musculus_OX2R                                         0.90%    passed    100.00%
+   4  Canis_lupus_familiaris_OX2R                               0.68%    passed    100.00%
+   5  Gallus_gallus_OX2R                                        0.45%    passed     99.86%
+   6  Sus_scrofa_OX1R                                           4.28%    passed     19.65%
+   7  Bos_taurus_OX1R                                           4.28%    passed     25.43%
+   8  Danio_rerio_OX2R                                          4.95%    passed     97.34%
+   9  Sus_scrofa_OX2R                                           0.68%    passed    100.00%
+  10  Homo_sapiens_OX1R                                         4.28%    passed     28.59%
+  11  Homo_sapiens_OX2R                                         0.68%    passed    100.00%
+  12  Mus_musculus_OX1R                                         6.31%    passed     53.50%
+  13  Bos_taurus_OX2R                                           0.68%    passed    100.00%
+  14  Loxodonta_africana_OX1R                                   4.28%    passed     45.50%
+  15  Canis_lupus_familiaris_OX1R                               3.83%    passed     21.60%
+  16  Felis_catus_OX1R                                          3.83%    passed     16.89%
+  17  Oryzias_latipes_OX2R                                      4.50%    passed     82.78%
+  18  Loxodonta_africana_OX2R                                   0.68%    passed     99.95%
+  19  Takifugu_rubripes_OX2R                                    5.63%    passed     97.36%
+  20  Pan_troglodytes_OX2R                                      0.68%    passed     99.98%
+  21  Ornithorhynchus_anatinus_OX2R                             0.68%    passed     99.99%
+  22  Ornithorhynchus_anatinus_OX1R                             6.53%    passed     65.54%
+  23  Xenopus_tropicalis_OX2R                                   1.13%    passed     79.21%
+  24  Felis_catus_OX2R                                          0.68%    passed     99.97%
+  25  Monodelphis_domestica_OX2R                                0.68%    passed     99.97%
+  26  Anolis_carolinensis_OX2R                                  0.45%    passed     94.92%
+  27  Latimeria_chalumnae_OX2R                                  0.68%    passed     99.65%
+  28  Chrysemys_picta_bellii_OX2R                               0.45%    passed    100.00%
+  29  Equus_caballus_OX1R                                       4.28%    passed     17.74%
+  30  Equus_caballus_OX2R                                       0.68%    passed     99.99%
+  31  Taeniopygia_guttata_OX2R                                  0.45%    passed    100.00%
+  32  Pleurodeles_waltl_OX1R                                    5.18%    passed     89.72%
+  33  Ambystoma_mexicanum_OX1R                                  4.05%    passed     98.38%
+  34  Lissotriton_helveticus_OX1R                               5.18%    passed     99.89%
+  35  Triturus_cristatus_OX1R                                   5.18%    passed     99.96%
+  36  Lissotriton_vulgaris_OX1R                                 5.18%    passed     99.78%
+  37  Protopterus_annectens_OX2R                               19.37%    passed     97.98%
+  38  Latimeria_chalumnae_OX1R                                  5.18%    passed     99.78%
+  39  Amblyraja_radiata_OX2R                                    2.25%    passed     99.77%
+  40  Callorhinchus_milii_OX2R                                  0.23%    passed    100.00%
+  41  Carcharodon_carcharias_OX2R                               1.80%    passed     90.77%
+  42  Hemitrygon_akajei_OX2R                                   15.99%    passed     87.53%
+  43  Heterodontus_francisci_OX2R                               2.25%    passed     75.45%
+  44  Leucoraja_erinaceus_OX2R                                  2.25%    passed     99.98%
+  45  Narcine_bancroftii_OX2R                                   2.25%    passed     88.38%
+  46  Pristiophorus_japonicus_OX2R                              2.25%    passed     99.53%
+  47  Rhincodon_typus_OX2R                                      2.48%    passed     41.31%
+  48  Scyliorhinus_canicula_OX2R                                4.05%    passed     98.22%
+  49  Scyliorhinus_canicula_OX1Rpseudo|NC_052146.1_109385000   62.61%    passed     35.25%
+  50  Stegostoma_tigrinum_OX1Rpseudo|NC_081377.1_33860000      61.49%    passed     31.23%
+  51  Carcharodon_carcharias_OX1Rpseudo|NC_054485.1_17560000   51.35%    passed     85.83%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                                     6.59%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading constraint tree P_H2.nwk...
+Creating fast initial parsimony tree by random order stepwise addition...
+0.007 seconds, parsimony score: 1797 (based on 335 sites)
+
+NOTE: 13 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -10863.874
+2. Current log-likelihood: -10580.673
+3. Current log-likelihood: -10572.627
+Optimal log-likelihood: -10572.571
+Gamma shape alpha: 0.492
+Parameters optimization took 3 rounds (0.167 sec)
+Wrote distance file to... 
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.053 second
+Computing log-likelihood of 99 initial trees ... 1.361 seconds
+Current best score: -10572.571
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -10539.140
+Iteration 10 / LogL: -10542.424 / Time: 0h:0m:4s
+Iteration 20 / LogL: -10543.542 / Time: 0h:0m:6s
+Finish initializing candidate tree set (15)
+Current best tree score: -10539.140 / CPU time: 6.414
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -10544.046 / Time: 0h:0m:9s (0h:0m:22s left)
+Iteration 40 / LogL: -10539.480 / Time: 0h:0m:11s (0h:0m:17s left)
+Iteration 50 / LogL: -10539.206 / Time: 0h:0m:14s (0h:0m:14s left)
+Iteration 60 / LogL: -10540.497 / Time: 0h:0m:16s (0h:0m:11s left)
+Iteration 70 / LogL: -10539.157 / Time: 0h:0m:19s (0h:0m:8s left)
+Iteration 80 / LogL: -10539.212 / Time: 0h:0m:21s (0h:0m:5s left)
+Iteration 90 / LogL: -10564.490 / Time: 0h:0m:24s (0h:0m:3s left)
+Iteration 100 / LogL: -10539.268 / Time: 0h:0m:26s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:27s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -10539.140
+Optimal log-likelihood: -10539.140
+Gamma shape alpha: 0.498
+Parameters optimization took 1 rounds (0.031 sec)
+BEST SCORE FOUND : -10539.140
+Total tree length: 10.681
+
+Total number of iterations: 102
+CPU time used for tree search: 322.107 sec (0h:5m:22s)
+Wall-clock time used for tree search: 27.111 sec (0h:0m:27s)
+Total CPU time used: 324.738 sec (0h:5m:24s)
+Total wall-clock time used: 27.336 sec (0h:0m:27s)
+
+Analysis results written to: 
+  IQ-TREE report:                P_H2.iqtree
+  Maximum-likelihood tree:       P_H2.treefile
+  Screen log file:               P_H2.log
+
+Date and Time: Tue Dec  1 16:35:46 2026
