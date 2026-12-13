@@ -172,6 +172,9 @@
 
 ## Лицензия
 
-Материалы репозитория (отчёт, данные, рисунки и скрипты) распространяются по лицензии [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); полный текст — в файле [`LICENSE`](LICENSE). При использовании ссылайтесь на этот репозиторий: https://github.com/sanzhsanzh-sua/hcrtr2-phylo.
+- **Скрипты** (`scripts/`) — лицензия [MIT](scripts/LICENSE).
+- **Остальное** (отчёт, данные, деревья, рисунки) — [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); полный текст — в файле [`LICENSE`](LICENSE).
+
+При использовании ссылайтесь на этот репозиторий: https://github.com/sanzhsanzh-sua/hcrtr2-phylo.
 
 Исходные последовательности и геномы взяты из NCBI и UniProt и распространяются на их условиях.
