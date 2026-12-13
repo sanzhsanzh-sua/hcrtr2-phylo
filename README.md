@@ -169,3 +169,9 @@
 9. Hoang D.T. et al. UFBoot2. *Mol Biol Evol.* 2018;35(2):518–522. doi:10.1093/molbev/msx281
 10. Guindon S. et al. PhyML 3.0 / SH-aLRT. *Syst Biol.* 2010;59(3):307–321. doi:10.1093/sysbio/syq010
 11. Shimodaira H. An approximately unbiased test of phylogenetic tree selection. *Syst Biol.* 2002;51(3):492–508. doi:10.1080/10635150290069913
+
+## Лицензия
+
+Материалы репозитория (отчёт, данные, рисунки и скрипты) распространяются по лицензии [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); полный текст — в файле [`LICENSE`](LICENSE). При использовании ссылайтесь на этот репозиторий: https://github.com/sanzhsanzh-sua/hcrtr2-phylo.
+
+Исходные последовательности и геномы взяты из NCBI и UniProt и распространяются на их условиях.
